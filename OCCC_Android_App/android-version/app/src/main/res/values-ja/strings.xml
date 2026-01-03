@@ -1,0 +1,630 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OCCC</string>
+    <string name="app_full_name">オレンジカウンティコンベンションセンター</string>
+    <string name="app_tagline">アメリカ最高の会議場</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">ホーム</string>
+    <string name="nav_map">マップ</string>
+    <string name="nav_events">イベント</string>
+    <string name="nav_services">サービス</string>
+    <string name="nav_more">その他</string>
+
+    <!-- Home Screen -->
+    <string name="home_welcome">OCCCへようこそ</string>
+    <string name="home_how_can_we_help">本日はどのようなご用件でしょうか？</string>
+    <string name="home_role_attendee">参加者</string>
+    <string name="home_role_attendee_desc">イベントを探す、会場案内</string>
+    <string name="home_role_planner">イベントプランナー</string>
+    <string name="home_role_planner_desc">イベントの計画と管理</string>
+    <string name="home_role_exhibitor">出展者</string>
+    <string name="home_role_exhibitor_desc">ブースの設営と管理</string>
+    <string name="home_quick_actions">クイックアクション</string>
+    <string name="home_featured_events">注目のイベント</string>
+
+    <!-- Map Screen -->
+    <string name="map_title">マップ</string>
+    <string name="map_loading">マップを読み込み中…</string>
+    <string name="map_error">マップを読み込めませんでした</string>
+    <string name="map_search_placeholder">場所を検索…</string>
+    <string name="map_floor_selection">フロアを選択</string>
+    <string name="map_filters">フィルター</string>
+
+    <!-- Events Screen -->
+    <string name="events_title">イベント</string>
+    <string name="events_search_placeholder">イベントを検索…</string>
+    <string name="events_filter">フィルター</string>
+    <string name="events_calendar">カレンダー</string>
+    <string name="events_today">今日</string>
+    <string name="events_upcoming">今後</string>
+    <string name="events_no_events">イベントが見つかりません</string>
+    <string name="events_view_grid">グリッド表示</string>
+    <string name="events_view_list">リスト表示</string>
+    <string name="events_view_map">マップ表示</string>
+
+    <!-- Event Detail -->
+    <string name="event_detail_about">概要</string>
+    <string name="event_detail_schedule">スケジュール</string>
+    <string name="event_detail_location">場所</string>
+    <string name="event_detail_directions">道順を取得</string>
+    <string name="event_detail_add_calendar">カレンダーに追加</string>
+    <string name="event_detail_add_schedule">マイスケジュールに追加</string>
+    <string name="event_detail_share">共有</string>
+    <string name="event_detail_website">ウェブサイトを訪問</string>
+
+    <!-- Services Screen -->
+    <string name="services_title">サービス</string>
+    <string name="services_parking">駐車場</string>
+    <string name="services_dining">食事</string>
+    <string name="services_transportation">交通</string>
+    <string name="services_accessibility">アクセシビリティ</string>
+    <string name="services_safety">安全</string>
+    <string name="services_wifi">Wi-Fi</string>
+    <string name="services_first_aid">応急処置</string>
+    <string name="services_lost_found">遺失物取扱所</string>
+    <string name="services_atm">ATM</string>
+    <string name="services_business_center">ビジネスセンター</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_title">Sunnyに聞く</string>
+    <string name="chat_assistant_name">晴れ</string>
+    <string name="chat_input_placeholder">何でも聞いてください…</string>
+    <string name="chat_welcome_message">こんにちは！OCCCアシスタントのSunnyです。本日はどのようなお手伝いができますか？</string>
+    <string name="chat_suggestions_title">おすすめの質問</string>
+    <string name="chat_suggestion_events">今日はどんなイベントがありますか？</string>
+    <string name="chat_suggestion_parking">どこに駐車できますか？</string>
+    <string name="chat_suggestion_food">どこで食事ができますか？</string>
+    <string name="chat_suggestion_directions">西館への行き方は？</string>
+
+    <!-- More Screen -->
+    <string name="more_title">その他</string>
+    <string name="more_my_stuff">マイアイテム</string>
+    <string name="more_favorites">お気に入り</string>
+    <string name="more_favorites_desc">保存した場所とイベント</string>
+    <string name="more_schedule">マイスケジュール</string>
+    <string name="more_schedule_desc">個人のイベントスケジュール</string>
+    <string name="more_notifications">通知</string>
+    <string name="more_notifications_desc">アラートを管理</string>
+    <string name="more_settings">設定</string>
+    <string name="more_about">OCCCについて</string>
+
+    <!-- Settings -->
+    <string name="settings_title">設定</string>
+    <string name="settings_language">言語</string>
+    <string name="settings_high_contrast">ハイコントラストモード</string>
+    <string name="settings_high_contrast_desc">視認性向上のためコントラストを上げる</string>
+    <string name="settings_reduce_motion">モーションを減らす</string>
+    <string name="settings_reduce_motion_desc">アニメーションを最小化</string>
+    <string name="settings_voice_guidance">音声ガイダンス</string>
+    <string name="settings_voice_guidance_desc">音声ナビゲーション支援</string>
+    <string name="settings_interactive_map">インタラクティブマップ</string>
+    <string name="settings_interactive_map_desc">3Dインタラクティブマップを使用（インターネット必要）</string>
+    <string name="settings_demo_mode">デモモード</string>
+    <string name="settings_demo_mode_desc">テスト用サンプルデータを使用</string>
+
+    <!-- Account -->
+    <string name="account_title">アカウント</string>
+    <string name="account_sign_in">サインイン</string>
+    <string name="account_sign_out">サインアウト</string>
+    <string name="account_sign_in_google">Googleで続行</string>
+    <string name="account_welcome">OCCCへようこそ</string>
+    <string name="account_sign_in_benefits">サインインしてお気に入りを保存、スケジュールを同期、パーソナライズされたおすすめを受け取りましょう。</string>
+    <string name="account_guest_note">サインインせずにアプリを使用することもできます。一部の機能が制限される場合があります。</string>
+
+    <!-- About -->
+    <string name="about_title">OCCCについて</string>
+    <string name="about_address_line1">9800 International Drive</string>
+    <string name="about_address_line2">オーランド、フロリダ州 32819</string>
+    <string name="about_phone">(407) 685–9800</string>
+    <string name="about_website">www.occc.net</string>
+    <string name="about_description">オレンジカウンティコンベンションセンター（OCCC）は、総面積65万平方メートル以上を誇る米国第2位の規模を持つコンベンションセンターです。</string>
+
+    <!-- Search -->
+    <string name="search_title">検索</string>
+    <string name="search_placeholder">イベント、場所を検索…</string>
+    <string name="search_quick_search">クイック検索</string>
+    <string name="search_results_count">%d件の結果</string>
+    <string name="search_no_results">結果が見つかりません</string>
+
+    <!-- Common -->
+    <string name="action_back">戻る</string>
+    <string name="action_close">閉じる</string>
+    <string name="action_cancel">キャンセル</string>
+    <string name="action_done">完了</string>
+    <string name="action_save">保存</string>
+    <string name="action_retry">再試行</string>
+    <string name="action_refresh">更新</string>
+    <string name="action_search">検索</string>
+    <string name="action_filter">フィルター</string>
+    <string name="action_share">共有</string>
+
+    <!-- Errors -->
+    <string name="error_generic">問題が発生しました。もう一度お試しください。</string>
+    <string name="error_network">ネットワークエラー。接続を確認してください。</string>
+    <string name="error_server">サーバーエラー。後でもう一度お試しください。</string>
+    <string name="error_not_found">見つかりません</string>
+
+    <!-- Loading -->
+    <string name="loading">読み込み中…</string>
+    <string name="loading_events">イベントを読み込み中…</string>
+    <string name="loading_map">マップを読み込み中…</string>
+
+    <!-- Offline -->
+    <string name="offline_banner">オフラインです。一部の機能が制限されている場合があります。</string>
+    <string name="offline_cached_data">キャッシュデータを表示中</string>
+
+    <!-- Demo Mode -->
+    <string name="demo_mode_badge">デモモード</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_back">戻る</string>
+    <string name="accessibility_close">閉じる</string>
+    <string name="accessibility_menu">メニューを開く</string>
+    <string name="accessibility_search">検索</string>
+    <string name="accessibility_filter">フィルターを開く</string>
+    <string name="accessibility_favorite">お気に入りに追加</string>
+    <string name="accessibility_unfavorite">お気に入りから削除</string>
+    <string name="accessibility_directions">道順を取得</string>
+
+    <!-- Languages -->
+    <string name="lang_english">英語</string>
+    <string name="lang_spanish">スペイン語</string>
+    <string name="lang_french">フランセ</string>
+    <string name="lang_portuguese">ポルトガル語</string>
+
+    <!-- POI Types -->
+    <string name="poi_restroom">トイレ</string>
+    <string name="poi_food">食事</string>
+    <string name="poi_parking">駐車場</string>
+    <string name="poi_info">情報</string>
+    <string name="poi_atm">ATM</string>
+    <string name="poi_first_aid">応急処置</string>
+    <string name="poi_elevator">エレベーター</string>
+    <string name="poi_escalator">エスカレーター</string>
+    <string name="poi_entrance">入口</string>
+    <string name="poi_exit">出口</string>
+
+    <!-- Buildings -->
+    <string name="building_west">西館</string>
+    <string name="building_north_south">南北館</string>
+    <string name="building_north_concourse">北コンコース</string>
+    <string name="building_south_concourse">南コンコース</string>
+
+    <!-- More Screen - Sections -->
+    <string name="more_sign_in">サインイン</string>
+    <string name="more_sign_in_desc">お気に入りとスケジュールを同期</string>
+    <string name="more_my_occc">マイOCCC</string>
+    <string name="more_information">情報</string>
+    <string name="more_contact_us">お問い合わせ</string>
+    <string name="more_faq">よくある質問</string>
+    <string name="more_sustainability">サステナビリティ</string>
+    <string name="more_app_version">OCCCアプリ v%s</string>
+    <string name="more_copyright">© %d オレンジカウンティコンベンションセンター</string>
+
+    <!-- Contact Screen -->
+    <string name="contact_title">お問い合わせ</string>
+    <string name="contact_get_in_touch">連絡先</string>
+    <string name="contact_description">OCCCでの体験をサポートするチームがお待ちしております。</string>
+    <string name="contact_main_line">代表電話</string>
+    <string name="contact_toll_free">フリーダイヤル</string>
+    <string name="contact_general_inquiries">一般的なお問い合わせ</string>
+    <string name="contact_facility_addresses">施設住所</string>
+    <string name="contact_follow_occc">OCCCをフォロー</string>
+    <string name="contact_open_maps">マップで開く</string>
+
+    <!-- FAQ Screen -->
+    <string name="faq_title">よくある質問</string>
+    <string name="faq_search_placeholder">よくある質問を検索…</string>
+    <string name="faq_category_parking">駐車場と交通</string>
+    <string name="faq_category_dining">食事とアメニティ</string>
+    <string name="faq_category_safety">安全とサポート</string>
+    <string name="faq_category_accessibility">アクセシビリティ</string>
+    <string name="faq_category_facility">施設情報</string>
+
+    <!-- Sustainability Screen -->
+    <string name="sustainability_title">サステナビリティ</string>
+    <string name="sustainability_header">グリーン・イニシアチブ</string>
+    <string name="sustainability_tagline">持続可能なイベント開催のリーダー</string>
+    <string name="sustainability_certifications">認証</string>
+    <string name="sustainability_leed_gold">LEEDゴールド認証</string>
+    <string name="sustainability_leed_desc">エネルギーと環境デザインのリーダーシップ</string>
+    <string name="sustainability_iso">ISO 14001:2015</string>
+    <string name="sustainability_iso_desc">環境マネジメントシステム</string>
+    <string name="sustainability_initiatives">グリーン・イニシアチブ</string>
+    <string name="sustainability_solar">太陽光発電</string>
+    <string name="sustainability_solar_desc">北コンコース屋上に1MW太陽光パネル設置</string>
+    <string name="sustainability_ev">EVフリート</string>
+    <string name="sustainability_ev_desc">100%%電気自動車フリート</string>
+    <string name="sustainability_water">節水</string>
+    <string name="sustainability_water_desc">節水型設備で年間5700万リットル節約</string>
+    <string name="sustainability_gardens">エアロポニック・ガーデン</string>
+    <string name="sustainability_gardens_desc">ケータリング用の新鮮な食材を施設内で栽培</string>
+    <string name="sustainability_recycling">リサイクルプログラム</string>
+    <string name="sustainability_recycling_desc">60%%以上の廃棄物転換率</string>
+    <string name="sustainability_walkability">歩行者アクセス</string>
+    <string name="sustainability_walkability_desc">ホテルへの歩行者用ブリッジを接続</string>
+    <string name="sustainability_learn_more">サステナビリティへの取り組みについて詳しく</string>
+
+    <!-- Weather Screen -->
+    <string name="weather_title">天気</string>
+    <string name="weather_current">現在の天気</string>
+    <string name="weather_forecast">7日間予報</string>
+    <string name="weather_humidity">湿度</string>
+    <string name="weather_wind">風</string>
+    <string name="weather_uv_index">UV指数</string>
+    <string name="weather_visibility">視程</string>
+    <string name="weather_feels_like">体感温度</string>
+    <string name="weather_high">最高</string>
+    <string name="weather_low">最低</string>
+
+    <!-- QR Scanner Screen -->
+    <string name="qr_scanner_title">QRコードをスキャン</string>
+    <string name="qr_scanner_instruction">QRコードをフレーム内に配置してください</string>
+    <string name="qr_scanner_detected">QRコードを検出しました</string>
+    <string name="qr_scanner_scan_again">再スキャン</string>
+    <string name="qr_scanner_open">開く</string>
+    <string name="qr_scanner_camera_required">カメラへのアクセスが必要です</string>
+    <string name="qr_scanner_camera_rationale">QRコードをスキャンするには、カメラへのアクセスを許可してください。スキャン時のみカメラを使用し、画像は保存しません。</string>
+    <string name="qr_scanner_camera_denied">カメラの許可が拒否されました</string>
+    <string name="qr_scanner_camera_denied_desc">QRコードをスキャンするにはカメラの許可が必要です。デバイスの設定で有効にしてください。</string>
+    <string name="qr_scanner_allow_camera">カメラへのアクセスを許可</string>
+    <string name="qr_scanner_open_settings">設定を開く</string>
+
+    <!-- Notification Settings Screen -->
+    <string name="notification_settings_title">通知設定</string>
+    <string name="notification_push">プッシュ通知</string>
+    <string name="notification_enabled">有効</string>
+    <string name="notification_disabled">無効</string>
+    <string name="notification_event_section">イベント通知</string>
+    <string name="notification_event_reminders">イベントリマインダー</string>
+    <string name="notification_event_reminders_desc">イベント開始前に通知を受け取る</string>
+    <string name="notification_event_updates">イベント更新</string>
+    <string name="notification_event_updates_desc">スケジュールや場所の変更</string>
+    <string name="notification_facility_section">施設アラート</string>
+    <string name="notification_parking_alerts">駐車場アラート</string>
+    <string name="notification_parking_alerts_desc">空き状況と道順</string>
+    <string name="notification_traffic_updates">交通情報更新</string>
+    <string name="notification_traffic_updates_desc">道路状況と代替ルート</string>
+    <string name="notification_weather_alerts">天気アラート</string>
+    <string name="notification_weather_alerts_desc">悪天候警報</string>
+    <string name="notification_facility_updates">施設更新</string>
+    <string name="notification_facility_updates_desc">建物の営業時間とサービス変更</string>
+    <string name="notification_safety_section">安全と緊急</string>
+    <string name="notification_emergency_alerts">緊急アラート</string>
+    <string name="notification_emergency_alerts_desc">重要な安全通知</string>
+    <string name="notification_marketing_section">マーケティングとオファー</string>
+    <string name="notification_dining_deals">ダイニングのお得情報</string>
+    <string name="notification_dining_deals_desc">OCCCレストランの特別オファー</string>
+    <string name="notification_promotional_offers">プロモーションオファー</string>
+    <string name="notification_promotional_offers_desc">特別割引とプロモーション</string>
+    <string name="notification_newsletter">ニュースレター更新</string>
+    <string name="notification_newsletter_desc">OCCCのニュースとお知らせ</string>
+    <string name="notification_quiet_hours_section">おやすみモード</string>
+    <string name="notification_quiet_hours">おやすみモードを有効化</string>
+    <string name="notification_quiet_hours_time">22:00 - 7:00</string>
+    <string name="notification_emergency_note">安全のため、緊急アラートは無効にできません。</string>
+
+    <!-- Language Settings Screen -->
+    <string name="language_settings_title">言語</string>
+    <string name="language_current">現在の言語</string>
+    <string name="language_select">言語を選択</string>
+    <string name="language_translation_options">翻訳オプション</string>
+    <string name="language_auto_translate">コンテンツの自動翻訳</string>
+    <string name="language_auto_translate_desc">アプリのコンテンツを自動翻訳</string>
+    <string name="language_translate_events">イベント詳細を翻訳</string>
+    <string name="language_translate_events_desc">イベント名、説明、スケジュール</string>
+    <string name="language_translate_maps">マップラベルを翻訳</string>
+    <string name="language_translate_maps_desc">場所の名前と道順</string>
+    <string name="language_translate_notifications">通知を翻訳</string>
+    <string name="language_translate_notifications_desc">プッシュ通知のコンテンツ</string>
+    <string name="language_translation_note">翻訳はAIによるもので、完璧ではない場合があります。OCCCの公式案内は主に英語です。</string>
+
+    <!-- Accessibility Settings Screen -->
+    <string name="accessibility_settings_title">アクセシビリティ</string>
+    <string name="accessibility_features">アクセシビリティ機能</string>
+    <string name="accessibility_customize">OCCCでの体験をカスタマイズ</string>
+    <string name="accessibility_vision_section">視覚</string>
+    <string name="accessibility_large_text">大きなテキスト</string>
+    <string name="accessibility_large_text_desc">アプリ全体のテキストサイズを拡大</string>
+    <string name="accessibility_text_size">テキストサイズ</string>
+    <string name="accessibility_high_contrast">ハイコントラスト</string>
+    <string name="accessibility_high_contrast_desc">視認性向上のためコントラストを上げる</string>
+    <string name="accessibility_color_blind">色覚異常モード</string>
+    <string name="accessibility_color_blind_desc">色覚障害に合わせて色を調整</string>
+    <string name="accessibility_motion_section">モーション</string>
+    <string name="accessibility_reduce_motion">モーションを減らす</string>
+    <string name="accessibility_reduce_motion_desc">アニメーションとトランジションを最小化</string>
+    <string name="accessibility_audio_section">オーディオと触覚</string>
+    <string name="accessibility_haptic_feedback">触覚フィードバック</string>
+    <string name="accessibility_haptic_feedback_desc">操作時の振動フィードバック</string>
+    <string name="accessibility_voice_guidance">音声ガイダンス</string>
+    <string name="accessibility_voice_guidance_desc">音声ナビゲーション支援</string>
+    <string name="accessibility_audio_descriptions">音声解説</string>
+    <string name="accessibility_audio_descriptions_desc">視覚コンテンツの音声説明</string>
+    <string name="accessibility_screen_reader_section">スクリーンリーダー</string>
+    <string name="accessibility_screen_reader">スクリーンリーダー最適化</string>
+    <string name="accessibility_screen_reader_desc">TalkBack/VoiceOver用にレイアウトを最適化</string>
+    <string name="accessibility_navigation_section">ナビゲーション</string>
+    <string name="accessibility_accessible_routes">バリアフリールートのみ</string>
+    <string name="accessibility_accessible_routes_desc">車椅子対応の経路のみ表示</string>
+    <string name="accessibility_sign_language">手話設定</string>
+    <string name="accessibility_sign_language_desc">利用可能な場合は手話オプションを表示</string>
+    <string name="accessibility_resources_section">OCCCリソース</string>
+    <string name="accessibility_wheelchair">車椅子サービス</string>
+    <string name="accessibility_wheelchair_desc">無料の車椅子支援</string>
+    <string name="accessibility_listening">補聴支援装置</string>
+    <string name="accessibility_listening_desc">ゲストサービスで利用可能</string>
+    <string name="accessibility_service_animal">介助動物用エリア</string>
+    <string name="accessibility_service_animal_desc">指定エリアあり</string>
+    <string name="accessibility_parking">バリアフリー駐車場</string>
+    <string name="accessibility_parking_desc">ADA準拠の駐車場利用可能</string>
+    <string name="accessibility_contact_note">アクセシビリティに関する追加サポートは、(407) 685-9800のゲストサービスまでお問い合わせください。</string>
+
+    <!-- Map Settings Screen -->
+    <string name="map_settings_title">マップ設定</string>
+    <string name="map_style_section">マップスタイル</string>
+    <string name="map_style_standard">標準</string>
+    <string name="map_style_standard_desc">デフォルトのマップ表示</string>
+    <string name="map_style_satellite">衛星</string>
+    <string name="map_style_satellite_desc">航空写真</string>
+    <string name="map_style_hybrid">ハイブリッド</string>
+    <string name="map_style_hybrid_desc">ラベル付き衛星写真</string>
+    <string name="map_style_terrain">地形</string>
+    <string name="map_style_terrain_desc">地形表示</string>
+    <string name="map_display_section">表示オプション</string>
+    <string name="map_show_labels">ラベルを表示</string>
+    <string name="map_show_labels_desc">部屋とエリアの名前を表示</string>
+    <string name="map_show_traffic">交通情報を表示</string>
+    <string name="map_show_traffic_desc">リアルタイムの交通状況</string>
+    <string name="map_3d_buildings">3D建物</string>
+    <string name="map_3d_buildings_desc">建物のフットプリントを3Dで表示</string>
+    <string name="map_auto_rotate">自動回転</string>
+    <string name="map_auto_rotate_desc">進行方向に合わせてマップを回転</string>
+    <string name="map_show_on_map_section">マップに表示</string>
+    <string name="map_show_parking">駐車場</string>
+    <string name="map_show_parking_desc">駐車場の場所と空き状況</string>
+    <string name="map_show_restrooms">トイレ</string>
+    <string name="map_show_restrooms_desc">トイレの場所</string>
+    <string name="map_show_dining">食事</string>
+    <string name="map_show_dining_desc">レストランと売店</string>
+    <string name="map_show_atm">ATM</string>
+    <string name="map_show_atm_desc">ATMの場所</string>
+    <string name="map_show_accessibility">アクセシビリティ機能</string>
+    <string name="map_show_accessibility_desc">バリアフリールートと施設</string>
+    <string name="map_offline_section">オフラインマップ</string>
+    <string name="map_offline_enable">オフラインマップを有効化</string>
+    <string name="map_offline_enable_desc">オフライン使用のためにマップをダウンロード</string>
+    <string name="map_cache_size">キャッシュサイズ</string>
+    <string name="map_download_occc">OCCCマップをダウンロード</string>
+    <string name="map_last_updated">最終更新: %s</string>
+    <string name="map_never_updated">最終更新: なし</string>
+    <string name="map_clear_cache">マップキャッシュをクリア</string>
+    <string name="map_offline_note">オフラインマップにはストレージスペースが必要で、リアルタイム情報が含まれない場合があります。</string>
+
+    <!-- Sunny Chat -->
+    <string name="sunny_online">オンラインでお手伝いします</string>
+    <string name="sunny_greeting">こんにちは！Sunnyです</string>
+    <string name="sunny_description">オレンジカウンティコンベンションセンターのバーチャルガイド</string>
+    <string name="sunny_quick_questions">よくある質問</string>
+    <string name="sunny_ask_placeholder">Sunnyに質問…</string>
+    <string name="sunny_suggestion_parking">どこに駐車できますか？</string>
+    <string name="sunny_suggestion_dining">どんな食事オプションがありますか？</string>
+    <string name="sunny_suggestion_west">西館への行き方は？</string>
+    <string name="sunny_suggestion_events">今日はどんなイベントがありますか？</string>
+    <string name="sunny_suggestion_restrooms">トイレはどこですか？</string>
+    <string name="sunny_suggestion_sustainability">OCCCのサステナビリティについて教えて</string>
+
+    <!-- Home Screen Additional -->
+    <string name="home_virtual_guide">バーチャルガイド</string>
+    <string name="home_today_at_occc">今日のOCCC</string>
+    <string name="home_quick_access">クイックアクセス</string>
+    <string name="home_amenities_services">アメニティとサービス</string>
+    <string name="home_see_all">すべて見る</string>
+    <string name="home_events">イベント</string>
+    <string name="home_parking">駐車場</string>
+    <string name="home_dining">食事</string>
+    <string name="home_map">マップ</string>
+    <string name="home_services">サービス</string>
+
+    <!-- Services Screen Additional -->
+    <string name="services_parking_rate">$21.30/日</string>
+    <string name="services_ev_charging">EV充電可能</string>
+    <string name="services_business_services">ビジネスサービス</string>
+    <string name="services_guest_services">ゲストサービス</string>
+    <string name="services_amenities">アメニティ</string>
+
+    <string name="home_getting_here">行き方</string>
+    <string name="home_getting_here_desc">行き方と交通手段</string>
+    <string name="home_parking_lots">ロットとレート</string>
+    <string name="home_campus_map">キャンパスマップ</string>
+    <string name="home_campus_map_desc">OCCC に移動</string>
+    <string name="home_dining_desc">食べ物と飲み物</string>
+    <string name="home_district_navigator">地区ナビゲーター</string>
+    <string name="home_district_navigator_desc">I-Drive とエリアのヒント</string>
+    <string name="home_event_calendar">イベントカレンダー</string>
+    <string name="home_event_calendar_desc">何が起こっていますか</string>
+    <string name="home_happening_soon">もうすぐ起こります</string>
+    <string name="amenity_free_wifi">無料 Wi-Fi</string>
+    <string name="amenity_cashless">キャッシュレス会場</string>
+    <string name="amenity_first_aid">応急処置</string>
+    <string name="amenity_accessible">アクセシビリティ対応</string>
+    <string name="amenity_ev_charging">EVの充電</string>
+    <string name="planner_tools">イベントプランナーツール</string>
+    <string name="planner_venue_tours">会場見学</string>
+    <string name="planner_capacity_info">容量情報</string>
+    <string name="planner_catering_options">ケータリングオプション</string>
+    <string name="planner_av_equipment">A/V 装備</string>
+    <string name="planner_contact_sales">営業担当者へのお問い合わせ</string>
+    <string name="exhibitor_resources">出展者リソース</string>
+    <string name="exhibitor_booth_location">ブースの場所</string>
+    <string name="exhibitor_move_in_schedule">入居スケジュール</string>
+    <string name="exhibitor_shipping">発送と受け取り</string>
+    <string name="exhibitor_utilities">公共料金とサービス</string>
+    <string name="exhibitor_support">出展者サポート</string>
+    <string name="weather_location">フロリダ州オーランド</string>
+    <string name="weather_clear_skies">晴れた空</string>
+    <string name="weather_sunny">晴れ</string>
+    <string name="sign_in_view_account">自分のアカウントを表示する</string>
+    <string name="sign_in_user">ユーザー</string>
+    <string name="more_demo_mode">デモモード</string>
+    <string name="alert_dismiss">却下する</string>
+    <string name="events_this_week">今週</string>
+    <string name="events_this_month">今月</string>
+    <string name="events_three_months">3ヶ月</string>
+    <string name="action_apply">適用する</string>
+    <string name="home_reset_role">参加者ビューにリセット</string>
+    <string name="event_detail_room">部屋%1$s</string>
+    <string name="event_detail_about_title">このイベントについて</string>
+    <string name="event_detail_remove_schedule">スケジュールから削除</string>
+    <string name="calendar_google">Google</string>
+    <string name="calendar_outlook">Outlook</string>
+    <string name="calendar_other">他の</string>
+    <string name="poi_detail_title">場所の詳細</string>
+    <string name="poi_detail_room">部屋%1$s</string>
+    <string name="poi_detail_location">%1$s \u2022 %2$s</string>
+    <string name="poi_detail_amenities">アメニティ</string>
+    <string name="poi_detail_accessible">アクセシビリティ対応</string>
+    <string name="poi_detail_not_accessible">アクセス可能としてマークされていない</string>
+    <string name="poi_detail_view_on_map">地図で見る</string>
+    <string name="poi_detail_open_maps">マップで開く</string>
+    <string name="poi_detail_invalid">無効な場所</string>
+    <string name="poi_detail_load_failed">現在、この場所を読み込むことができません。</string>
+    <string name="services_food_dining">フード＆ダイニング</string>
+    <string name="services_dining_subtitle">60以上のオプション</string>
+    <string name="services_transportation_subtitle">ライドシェアなど</string>
+    <string name="services_business_services_subtitle">FedEx と印刷</string>
+    <string name="services_accessibility_subtitle">レンタル＆ルーム</string>
+    <string name="services_safety_subtitle">応急処置と年中無休の対応</string>
+    <string name="services_parking_information">駐車場のご案内</string>
+    <string name="services_parking_information_details">\u2022 標準駐車場: 1 日あたり 21.30 ドル\n\u2022 区画 A および B で EV 充電が可能\n\u2022 区画 C\n\u2022 の大型車駐車場 すべての入り口付近にあるバリアフリー駐車場</string>
+    <string name="services_parking_view_details">駐車場の詳細を見る</string>
+    <string name="services_parking_lot_north">北駐車場</string>
+    <string name="services_parking_lot_south">南駐車場</string>
+    <string name="services_parking_lot_west">西駐車場</string>
+    <string name="services_parking_status_available">利用可能</string>
+    <string name="services_parking_status_limited">限定</string>
+    <string name="services_parking_status_full">満杯</string>
+    <string name="services_parking_distance_nearby">0.3km</string>
+    <string name="services_parking_distance_short">0.5マイル</string>
+    <string name="services_parking_distance_far">0.6km</string>
+    <string name="services_dining_main_food_court">メインフードコート</string>
+    <string name="services_dining_main_food_court_location">North Concourse、レベル 1</string>
+    <string name="services_dining_main_food_court_hours">午前7時～午後9時</string>
+    <string name="services_dining_main_food_court_type">さまざまな料理</string>
+    <string name="services_dining_starbucks">スターバックス</string>
+    <string name="services_dining_starbucks_location">West Building ロビー</string>
+    <string name="services_dining_starbucks_hours">午前6時～午後8時</string>
+    <string name="services_dining_starbucks_type">コーヒーと軽食</string>
+    <string name="services_dining_grill">ザ・グリル</string>
+    <string name="services_dining_grill_location">South Concourse、レベル 2</string>
+    <string name="services_dining_grill_hours">午前11時～午後3時</string>
+    <string name="services_dining_grill_type">アメリカ料理</string>
+    <string name="services_dining_view_menus">全メニューと営業時間を表示</string>
+    <string name="services_dining_view_portfolio">ダイニングポートフォリオを見る</string>
+    <string name="services_dining_event_catering">イベントケータリング</string>
+    <string name="services_dining_call_occc">OCCC に電話してください</string>
+    <string name="services_dining_view_online">オンラインで見る</string>
+    <string name="transport_rideshare">ライドシェア</string>
+    <string name="transport_rideshare_desc">Uber/Lyft 正面玄関でのお迎え</string>
+    <string name="transport_shuttle">シャトル</string>
+    <string name="transport_shuttle_desc">周辺ホテルからの無料シャトルバス</string>
+    <string name="transport_trolley">I-Drive Trolley</string>
+    <string name="transport_trolley_desc">南口に停車します</string>
+    <string name="transport_rental_car">レンタカー</string>
+    <string name="transport_rental_car_desc">現地レンタル代理店も利用可能</string>
+    <string name="transport_uber">Uber</string>
+    <string name="transport_lyft">Lyft</string>
+    <string name="accessibility_title">ADA サービス</string>
+    <string name="accessibility_intro">OCCC は、すべてのゲストにアクセスしやすい体験を提供することに尽力しています。</string>
+    <string name="accessibility_service_wheelchair">各インフォメーションデスクにて車椅子の貸し出しを行っております</string>
+    <string name="accessibility_service_restrooms">各階に多目的トイレあり</string>
+    <string name="accessibility_service_elevators">館内各所にエレベーターを設置</string>
+    <string name="accessibility_service_hearing_loop">会議室のヒアリングループシステム</string>
+    <string name="accessibility_service_asl">リクエストに応じて ASL 通訳を利用可能</string>
+    <string name="accessibility_service_animals">介助動物歓迎</string>
+    <string name="accessibility_rental_title">車椅子とスクーターのレンタル</string>
+    <string name="accessibility_rental_description">車椅子とスクーターは、両方のコンコースの FedEx Office の場所にある Scootaround を通じてレンタルできます。</string>
+    <string name="accessibility_rental_phone">1-888-441-7575</string>
+    <string name="services_safety_title">安全性に関する情報</string>
+    <string name="services_emergency_call">緊急通報：911</string>
+    <string name="services_security_phone">セキュリティ: (407) 685-9800</string>
+    <string name="services_first_aid_locations">応急処置場所</string>
+    <string name="services_first_aid_north">North Concourse - 登録付近のレベル 1</string>
+    <string name="services_first_aid_south">South Concourse - レベル 2、ホール F 付近</string>
+    <string name="services_first_aid_west">West Building - レベル 3 ロビー</string>
+    <string name="services_security_call">OCCC セキュリティに電話する</string>
+    <string name="services_wifi_title">Wi-Fi アクセス</string>
+    <string name="services_wifi_free">無料 Wi-Fi</string>
+    <string name="services_wifi_network_name">ネットワーク名</string>
+    <string name="services_wifi_network_value">OCCC-Guest</string>
+    <string name="services_wifi_password_label">パスワード</string>
+    <string name="services_wifi_password_value">パスワードは必要ありません</string>
+    <string name="services_wifi_instructions">ネットワークに接続し、ブラウザの利用規約に同意してオンラインに接続します。</string>
+    <string name="services_business_services_title">ビジネスサービス</string>
+    <string name="services_business_services_fedex">FedEx Office</string>
+    <string name="services_business_services_atm_title">ATMの場所</string>
+    <string name="services_business_services_atm_details">ATM は、Guest Services 近くのコンコースと West Building ロビーの両方でご利用いただけます。</string>
+    <string name="home_visit_orlando">Visit Orlando</string>
+    <string name="home_switch_to_attendee">出席者ビューに切り替える</string>
+    <string name="planner_event_planning_guide">イベント企画ガイド</string>
+    <string name="planner_event_planning_guide_desc">包括的な計画リソース</string>
+    <string name="planner_interactive_floor_plans">インタラクティブなフロアプラン</string>
+    <string name="planner_interactive_floor_plans_desc">会場のレイアウトを調べる</string>
+    <string name="planner_request_for_proposal">提案依頼書</string>
+    <string name="planner_request_for_proposal_desc">RFP をオンラインで送信する</string>
+    <string name="planner_chapin_theater">Chapin Theater</string>
+    <string name="planner_chapin_theater_desc">2,643 席の公演会場</string>
+    <string name="planner_rigging_guidelines">リギングのガイドライン</string>
+    <string name="planner_rigging_guidelines_desc">技術仕様</string>
+    <string name="planner_marketing_toolbox">マーケティングツールボックス</string>
+    <string name="planner_marketing_toolbox_desc">ロゴ、写真、リソース</string>
+    <string name="planner_service_partners">サービスパートナー</string>
+    <string name="planner_partner_food_beverage">食べ物と飲み物</string>
+    <string name="planner_partner_food_beverage_desc">Sodexo Live</string>
+    <string name="planner_partner_audio_visual">視聴覚</string>
+    <string name="planner_partner_audio_visual_desc">LMG サービス</string>
+    <string name="planner_partner_shipping_print">発送と印刷</string>
+    <string name="planner_partner_shipping_print_desc">FedEx Office</string>
+    <string name="planner_partner_wifi">Wi-Fi とインターネット</string>
+    <string name="planner_partner_wifi_desc">Smart City Networks</string>
+    <string name="planner_partner_digital_signage">デジタルサイネージ</string>
+    <string name="planner_partner_digital_signage_desc">現場展示品</string>
+    <string name="planner_partner_sustainability">サステナビリティ</string>
+    <string name="planner_partner_sustainability_desc">グリーンミーティング</string>
+    <string name="planner_contact_sales_desc">1-800-345-9845 | sales@occc.net</string>
+    <string name="exhibitor_exclusive_services">特別なサービス</string>
+    <string name="exhibitor_service_electricity">電気</string>
+    <string name="exhibitor_service_rigging">リギング</string>
+    <string name="exhibitor_service_water">水</string>
+    <string name="exhibitor_service_gas">ガス</string>
+    <string name="exhibitor_service_compressed_air">圧縮空気</string>
+    <string name="exhibitor_service_cable_tv">ケーブルテレビ</string>
+    <string name="exhibitor_order_services">注文サービス</string>
+    <string name="exhibitor_online_ordering_portal">オンライン注文ポータル</string>
+    <string name="exhibitor_online_ordering_portal_desc">すべての出展者サービスを注文する</string>
+    <string name="exhibitor_utility_orders">公共事業の注文</string>
+    <string name="exhibitor_utility_orders_desc">電気、水道、ガスなど</string>
+    <string name="exhibitor_aerial_rigging">空中索具</string>
+    <string name="exhibitor_aerial_rigging_desc">オンラインで即時確認</string>
+    <string name="exhibitor_shipping_print">発送と印刷</string>
+    <string name="exhibitor_shipping_print_desc">FedEx Office サービス</string>
+    <string name="exhibitor_wifi">Wi-Fi とインターネット</string>
+    <string name="exhibitor_wifi_desc">Smart City 接続</string>
+    <string name="exhibitor_guidelines">出展者ガイドライン</string>
+    <string name="exhibitor_guidelines_desc">ルール、規制、情報</string>
+    <string name="exhibitor_food_beverage">食べ物と飲み物</string>
+    <string name="exhibitor_food_beverage_desc">Sodexo Live ケータリング</string>
+    <string name="exhibitor_digital_signage">デジタルサイネージ</string>
+    <string name="exhibitor_digital_signage_desc">オンサイトでブランドを宣伝する</string>
+    <string name="exhibitor_av_services">A/V サービス</string>
+    <string name="exhibitor_av_services_desc">LMG オーディオとビジュアル</string>
+    <string name="exhibitor_contact_title">出展者サービス</string>
+    <string name="exhibitor_contact_desc">(407) 685-9824 | Exhibit.Services@occc.net</string>
+    <string name="exhibitor_chat">ライブチャット</string>
+    <string name="action_call">電話</string>
+    <string name="action_email">電子メール</string>
+    <string name="sunny_card_kicker">あなたの OCCC 仮想</string>
+    <string name="sunny_card_title">ガイドさん、サニーさん！</string>
+    <string name="sunny_card_placeholder">サニーはどのようにあなたを助けることができますか？</string>
+</resources>

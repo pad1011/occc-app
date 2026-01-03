@@ -1,0 +1,1090 @@
+openapi: 3.0.3
+info:
+  title: OCCC Mobile App API
+  description: |
+    Backend API specification for Orange County Convention Center mobile apps (iOS and Android).
+
+    ## Authentication
+    All authenticated endpoints require a Bearer token in the Authorization header.
+
+    ## Required Headers
+    - `X-Correlation-ID`: UUID for request tracing (all requests)
+    - `X-Request-ID`: UUID for idempotency (POST/PUT/PATCH/DELETE only)
+    - `X-Platform`: "ios" or "android"
+    - `X-App-Version`: App version string
+
+    ## Error Handling
+    All errors return a standard envelope with code, message, and optional details.
+  version: 1.1.0
+
+x-document-change-log:
+  - date: 2025-12-29
+    change: Removed /auth/google; expanded /auth/login for optional provider-based login
+    reason: Align auth endpoints with contract and Android gating
+
+servers:
+  - url: https://dev-api.occc.net/v1/
+    description: Development
+  - url: https://staging-api.occc.net/v1/
+    description: Staging
+  - url: https://api.occc.net/v1/
+    description: Production
+
+tags:
+  - name: Authentication
+  - name: Users
+  - name: Devices
+  - name: Categories
+  - name: Reports
+  - name: Events
+  - name: POIs
+  - name: Maps
+  - name: Navigation
+  - name: Alerts
+  - name: Weather
+  - name: Chat
+  - name: Emergency
+
+paths:
+  /auth/login:
+    post:
+      tags: [Authentication]
+      summary: Email/password or provider login (optional)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/LoginRequest'
+      responses:
+        '200':
+          description: Authentication successful
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AuthResponse'
+        '401':
+          description: Invalid credentials
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+
+  /auth/register:
+    post:
+      tags: [Authentication]
+      summary: Email/password registration (optional)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/RegisterRequest'
+      responses:
+        '200':
+          description: Registration successful
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AuthResponse'
+
+  /auth/apple:
+    post:
+      tags: [Authentication]
+      summary: Sign in with Apple (iOS)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/AppleSignInRequest'
+      responses:
+        '200':
+          description: Authentication successful
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AuthResponse'
+
+  /auth/refresh:
+    post:
+      tags: [Authentication]
+      summary: Refresh access token
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [refresh_token]
+              properties:
+                refresh_token:
+                  type: string
+      responses:
+        '200':
+          description: Token refreshed
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AuthResponse'
+
+  /auth/logout:
+    delete:
+      tags: [Authentication]
+      summary: Logout and invalidate tokens
+      security:
+        - bearerAuth: []
+      responses:
+        '204':
+          description: Successfully logged out
+
+  /auth/me:
+    get:
+      tags: [Authentication]
+      summary: Get current user info
+      security:
+        - bearerAuth: []
+      responses:
+        '200':
+          description: Current user info
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/UserProfile'
+
+  /users/me:
+    get:
+      tags: [Users]
+      summary: Get profile
+      security:
+        - bearerAuth: []
+      responses:
+        '200':
+          description: User profile
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/UserProfile'
+    put:
+      tags: [Users]
+      summary: Update profile
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/UserProfileUpdate'
+      responses:
+        '200':
+          description: Updated profile
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/UserProfile'
+    delete:
+      tags: [Users]
+      summary: Delete account
+      security:
+        - bearerAuth: []
+      responses:
+        '204':
+          description: Account deleted
+
+  /users/me/devices:
+    post:
+      tags: [Devices]
+      summary: Register device for push notifications
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/DeviceRegistrationRequest'
+      responses:
+        '201':
+          description: Device registered
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/DeviceRegistrationResponse'
+
+  /users/me/devices/{device_id}:
+    delete:
+      tags: [Devices]
+      summary: Unregister device
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: device_id
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '204':
+          description: Device unregistered
+
+  /users/me/devices/{device_id}/preferences:
+    put:
+      tags: [Devices]
+      summary: Update notification preferences
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: device_id
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/NotificationPreferences'
+      responses:
+        '200':
+          description: Preferences updated
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/NotificationPreferences'
+
+  /categories:
+    get:
+      tags: [Categories]
+      summary: Get report categories
+      responses:
+        '200':
+          description: Category list
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Category'
+
+  /reports:
+    post:
+      tags: [Reports]
+      summary: Create report
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ReportCreateRequest'
+      responses:
+        '201':
+          description: Report created
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ReportSummary'
+
+  /reports/mine:
+    get:
+      tags: [Reports]
+      summary: List my reports
+      security:
+        - bearerAuth: []
+      responses:
+        '200':
+          description: Report list
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/ReportSummary'
+
+  /reports/{report_id}:
+    get:
+      tags: [Reports]
+      summary: Get report detail
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: report_id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Report detail
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ReportSummary'
+
+  /reports/{report_id}/photos:
+    post:
+      tags: [Reports]
+      summary: Upload report photo
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: report_id
+          in: path
+          required: true
+          schema:
+            type: string
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              properties:
+                file:
+                  type: string
+                  format: binary
+                caption:
+                  type: string
+      responses:
+        '201':
+          description: Photo uploaded
+
+  /reports/{report_id}/status:
+    get:
+      tags: [Reports]
+      summary: Get report status
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: report_id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Report status
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ReportStatus'
+
+  /reports/{report_id}/resolution:
+    post:
+      tags: [Reports]
+      summary: Mark report resolved
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: report_id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Resolution updated
+
+  /reports/{report_id}/comments:
+    post:
+      tags: [Reports]
+      summary: Add report comment
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: report_id
+          in: path
+          required: true
+          schema:
+            type: string
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [comment]
+              properties:
+                comment:
+                  type: string
+      responses:
+        '201':
+          description: Comment added
+
+  /reports/{report_id}/flag:
+    post:
+      tags: [Reports]
+      summary: Flag report
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: report_id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Report flagged
+
+  /alerts:
+    get:
+      tags: [Alerts]
+      summary: Get active alerts
+      responses:
+        '200':
+          description: List of active alerts
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Alert'
+
+  /weather:
+    get:
+      tags: [Weather]
+      summary: Get current weather
+      responses:
+        '200':
+          description: Weather snapshot
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Weather'
+
+  /chat:
+    post:
+      tags: [Chat]
+      summary: Send message to AI assistant
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ChatRequest'
+      responses:
+        '200':
+          description: AI response
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ChatResponse'
+
+  /emergency/status:
+    get:
+      tags: [Emergency]
+      summary: Emergency status
+      responses:
+        '200':
+          description: Status
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/EmergencyStatus'
+
+  /emergency/resources:
+    get:
+      tags: [Emergency]
+      summary: Emergency resources
+      responses:
+        '200':
+          description: Resource list
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/EmergencyResource'
+
+  /pois:
+    get:
+      tags: [POIs]
+      summary: List POIs
+      parameters:
+        - name: building
+          in: query
+          schema:
+            type: string
+        - name: floor
+          in: query
+          schema:
+            type: string
+        - name: type
+          in: query
+          schema:
+            type: string
+      responses:
+        '200':
+          description: POI list
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/POI'
+
+  /pois/{id}:
+    get:
+      tags: [POIs]
+      summary: POI detail
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: POI
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/POI'
+
+  /pois/search:
+    get:
+      tags: [POIs]
+      summary: Search POIs
+      parameters:
+        - name: q
+          in: query
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: POI list
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/POI'
+
+  /maps/campus:
+    get:
+      tags: [Maps]
+      summary: Campus map
+      responses:
+        '200':
+          description: Campus map
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/MapData'
+
+  /maps/floor/{building}/{floor}:
+    get:
+      tags: [Maps]
+      summary: Floor map
+      parameters:
+        - name: building
+          in: path
+          required: true
+          schema:
+            type: string
+        - name: floor
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Floor map
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/MapData'
+
+  /navigation/route:
+    get:
+      tags: [Navigation]
+      summary: Navigation route
+      parameters:
+        - name: from
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: to
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: accessible
+          in: query
+          required: false
+          schema:
+            type: boolean
+      responses:
+        '200':
+          description: Route
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Route'
+
+  /plugins_events_events_by_date/find/:
+    get:
+      tags: [Events]
+      summary: List events by date
+      servers:
+        - url: https://events.occc.net/includes/rest_v2/
+      parameters:
+        - name: start_date
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: end_date
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: categories
+          in: query
+          required: false
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Events wrapper
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/EventsResponse'
+
+  /plugins_events_events/{id}:
+    get:
+      tags: [Events]
+      summary: Event detail
+      servers:
+        - url: https://events.occc.net/includes/rest_v2/
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Event detail
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Event'
+
+  /plugins_events_events/search/:
+    get:
+      tags: [Events]
+      summary: Search events
+      servers:
+        - url: https://events.occc.net/includes/rest_v2/
+      parameters:
+        - name: q
+          in: query
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Events wrapper
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/EventsResponse'
+
+  /plugins_events_events/featured/:
+    get:
+      tags: [Events]
+      summary: Featured events
+      servers:
+        - url: https://events.occc.net/includes/rest_v2/
+      responses:
+        '200':
+          description: Events wrapper
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/EventsResponse'
+
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+
+  schemas:
+    ErrorResponse:
+      type: object
+      properties:
+        code:
+          type: string
+        message:
+          type: string
+        details:
+          type: object
+          additionalProperties:
+            type: string
+
+    LoginRequest:
+      type: object
+      description: Either email/password or provider-based login.
+      properties:
+        email:
+          type: string
+          format: email
+        password:
+          type: string
+        provider:
+          type: string
+          enum: [google]
+        id_token:
+          type: string
+        platform:
+          type: string
+          enum: [android]
+        package_name:
+          type: string
+
+    RegisterRequest:
+      type: object
+      required: [email, password]
+      properties:
+        email:
+          type: string
+          format: email
+        password:
+          type: string
+        name:
+          type: string
+
+    AppleSignInRequest:
+      type: object
+      required: [identity_token, authorization_code, platform, bundle_id]
+      properties:
+        identity_token:
+          type: string
+        authorization_code:
+          type: string
+        platform:
+          type: string
+          enum: [ios]
+        bundle_id:
+          type: string
+
+    AuthResponse:
+      type: object
+      properties:
+        access_token:
+          type: string
+        refresh_token:
+          type: string
+        expires_in:
+          type: integer
+        token_type:
+          type: string
+        user:
+          $ref: '#/components/schemas/UserProfile'
+
+    UserProfile:
+      type: object
+      properties:
+        id:
+          type: string
+        email:
+          type: string
+          nullable: true
+        name:
+          type: string
+          nullable: true
+        created_at:
+          type: string
+          format: date-time
+
+    UserProfileUpdate:
+      type: object
+      properties:
+        email:
+          type: string
+          format: email
+        name:
+          type: string
+
+    DeviceRegistrationRequest:
+      type: object
+      required: [push_token, platform]
+      properties:
+        push_token:
+          type: string
+        platform:
+          type: string
+          enum: [ios, android]
+        os_version:
+          type: string
+        app_version:
+          type: string
+        device_model:
+          type: string
+        locale:
+          type: string
+        timezone:
+          type: string
+
+    DeviceRegistrationResponse:
+      type: object
+      properties:
+        device_id:
+          type: string
+        created_at:
+          type: string
+          format: date-time
+        preferences:
+          $ref: '#/components/schemas/NotificationPreferences'
+
+    NotificationPreferences:
+      type: object
+      properties:
+        event_reminders:
+          type: boolean
+        parking_alerts:
+          type: boolean
+        announcements:
+          type: boolean
+        emergency_alerts:
+          type: boolean
+        marketing_updates:
+          type: boolean
+
+    Category:
+      type: object
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        description:
+          type: string
+          nullable: true
+
+    ReportCreateRequest:
+      type: object
+      required: [category_id, title, description]
+      properties:
+        category_id:
+          type: string
+        title:
+          type: string
+        description:
+          type: string
+        metadata:
+          type: object
+          additionalProperties:
+            type: string
+
+    ReportSummary:
+      type: object
+      properties:
+        id:
+          type: string
+        status:
+          type: string
+        created_at:
+          type: string
+          format: date-time
+
+    ReportStatus:
+      type: object
+      properties:
+        id:
+          type: string
+        status:
+          type: string
+        updated_at:
+          type: string
+          format: date-time
+
+    Event:
+      type: object
+      properties:
+        id:
+          type: string
+        title:
+          type: string
+        description:
+          type: string
+          nullable: true
+        start_date:
+          type: string
+          format: date-time
+        end_date:
+          type: string
+          format: date-time
+        location:
+          type: object
+          properties:
+            building:
+              type: string
+            room_code:
+              type: string
+              nullable: true
+            display_name:
+              type: string
+        image_url:
+          type: string
+          nullable: true
+        website_url:
+          type: string
+          nullable: true
+        categories:
+          type: array
+          items:
+            type: string
+        is_featured:
+          type: boolean
+
+    EventsResponse:
+      type: object
+      properties:
+        events:
+          type: array
+          items:
+            $ref: '#/components/schemas/Event'
+        total:
+          type: integer
+        page:
+          type: integer
+        per_page:
+          type: integer
+
+    POI:
+      type: object
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        room_code:
+          type: string
+          nullable: true
+        description:
+          type: string
+          nullable: true
+        type:
+          type: string
+        location:
+          type: object
+        amenities:
+          type: array
+          items:
+            type: string
+        is_accessible:
+          type: boolean
+
+    MapData:
+      type: object
+      description: Map schema differs by platform; align before production.
+
+    Route:
+      type: object
+      description: Route schema matches Android Route.kt
+
+    Alert:
+      type: object
+      properties:
+        id:
+          type: string
+        title:
+          type: string
+        message:
+          type: string
+        type:
+          type: string
+        priority:
+          type: string
+        created_at:
+          type: string
+          format: date-time
+        expires_at:
+          type: string
+          format: date-time
+          nullable: true
+        action_url:
+          type: string
+          nullable: true
+        action_label:
+          type: string
+          nullable: true
+
+    Weather:
+      type: object
+      description: Weather snapshot schema (see Weather models)
+
+    ChatRequest:
+      type: object
+      properties:
+        message:
+          type: string
+        conversation_id:
+          type: string
+          nullable: true
+        context:
+          type: object
+          properties:
+            current_location:
+              type: string
+              nullable: true
+            current_event:
+              type: string
+              nullable: true
+
+    ChatResponse:
+      type: object
+      properties:
+        message:
+          type: string
+        conversation_id:
+          type: string
+        suggested_actions:
+          type: array
+          items:
+            type: object
+            properties:
+              type:
+                type: string
+              label:
+                type: string
+              target:
+                type: string
+
+    EmergencyStatus:
+      type: object
+      properties:
+        level:
+          type: string
+        message:
+          type: string
+        updated_at:
+          type: string
+          format: date-time
+
+    EmergencyResource:
+      type: object
+      properties:
+        id:
+          type: string
+        title:
+          type: string
+        description:
+          type: string
+        url:
+          type: string

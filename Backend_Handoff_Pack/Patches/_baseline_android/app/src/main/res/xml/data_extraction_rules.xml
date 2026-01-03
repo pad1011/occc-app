@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Include preferences -->
+        <include domain="sharedpref" path="."/>
+        <!-- Include database -->
+        <include domain="database" path="."/>
+        <!-- Exclude secure storage -->
+        <exclude domain="sharedpref" path="occc_secure_prefs.xml"/>
+        <exclude domain="sharedpref" path="secure_prefs.xml"/>
+        <!-- Exclude DataStore (contains device and preference data) -->
+        <exclude domain="file" path="datastore/occc_preferences.preferences_pb"/>
+    </cloud-backup>
+    <device-transfer>
+        <include domain="sharedpref" path="."/>
+        <include domain="database" path="."/>
+        <exclude domain="sharedpref" path="occc_secure_prefs.xml"/>
+        <exclude domain="sharedpref" path="secure_prefs.xml"/>
+        <exclude domain="file" path="datastore/occc_preferences.preferences_pb"/>
+    </device-transfer>
+</data-extraction-rules>

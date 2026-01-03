@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Sunny Mascot -->
+    <!-- Scaled down to fit within safety zone (66dp safe zone in 108dp canvas) -->
+    <item android:width="72dp" android:height="72dp" android:gravity="center_horizontal|top" android:top="12dp" android:drawable="@drawable/sunny_leaf" />
+
+    <!-- OCCC Text -->
+    <item android:drawable="@drawable/ic_occc_text" />
+</layer-list>

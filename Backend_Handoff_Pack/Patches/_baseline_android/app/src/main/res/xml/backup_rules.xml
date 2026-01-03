@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Include preferences -->
+    <include domain="sharedpref" path="."/>
+    <!-- Include database -->
+    <include domain="database" path="."/>
+    <!-- Exclude secure storage -->
+    <exclude domain="sharedpref" path="occc_secure_prefs.xml"/>
+    <exclude domain="sharedpref" path="secure_prefs.xml"/>
+    <!-- Exclude DataStore (contains device and preference data) -->
+    <exclude domain="file" path="datastore/occc_preferences.preferences_pb"/>
+    <!-- Exclude cache -->
+    <exclude domain="cache" path="."/>
+    <!-- Exclude external files -->
+    <exclude domain="external" path="."/>
+</full-backup-content>

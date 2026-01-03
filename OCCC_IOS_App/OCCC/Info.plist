@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDisplayName</key>
+    <string>OCCC Navigator</string>
+    <key>CFBundleName</key>
+    <string>OCCC Navigator</string>
+    <key>NSCalendarsUsageDescription</key>
+    <string>OCCC uses your calendar to add event reminders for conferences, shows, and meetings at the Orange County Convention Center.</string>
+    <key>NSCalendarsFullAccessUsageDescription</key>
+    <string>OCCC uses your calendar to add event reminders for conferences, shows, and meetings at the Orange County Convention Center.</string>
+    <key>NSCameraUsageDescription</key>
+    <string>OCCC uses your camera to scan QR codes for event check-in and quick access to venue locations.</string>
+    <key>UIBackgroundModes</key>
+    <array>
+        <string>remote-notification</string>
+    </array>
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleURLName</key>
+            <string>com.occc.app</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>occc</string>
+            </array>
+        </dict>
+    </array>
+</dict>
+</plist>

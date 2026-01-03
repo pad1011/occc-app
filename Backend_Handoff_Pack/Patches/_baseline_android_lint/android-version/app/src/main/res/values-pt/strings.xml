@@ -1,0 +1,630 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OCCC</string>
+    <string name="app_full_name">Centro de Convenções do Condado de Orange</string>
+    <string name="app_tagline">O principal local de reuniões da América</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Início</string>
+    <string name="nav_map">Mapa</string>
+    <string name="nav_events">Eventos</string>
+    <string name="nav_services">Serviços</string>
+    <string name="nav_more">Mais</string>
+
+    <!-- Home Screen -->
+    <string name="home_welcome">Bem-vindo ao OCCC</string>
+    <string name="home_how_can_we_help">Como podemos ajudá-lo hoje?</string>
+    <string name="home_role_attendee">Participante</string>
+    <string name="home_role_attendee_desc">Encontrar eventos, navegar pelo local</string>
+    <string name="home_role_planner">Organizador de Eventos</string>
+    <string name="home_role_planner_desc">Planejar e gerenciar seu evento</string>
+    <string name="home_role_exhibitor">Expositor</string>
+    <string name="home_role_exhibitor_desc">Montar e gerenciar seu estande</string>
+    <string name="home_quick_actions">Ações Rápidas</string>
+    <string name="home_featured_events">Eventos em Destaque</string>
+
+    <!-- Map Screen -->
+    <string name="map_title">Mapa</string>
+    <string name="map_loading">Carregando mapa…</string>
+    <string name="map_error">Não foi possível carregar o mapa</string>
+    <string name="map_search_placeholder">Buscar um local…</string>
+    <string name="map_floor_selection">Selecionar Andar</string>
+    <string name="map_filters">Filtros</string>
+
+    <!-- Events Screen -->
+    <string name="events_title">Eventos</string>
+    <string name="events_search_placeholder">Buscar eventos…</string>
+    <string name="events_filter">Filtrar</string>
+    <string name="events_calendar">Calendário</string>
+    <string name="events_today">Hoje</string>
+    <string name="events_upcoming">Próximos</string>
+    <string name="events_no_events">Nenhum evento encontrado</string>
+    <string name="events_view_grid">Visualização em Grade</string>
+    <string name="events_view_list">Visualização em Lista</string>
+    <string name="events_view_map">Visualização no Mapa</string>
+
+    <!-- Event Detail -->
+    <string name="event_detail_about">Sobre</string>
+    <string name="event_detail_schedule">Programação</string>
+    <string name="event_detail_location">Localização</string>
+    <string name="event_detail_directions">Como Chegar</string>
+    <string name="event_detail_add_calendar">Adicionar ao Calendário</string>
+    <string name="event_detail_add_schedule">Adicionar à Minha Programação</string>
+    <string name="event_detail_share">Compartilhar</string>
+    <string name="event_detail_website">Visitar Site</string>
+
+    <!-- Services Screen -->
+    <string name="services_title">Serviços</string>
+    <string name="services_parking">Estacionamento</string>
+    <string name="services_dining">Alimentação</string>
+    <string name="services_transportation">Transporte</string>
+    <string name="services_accessibility">Acessibilidade</string>
+    <string name="services_safety">Segurança</string>
+    <string name="services_wifi">Wi-fi</string>
+    <string name="services_first_aid">Primeiros Socorros</string>
+    <string name="services_lost_found">Achados e Perdidos</string>
+    <string name="services_atm">Caixa Eletrônico</string>
+    <string name="services_business_center">Centro de Negócios</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_title">Pergunte ao Sunny</string>
+    <string name="chat_assistant_name">Ensolarado</string>
+    <string name="chat_input_placeholder">Pergunte-me qualquer coisa…</string>
+    <string name="chat_welcome_message">Olá! Eu sou o Sunny, seu assistente do OCCC. Como posso ajudá-lo hoje?</string>
+    <string name="chat_suggestions_title">Perguntas Sugeridas</string>
+    <string name="chat_suggestion_events">Quais eventos estão acontecendo hoje?</string>
+    <string name="chat_suggestion_parking">Onde posso estacionar?</string>
+    <string name="chat_suggestion_food">Onde posso encontrar comida?</string>
+    <string name="chat_suggestion_directions">Como chego ao Edifício Oeste?</string>
+
+    <!-- More Screen -->
+    <string name="more_title">Mais</string>
+    <string name="more_my_stuff">Minhas Coisas</string>
+    <string name="more_favorites">Favoritos</string>
+    <string name="more_favorites_desc">Seus locais e eventos salvos</string>
+    <string name="more_schedule">Minha Programação</string>
+    <string name="more_schedule_desc">Sua programação pessoal de eventos</string>
+    <string name="more_notifications">Notificações</string>
+    <string name="more_notifications_desc">Gerenciar seus alertas</string>
+    <string name="more_settings">Configurações</string>
+    <string name="more_about">Sobre o OCCC</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Configurações</string>
+    <string name="settings_language">Idioma</string>
+    <string name="settings_high_contrast">Modo de Alto Contraste</string>
+    <string name="settings_high_contrast_desc">Aumentar o contraste de cores para melhor visibilidade</string>
+    <string name="settings_reduce_motion">Reduzir Movimento</string>
+    <string name="settings_reduce_motion_desc">Minimizar animações</string>
+    <string name="settings_voice_guidance">Orientação por Voz</string>
+    <string name="settings_voice_guidance_desc">Assistência de navegação por áudio</string>
+    <string name="settings_interactive_map">Mapa Interativo</string>
+    <string name="settings_interactive_map_desc">Usar mapa 3D interativo (requer internet)</string>
+    <string name="settings_demo_mode">Modo de Demonstração</string>
+    <string name="settings_demo_mode_desc">Usar dados de exemplo para teste</string>
+
+    <!-- Account -->
+    <string name="account_title">Conta</string>
+    <string name="account_sign_in">Entrar</string>
+    <string name="account_sign_out">Sair</string>
+    <string name="account_sign_in_google">Continuar com Google</string>
+    <string name="account_welcome">Bem-vindo ao OCCC</string>
+    <string name="account_sign_in_benefits">Entre para salvar seus favoritos, sincronizar sua programação e receber recomendações personalizadas.</string>
+    <string name="account_guest_note">Você também pode usar o aplicativo sem entrar. Alguns recursos podem ser limitados.</string>
+
+    <!-- About -->
+    <string name="about_title">Sobre o OCCC</string>
+    <string name="about_address_line1">9800International Drive</string>
+    <string name="about_address_line2">Orlando, FL 32819</string>
+    <string name="about_phone">(407) 685-9800</string>
+    <string name="about_website">www.occc.net</string>
+    <string name="about_description">O Orange County Convention Center (OCCC) é o segundo maior centro de convenções dos Estados Unidos, com mais de 650.000 metros quadrados de espaço bruto.</string>
+
+    <!-- Search -->
+    <string name="search_title">Buscar</string>
+    <string name="search_placeholder">Buscar eventos, locais…</string>
+    <string name="search_quick_search">Busca Rápida</string>
+    <string name="search_results_count">%d resultados</string>
+    <string name="search_no_results">Nenhum resultado encontrado</string>
+
+    <!-- Common -->
+    <string name="action_back">Voltar</string>
+    <string name="action_close">Fechar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_done">Concluído</string>
+    <string name="action_save">Salvar</string>
+    <string name="action_retry">Tentar Novamente</string>
+    <string name="action_refresh">Atualizar</string>
+    <string name="action_search">Buscar</string>
+    <string name="action_filter">Filtrar</string>
+    <string name="action_share">Compartilhar</string>
+
+    <!-- Errors -->
+    <string name="error_generic">Algo deu errado. Por favor, tente novamente.</string>
+    <string name="error_network">Erro de rede. Por favor, verifique sua conexão.</string>
+    <string name="error_server">Erro de servidor. Por favor, tente novamente mais tarde.</string>
+    <string name="error_not_found">Não encontrado</string>
+
+    <!-- Loading -->
+    <string name="loading">Carregando…</string>
+    <string name="loading_events">Carregando eventos…</string>
+    <string name="loading_map">Carregando mapa…</string>
+
+    <!-- Offline -->
+    <string name="offline_banner">Você está offline. Alguns recursos podem ser limitados.</string>
+    <string name="offline_cached_data">Exibindo dados em cache</string>
+
+    <!-- Demo Mode -->
+    <string name="demo_mode_badge">Modo de Demonstração</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_back">Voltar</string>
+    <string name="accessibility_close">Fechar</string>
+    <string name="accessibility_menu">Abrir menu</string>
+    <string name="accessibility_search">Buscar</string>
+    <string name="accessibility_filter">Abrir filtros</string>
+    <string name="accessibility_favorite">Adicionar aos favoritos</string>
+    <string name="accessibility_unfavorite">Remover dos favoritos</string>
+    <string name="accessibility_directions">Obter direções</string>
+
+    <!-- Languages -->
+    <string name="lang_english">Inglês</string>
+    <string name="lang_spanish">Espanhol</string>
+    <string name="lang_french">Francês</string>
+    <string name="lang_portuguese">Português</string>
+
+    <!-- POI Types -->
+    <string name="poi_restroom">Banheiro</string>
+    <string name="poi_food">Alimentação</string>
+    <string name="poi_parking">Estacionamento</string>
+    <string name="poi_info">Informação</string>
+    <string name="poi_atm">Caixa Eletrônico</string>
+    <string name="poi_first_aid">Primeiros Socorros</string>
+    <string name="poi_elevator">Elevador</string>
+    <string name="poi_escalator">Escada Rolante</string>
+    <string name="poi_entrance">Entrada</string>
+    <string name="poi_exit">Saída</string>
+
+    <!-- Buildings -->
+    <string name="building_west">Edifício Oeste</string>
+    <string name="building_north_south">Edifício Norte/Sul</string>
+    <string name="building_north_concourse">Hall Norte</string>
+    <string name="building_south_concourse">Hall Sul</string>
+
+    <!-- More Screen - Sections -->
+    <string name="more_sign_in">Entrar</string>
+    <string name="more_sign_in_desc">Sincronizar favoritos e programação</string>
+    <string name="more_my_occc">MEU OCCC</string>
+    <string name="more_information">INFORMAÇÕES</string>
+    <string name="more_contact_us">Fale Conosco</string>
+    <string name="more_faq">Perguntas Frequentes</string>
+    <string name="more_sustainability">Sustentabilidade</string>
+    <string name="more_app_version">OCCC Aplicativo v%s</string>
+    <string name="more_copyright">© %d Centro de Convenções do Condado de Orange</string>
+
+    <!-- Contact Screen -->
+    <string name="contact_title">Fale Conosco</string>
+    <string name="contact_get_in_touch">Entre em Contato</string>
+    <string name="contact_description">Nossa equipe está aqui para ajudá-lo em sua experiência no OCCC.</string>
+    <string name="contact_main_line">Linha Principal</string>
+    <string name="contact_toll_free">Ligação Gratuita</string>
+    <string name="contact_general_inquiries">Informações Gerais</string>
+    <string name="contact_facility_addresses">Endereços das Instalações</string>
+    <string name="contact_follow_occc">Siga o OCCC</string>
+    <string name="contact_open_maps">Abrir no Mapas</string>
+
+    <!-- FAQ Screen -->
+    <string name="faq_title">Perguntas Frequentes</string>
+    <string name="faq_search_placeholder">Buscar nas perguntas frequentes…</string>
+    <string name="faq_category_parking">Estacionamento e Transporte</string>
+    <string name="faq_category_dining">Alimentação e Comodidades</string>
+    <string name="faq_category_safety">Segurança e Suporte</string>
+    <string name="faq_category_accessibility">Acessibilidade</string>
+    <string name="faq_category_facility">Informações das Instalações</string>
+
+    <!-- Sustainability Screen -->
+    <string name="sustainability_title">Sustentabilidade</string>
+    <string name="sustainability_header">Iniciativa Verde</string>
+    <string name="sustainability_tagline">Liderando o caminho em eventos sustentáveis</string>
+    <string name="sustainability_certifications">CERTIFICAÇÕES</string>
+    <string name="sustainability_leed_gold">Certificação LEED Ouro</string>
+    <string name="sustainability_leed_desc">Liderança em Energia e Design Ambiental</string>
+    <string name="sustainability_iso">ISO 14001:2015</string>
+    <string name="sustainability_iso_desc">Sistema de Gestão Ambiental</string>
+    <string name="sustainability_initiatives">INICIATIVAS VERDES</string>
+    <string name="sustainability_solar">Energia Solar</string>
+    <string name="sustainability_solar_desc">Instalação solar de 1MW no telhado do Hall Norte</string>
+    <string name="sustainability_ev">Frota de VE</string>
+    <string name="sustainability_ev_desc">Frota de veículos utilitários 100% elétrica</string>
+    <string name="sustainability_water">Conservação de Água</string>
+    <string name="sustainability_water_desc">Torneiras de baixo fluxo economizam 57 milhões de litros/ano</string>
+    <string name="sustainability_gardens">Jardins Aeropônicos</string>
+    <string name="sustainability_gardens_desc">Produtos frescos cultivados no local para catering</string>
+    <string name="sustainability_recycling">Programa de Reciclagem</string>
+    <string name="sustainability_recycling_desc">Mais de 60% de taxa de desvio de resíduos</string>
+    <string name="sustainability_walkability">Acessibilidade para Pedestres</string>
+    <string name="sustainability_walkability_desc">Passarelas conectadas aos hotéis</string>
+    <string name="sustainability_learn_more">Saiba mais sobre nossos esforços de sustentabilidade</string>
+
+    <!-- Weather Screen -->
+    <string name="weather_title">Clima</string>
+    <string name="weather_current">Clima Atual</string>
+    <string name="weather_forecast">Previsão de 7 Dias</string>
+    <string name="weather_humidity">Umidade</string>
+    <string name="weather_wind">Vento</string>
+    <string name="weather_uv_index">Índice UV</string>
+    <string name="weather_visibility">Visibilidade</string>
+    <string name="weather_feels_like">Sensação térmica</string>
+    <string name="weather_high">Máx</string>
+    <string name="weather_low">Mín</string>
+
+    <!-- QR Scanner Screen -->
+    <string name="qr_scanner_title">Escanear Código QR</string>
+    <string name="qr_scanner_instruction">Posicione o código QR dentro do quadro</string>
+    <string name="qr_scanner_detected">Código QR Detectado</string>
+    <string name="qr_scanner_scan_again">Escanear Novamente</string>
+    <string name="qr_scanner_open">Abrir</string>
+    <string name="qr_scanner_camera_required">Acesso à Câmera Necessário</string>
+    <string name="qr_scanner_camera_rationale">Para escanear códigos QR, permita o acesso à câmera. Usamos sua câmera apenas durante a leitura e não armazenamos imagens.</string>
+    <string name="qr_scanner_camera_denied">Permissão de Câmera Negada</string>
+    <string name="qr_scanner_camera_denied_desc">A permissão da câmera é necessária para escanear códigos QR. Por favor, ative nas configurações do dispositivo.</string>
+    <string name="qr_scanner_allow_camera">Permitir Acesso à Câmera</string>
+    <string name="qr_scanner_open_settings">Abrir Configurações</string>
+
+    <!-- Notification Settings Screen -->
+    <string name="notification_settings_title">Configurações de Notificação</string>
+    <string name="notification_push">Notificações Push</string>
+    <string name="notification_enabled">Ativadas</string>
+    <string name="notification_disabled">Desativadas</string>
+    <string name="notification_event_section">NOTIFICAÇÕES DE EVENTOS</string>
+    <string name="notification_event_reminders">Lembretes de Eventos</string>
+    <string name="notification_event_reminders_desc">Seja notificado antes do início dos eventos</string>
+    <string name="notification_event_updates">Atualizações de Eventos</string>
+    <string name="notification_event_updates_desc">Alterações em horários ou locais de eventos</string>
+    <string name="notification_facility_section">ALERTAS DAS INSTALAÇÕES</string>
+    <string name="notification_parking_alerts">Alertas de Estacionamento</string>
+    <string name="notification_parking_alerts_desc">Disponibilidade de vagas e direções</string>
+    <string name="notification_traffic_updates">Atualizações de Trânsito</string>
+    <string name="notification_traffic_updates_desc">Condições das estradas e rotas alternativas</string>
+    <string name="notification_weather_alerts">Alertas de Clima</string>
+    <string name="notification_weather_alerts_desc">Avisos de condições climáticas severas</string>
+    <string name="notification_facility_updates">Atualizações das Instalações</string>
+    <string name="notification_facility_updates_desc">Horários de funcionamento e alterações de serviços</string>
+    <string name="notification_safety_section">SEGURANÇA E EMERGÊNCIA</string>
+    <string name="notification_emergency_alerts">Alertas de Emergência</string>
+    <string name="notification_emergency_alerts_desc">Notificações críticas de segurança</string>
+    <string name="notification_marketing_section">MARKETING E OFERTAS</string>
+    <string name="notification_dining_deals">Ofertas de Alimentação</string>
+    <string name="notification_dining_deals_desc">Ofertas especiais dos restaurantes do OCCC</string>
+    <string name="notification_promotional_offers">Ofertas Promocionais</string>
+    <string name="notification_promotional_offers_desc">Descontos e promoções especiais</string>
+    <string name="notification_newsletter">Atualizações do Boletim</string>
+    <string name="notification_newsletter_desc">Notícias e anúncios do OCCC</string>
+    <string name="notification_quiet_hours_section">HORÁRIO SILENCIOSO</string>
+    <string name="notification_quiet_hours">Ativar Horário Silencioso</string>
+    <string name="notification_quiet_hours_time">22h00 - 7h00</string>
+    <string name="notification_emergency_note">Os alertas de emergência não podem ser desativados para sua segurança.</string>
+
+    <!-- Language Settings Screen -->
+    <string name="language_settings_title">Idioma</string>
+    <string name="language_current">Idioma Atual</string>
+    <string name="language_select">SELECIONAR IDIOMA</string>
+    <string name="language_translation_options">OPÇÕES DE TRADUÇÃO</string>
+    <string name="language_auto_translate">Tradução Automática de Conteúdo</string>
+    <string name="language_auto_translate_desc">Traduzir automaticamente o conteúdo do aplicativo</string>
+    <string name="language_translate_events">Traduzir Detalhes de Eventos</string>
+    <string name="language_translate_events_desc">Nomes, descrições e programações de eventos</string>
+    <string name="language_translate_maps">Traduzir Rótulos do Mapa</string>
+    <string name="language_translate_maps_desc">Nomes de locais e direções</string>
+    <string name="language_translate_notifications">Traduzir Notificações</string>
+    <string name="language_translate_notifications_desc">Conteúdo das notificações push</string>
+    <string name="language_translation_note">As traduções são feitas por IA e podem não ser perfeitas. A sinalização oficial no OCCC é principalmente em inglês.</string>
+
+    <!-- Accessibility Settings Screen -->
+    <string name="accessibility_settings_title">Acessibilidade</string>
+    <string name="accessibility_features">Recursos de Acessibilidade</string>
+    <string name="accessibility_customize">Personalize sua experiência no OCCC</string>
+    <string name="accessibility_vision_section">VISÃO</string>
+    <string name="accessibility_large_text">Texto Grande</string>
+    <string name="accessibility_large_text_desc">Aumentar o tamanho do texto no aplicativo</string>
+    <string name="accessibility_text_size">Tamanho do Texto</string>
+    <string name="accessibility_high_contrast">Alto Contraste</string>
+    <string name="accessibility_high_contrast_desc">Aumentar o contraste para melhor visibilidade</string>
+    <string name="accessibility_color_blind">Modo Daltônico</string>
+    <string name="accessibility_color_blind_desc">Ajustar cores para deficiência de visão de cores</string>
+    <string name="accessibility_motion_section">MOVIMENTO</string>
+    <string name="accessibility_reduce_motion">Reduzir Movimento</string>
+    <string name="accessibility_reduce_motion_desc">Minimizar animações e transições</string>
+    <string name="accessibility_audio_section">ÁUDIO E TATO</string>
+    <string name="accessibility_haptic_feedback">Feedback Tátil</string>
+    <string name="accessibility_haptic_feedback_desc">Feedback de vibração para interações</string>
+    <string name="accessibility_voice_guidance">Orientação por Voz</string>
+    <string name="accessibility_voice_guidance_desc">Assistência de navegação por áudio</string>
+    <string name="accessibility_audio_descriptions">Descrições de Áudio</string>
+    <string name="accessibility_audio_descriptions_desc">Descrições faladas do conteúdo visual</string>
+    <string name="accessibility_screen_reader_section">LEITOR DE TELA</string>
+    <string name="accessibility_screen_reader">Otimização do Leitor de Tela</string>
+    <string name="accessibility_screen_reader_desc">Otimizar layout para TalkBack/VoiceOver</string>
+    <string name="accessibility_navigation_section">NAVEGAÇÃO</string>
+    <string name="accessibility_accessible_routes">Apenas Rotas Acessíveis</string>
+    <string name="accessibility_accessible_routes_desc">Mostrar apenas caminhos acessíveis para cadeiras de rodas</string>
+    <string name="accessibility_sign_language">Preferência de Língua de Sinais</string>
+    <string name="accessibility_sign_language_desc">Mostrar opções de língua de sinais quando disponíveis</string>
+    <string name="accessibility_resources_section">RECURSOS DO OCCC</string>
+    <string name="accessibility_wheelchair">Serviços de Cadeira de Rodas</string>
+    <string name="accessibility_wheelchair_desc">Assistência gratuita com cadeira de rodas</string>
+    <string name="accessibility_listening">Dispositivos de Assistência Auditiva</string>
+    <string name="accessibility_listening_desc">Disponíveis nos Serviços ao Visitante</string>
+    <string name="accessibility_service_animal">Área para Animais de Serviço</string>
+    <string name="accessibility_service_animal_desc">Áreas designadas disponíveis</string>
+    <string name="accessibility_parking">Estacionamento Acessível</string>
+    <string name="accessibility_parking_desc">Estacionamento compatível com ADA disponível</string>
+    <string name="accessibility_contact_note">Para assistência adicional de acessibilidade, entre em contato com os Serviços ao Visitante pelo (407) 685-9800.</string>
+
+    <!-- Map Settings Screen -->
+    <string name="map_settings_title">Configurações do Mapa</string>
+    <string name="map_style_section">ESTILO DO MAPA</string>
+    <string name="map_style_standard">Padrão</string>
+    <string name="map_style_standard_desc">Visualização padrão do mapa</string>
+    <string name="map_style_satellite">Satélite</string>
+    <string name="map_style_satellite_desc">Imagens aéreas</string>
+    <string name="map_style_hybrid">Híbrido</string>
+    <string name="map_style_hybrid_desc">Satélite com rótulos</string>
+    <string name="map_style_terrain">Terreno</string>
+    <string name="map_style_terrain_desc">Visualização topográfica</string>
+    <string name="map_display_section">OPÇÕES DE EXIBIÇÃO</string>
+    <string name="map_show_labels">Mostrar Rótulos</string>
+    <string name="map_show_labels_desc">Exibir nomes de salas e áreas</string>
+    <string name="map_show_traffic">Mostrar Trânsito</string>
+    <string name="map_show_traffic_desc">Condições de tráfego em tempo real</string>
+    <string name="map_3d_buildings">Edifícios 3D</string>
+    <string name="map_3d_buildings_desc">Mostrar contornos de edifícios em 3D</string>
+    <string name="map_auto_rotate">Rotação Automática</string>
+    <string name="map_auto_rotate_desc">Girar mapa com base na direção</string>
+    <string name="map_show_on_map_section">MOSTRAR NO MAPA</string>
+    <string name="map_show_parking">Estacionamentos</string>
+    <string name="map_show_parking_desc">Locais e disponibilidade de estacionamento</string>
+    <string name="map_show_restrooms">Banheiros</string>
+    <string name="map_show_restrooms_desc">Locais dos banheiros</string>
+    <string name="map_show_dining">Alimentação</string>
+    <string name="map_show_dining_desc">Restaurantes e vendedores de comida</string>
+    <string name="map_show_atm">Caixas Eletrônicos</string>
+    <string name="map_show_atm_desc">Locais dos caixas eletrônicos</string>
+    <string name="map_show_accessibility">Recursos de Acessibilidade</string>
+    <string name="map_show_accessibility_desc">Rotas e instalações acessíveis</string>
+    <string name="map_offline_section">MAPAS OFFLINE</string>
+    <string name="map_offline_enable">Ativar Mapas Offline</string>
+    <string name="map_offline_enable_desc">Baixar mapas para uso offline</string>
+    <string name="map_cache_size">Tamanho do Cache</string>
+    <string name="map_download_occc">Baixar Mapas do OCCC</string>
+    <string name="map_last_updated">Última atualização: %s</string>
+    <string name="map_never_updated">Última atualização: Nunca</string>
+    <string name="map_clear_cache">Limpar Cache do Mapa</string>
+    <string name="map_offline_note">Mapas offline requerem espaço de armazenamento e podem não incluir informações em tempo real.</string>
+
+    <!-- Sunny Chat -->
+    <string name="sunny_online">Online e pronto para ajudar</string>
+    <string name="sunny_greeting">Olá! Eu sou o Sunny</string>
+    <string name="sunny_description">Seu guia virtual do Orange County Convention Center</string>
+    <string name="sunny_quick_questions">Perguntas Rápidas</string>
+    <string name="sunny_ask_placeholder">Pergunte ao Sunny…</string>
+    <string name="sunny_suggestion_parking">Onde posso estacionar?</string>
+    <string name="sunny_suggestion_dining">Quais opções de alimentação estão disponíveis?</string>
+    <string name="sunny_suggestion_west">Como chego ao Edifício Oeste?</string>
+    <string name="sunny_suggestion_events">Quais eventos estão acontecendo hoje?</string>
+    <string name="sunny_suggestion_restrooms">Onde ficam os banheiros?</string>
+    <string name="sunny_suggestion_sustainability">Conte-me sobre sustentabilidade no OCCC</string>
+
+    <!-- Home Screen Additional -->
+    <string name="home_virtual_guide">Seu guia virtual</string>
+    <string name="home_today_at_occc">HOJE NO OCCC</string>
+    <string name="home_quick_access">ACESSO RÁPIDO</string>
+    <string name="home_amenities_services">COMODIDADES E SERVIÇOS</string>
+    <string name="home_see_all">Ver Tudo</string>
+    <string name="home_events">Eventos</string>
+    <string name="home_parking">Estacionamento</string>
+    <string name="home_dining">Alimentação</string>
+    <string name="home_map">Mapa</string>
+    <string name="home_services">Serviços</string>
+
+    <!-- Services Screen Additional -->
+    <string name="services_parking_rate">$21,30/dia</string>
+    <string name="services_ev_charging">Carregamento de VE disponível</string>
+    <string name="services_business_services">Serviços Empresariais</string>
+    <string name="services_guest_services">Serviços ao Visitante</string>
+    <string name="services_amenities">Comodidades</string>
+
+    <string name="home_getting_here">Como Chegar</string>
+    <string name="home_getting_here_desc">Direções e Transporte</string>
+    <string name="home_parking_lots">Estacionamentos e Tarifas</string>
+    <string name="home_campus_map">Mapa do Campus</string>
+    <string name="home_campus_map_desc">Navegar no OCCC</string>
+    <string name="home_dining_desc">Comida e Bebida</string>
+    <string name="home_district_navigator">Navegador do Distrito</string>
+    <string name="home_district_navigator_desc">Dicas da I-Drive e Área</string>
+    <string name="home_event_calendar">Calendário de Eventos</string>
+    <string name="home_event_calendar_desc">O que está acontecendo</string>
+    <string name="home_happening_soon">ACONTECENDO EM BREVE</string>
+    <string name="amenity_free_wifi">Wi-Fi Gratuito</string>
+    <string name="amenity_cashless">Local Sem Dinheiro</string>
+    <string name="amenity_first_aid">Primeiros Socorros</string>
+    <string name="amenity_accessible">Acessível</string>
+    <string name="amenity_ev_charging">Carregamento de VE</string>
+    <string name="planner_tools">Ferramentas para planejador de eventos</string>
+    <string name="planner_venue_tours">Visitas ao local</string>
+    <string name="planner_capacity_info">Informações de capacidade</string>
+    <string name="planner_catering_options">Opções de catering</string>
+    <string name="planner_av_equipment">A/V Equipamento</string>
+    <string name="planner_contact_sales">Contatar Vendas</string>
+    <string name="exhibitor_resources">Recursos do Expositor</string>
+    <string name="exhibitor_booth_location">Localização do estande</string>
+    <string name="exhibitor_move_in_schedule">Cronograma de mudança</string>
+    <string name="exhibitor_shipping">Envio e Recebimento</string>
+    <string name="exhibitor_utilities">Utilidades e serviços</string>
+    <string name="exhibitor_support">Suporte ao Expositor</string>
+    <string name="weather_location">Orlando, FL</string>
+    <string name="weather_clear_skies">Céu Limpo</string>
+    <string name="weather_sunny">Ensolarado</string>
+    <string name="sign_in_view_account">Ver sua conta</string>
+    <string name="sign_in_user">Usuário</string>
+    <string name="more_demo_mode">Modo de Demonstração</string>
+    <string name="alert_dismiss">Liberar</string>
+    <string name="events_this_week">Esta Semana</string>
+    <string name="events_this_month">Este Mês</string>
+    <string name="events_three_months">3 meses</string>
+    <string name="action_apply">Aplicar</string>
+    <string name="home_reset_role">Redefinir para visualização de participante</string>
+    <string name="event_detail_room">Sala %1$s</string>
+    <string name="event_detail_about_title">Sobre Este Evento</string>
+    <string name="event_detail_remove_schedule">Remover da programação</string>
+    <string name="calendar_google">Google</string>
+    <string name="calendar_outlook">Outlook</string>
+    <string name="calendar_other">Outro</string>
+    <string name="poi_detail_title">Detalhes do local</string>
+    <string name="poi_detail_room">Sala %1$s</string>
+    <string name="poi_detail_location">%1$s \u2022 %2$s</string>
+    <string name="poi_detail_amenities">Comodidades</string>
+    <string name="poi_detail_accessible">Acessível</string>
+    <string name="poi_detail_not_accessible">Não marcado como acessível</string>
+    <string name="poi_detail_view_on_map">Ver no mapa</string>
+    <string name="poi_detail_open_maps">Abrir no Mapas</string>
+    <string name="poi_detail_invalid">Local inválido</string>
+    <string name="poi_detail_load_failed">Não é possível carregar este local no momento.</string>
+    <string name="services_food_dining">Comida e Restaurantes</string>
+    <string name="services_dining_subtitle">60+ Opções</string>
+    <string name="services_transportation_subtitle">Carona e Mais</string>
+    <string name="services_business_services_subtitle">FedEx e Impressão</string>
+    <string name="services_accessibility_subtitle">Aluguéis e Salas</string>
+    <string name="services_safety_subtitle">Primeiros Socorros e 24/7</string>
+    <string name="services_parking_information">Informações sobre estacionamento</string>
+    <string name="services_parking_information_details">\u2022 Estacionamento padrão: $ 21,30/dia\n\u2022 Carregamento de veículos elétricos disponível nos lotes A e B\n\u2022 Estacionamento para veículos de grandes dimensões no lote C\n\u2022 Estacionamento acessível perto de todas as entradas</string>
+    <string name="services_parking_view_details">Ver detalhes do estacionamento</string>
+    <string name="services_parking_lot_north">Estacionamento Norte</string>
+    <string name="services_parking_lot_south">Estacionamento Sul</string>
+    <string name="services_parking_lot_west">Estacionamento Oeste</string>
+    <string name="services_parking_status_available">Disponível</string>
+    <string name="services_parking_status_limited">Limitado</string>
+    <string name="services_parking_status_full">Completo</string>
+    <string name="services_parking_distance_nearby">0,2 milhas</string>
+    <string name="services_parking_distance_short">0,3 milhas</string>
+    <string name="services_parking_distance_far">0,4 milhas</string>
+    <string name="services_dining_main_food_court">Praça de alimentação principal</string>
+    <string name="services_dining_main_food_court_location">North Concourse, Nível 1</string>
+    <string name="services_dining_main_food_court_hours">7h00 - 21h00</string>
+    <string name="services_dining_main_food_court_type">Várias cozinhas</string>
+    <string name="services_dining_starbucks">Starbucks</string>
+    <string name="services_dining_starbucks_location">West Building Lobby</string>
+    <string name="services_dining_starbucks_hours">6h00 - 20h00</string>
+    <string name="services_dining_starbucks_type">Café e lanches</string>
+    <string name="services_dining_grill">A grelha</string>
+    <string name="services_dining_grill_location">South Concourse, Nível 2</string>
+    <string name="services_dining_grill_hours">11h00 - 15h00</string>
+    <string name="services_dining_grill_type">Cozinha americana</string>
+    <string name="services_dining_view_menus">Ver Cardápios e Horários Completos</string>
+    <string name="services_dining_view_portfolio">Ver Portfólio de Restaurantes</string>
+    <string name="services_dining_event_catering">Catering para eventos</string>
+    <string name="services_dining_call_occc">Ligar para o OCCC</string>
+    <string name="services_dining_view_online">Ver Online</string>
+    <string name="transport_rideshare">Compartilhamento de carona</string>
+    <string name="transport_rideshare_desc">Recolha Uber/Lyft na entrada principal</string>
+    <string name="transport_shuttle">Transporte</string>
+    <string name="transport_shuttle_desc">Transporte gratuito de hotéis da região</string>
+    <string name="transport_trolley">I-Drive Trolley</string>
+    <string name="transport_trolley_desc">Para na entrada sul</string>
+    <string name="transport_rental_car">Aluguel de carro</string>
+    <string name="transport_rental_car_desc">Agências de aluguel no local disponíveis</string>
+    <string name="transport_uber">Uber</string>
+    <string name="transport_lyft">Lyft</string>
+    <string name="accessibility_title">Serviços ADA</string>
+    <string name="accessibility_intro">OCCC está empenhado em fornecer uma experiência acessível para todos os hóspedes.</string>
+    <string name="accessibility_service_wheelchair">Aluguel de cadeiras de rodas disponível em todos os balcões de informações</string>
+    <string name="accessibility_service_restrooms">Banheiros acessíveis em todos os andares</string>
+    <string name="accessibility_service_elevators">Elevadores localizados em toda a instalação</string>
+    <string name="accessibility_service_hearing_loop">Sistemas de loop auditivo em salas de reunião</string>
+    <string name="accessibility_service_asl">ASL intérpretes disponíveis mediante solicitação</string>
+    <string name="accessibility_service_animals">Animais de serviço são bem-vindos</string>
+    <string name="accessibility_rental_title">Aluguel de Cadeiras de Rodas e Scooters</string>
+    <string name="accessibility_rental_description">Cadeiras de rodas e scooters estão disponíveis para aluguel através do Scootaround, localizado nas localidades FedEx Office em ambos os saguões.</string>
+    <string name="accessibility_rental_phone">1-888-441-7575</string>
+    <string name="services_safety_title">Informações de segurança</string>
+    <string name="services_emergency_call">Emergência: 911</string>
+    <string name="services_security_phone">Segurança: (407) 685-9800</string>
+    <string name="services_first_aid_locations">Locais de primeiros socorros</string>
+    <string name="services_first_aid_north">North Concourse - Nível 1 próximo ao registro</string>
+    <string name="services_first_aid_south">South Concourse - Nível 2 próximo ao Hall F</string>
+    <string name="services_first_aid_west">West Building - Lobby Nível 3</string>
+    <string name="services_security_call">Ligue para a segurança OCCC</string>
+    <string name="services_wifi_title">Wi-Fi Acesso</string>
+    <string name="services_wifi_free">Wi-Fi Gratuito</string>
+    <string name="services_wifi_network_name">Nome da Rede</string>
+    <string name="services_wifi_network_value">OCCC-Guest</string>
+    <string name="services_wifi_password_label">Senha</string>
+    <string name="services_wifi_password_value">Nenhuma senha necessária</string>
+    <string name="services_wifi_instructions">Conecte-se à rede e aceite os termos de serviço em seu navegador para ficar online.</string>
+    <string name="services_business_services_title">Serviços Empresariais</string>
+    <string name="services_business_services_fedex">FedEx Office</string>
+    <string name="services_business_services_atm_title">Locais de Caixas Eletrônicos</string>
+    <string name="services_business_services_atm_details">Caixas eletrônicos estão disponíveis em ambos os saguões próximos ao Guest Services e no lobby do West Building.</string>
+    <string name="home_visit_orlando">Visite Orlando</string>
+    <string name="home_switch_to_attendee">Mudar para visualização de participante</string>
+    <string name="planner_event_planning_guide">Guia de Planejamento</string>
+    <string name="planner_event_planning_guide_desc">Recursos de planejamento</string>
+    <string name="planner_interactive_floor_plans">Plantas Interativas</string>
+    <string name="planner_interactive_floor_plans_desc">Explorar layouts</string>
+    <string name="planner_request_for_proposal">Solicitação de Proposta</string>
+    <string name="planner_request_for_proposal_desc">Envie seu RFP online</string>
+    <string name="planner_chapin_theater">Chapin Theater</string>
+    <string name="planner_chapin_theater_desc">Local para apresentações com 2.643 lugares</string>
+    <string name="planner_rigging_guidelines">Diretrizes de Rigging</string>
+    <string name="planner_rigging_guidelines_desc">Especificações técnicas</string>
+    <string name="planner_marketing_toolbox">Ferramentas de Marketing</string>
+    <string name="planner_marketing_toolbox_desc">Logos, fotos e recursos</string>
+    <string name="planner_service_partners">Parceiros de Serviço</string>
+    <string name="planner_partner_food_beverage">Comida e Bebida</string>
+    <string name="planner_partner_food_beverage_desc">Sodexo Live</string>
+    <string name="planner_partner_audio_visual">Audiovisual</string>
+    <string name="planner_partner_audio_visual_desc">LMG serviços</string>
+    <string name="planner_partner_shipping_print">Envio e Impressão</string>
+    <string name="planner_partner_shipping_print_desc">FedEx Office</string>
+    <string name="planner_partner_wifi">Wi-Fi e Internet</string>
+    <string name="planner_partner_wifi_desc">Smart City Networks</string>
+    <string name="planner_partner_digital_signage">Sinalização Digital</string>
+    <string name="planner_partner_digital_signage_desc">Exibições no local</string>
+    <string name="planner_partner_sustainability">Sustentabilidade</string>
+    <string name="planner_partner_sustainability_desc">Reuniões verdes</string>
+    <string name="planner_contact_sales_desc">1-800-345-9845 | sales@occc.net</string>
+    <string name="exhibitor_exclusive_services">Serviços Exclusivos</string>
+    <string name="exhibitor_service_electricity">Eletricidade</string>
+    <string name="exhibitor_service_rigging">Rigging</string>
+    <string name="exhibitor_service_water">Água</string>
+    <string name="exhibitor_service_gas">Gás</string>
+    <string name="exhibitor_service_compressed_air">Ar Comprimido</string>
+    <string name="exhibitor_service_cable_tv">TV a Cabo</string>
+    <string name="exhibitor_order_services">Solicitar Serviços</string>
+    <string name="exhibitor_online_ordering_portal">Portal de Pedidos Online</string>
+    <string name="exhibitor_online_ordering_portal_desc">Faça pedidos de serviços</string>
+    <string name="exhibitor_utility_orders">Pedidos de Utilidades</string>
+    <string name="exhibitor_utility_orders_desc">Eletricidade, água, gás e mais</string>
+    <string name="exhibitor_aerial_rigging">Rigging Aéreo</string>
+    <string name="exhibitor_aerial_rigging_desc">Confirmação instantânea</string>
+    <string name="exhibitor_shipping_print">Envio e Impressão</string>
+    <string name="exhibitor_shipping_print_desc">Serviços FedEx Office</string>
+    <string name="exhibitor_wifi">Wi-Fi e Internet</string>
+    <string name="exhibitor_wifi_desc">Conectividade Smart City</string>
+    <string name="exhibitor_guidelines">Diretrizes para Expositores</string>
+    <string name="exhibitor_guidelines_desc">Regras e informações</string>
+    <string name="exhibitor_food_beverage">Comida e Bebida</string>
+    <string name="exhibitor_food_beverage_desc">Catering Sodexo Live</string>
+    <string name="exhibitor_digital_signage">Sinalização Digital</string>
+    <string name="exhibitor_digital_signage_desc">Promova sua marca no local</string>
+    <string name="exhibitor_av_services">Serviços de A/V</string>
+    <string name="exhibitor_av_services_desc">Áudio e visual LMG</string>
+    <string name="exhibitor_contact_title">Serviços para Expositores</string>
+    <string name="exhibitor_contact_desc">(407) 685-9824 | Exhibit.Services@occc.net</string>
+    <string name="exhibitor_chat">Bate-papo ao vivo</string>
+    <string name="action_call">Ligar</string>
+    <string name="action_email">E-mail</string>
+    <string name="sunny_card_kicker">SEU OCCC VIRTUAL</string>
+    <string name="sunny_card_title">Guia, ensolarado!</string>
+    <string name="sunny_card_placeholder">Como a Sunny pode ajudar você?</string>
+</resources>

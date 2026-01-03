@@ -1,0 +1,108 @@
+# =============================================================================
+# OCCC App .gitignore
+# =============================================================================
+
+# =============================================================================
+# macOS
+# =============================================================================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# =============================================================================
+# Android
+# =============================================================================
+# Gradle
+OCCC_Android_App/android-version/.gradle/
+OCCC_Android_App/android-version/build/
+OCCC_Android_App/android-version/app/build/
+OCCC_Android_App/android-version/local.properties
+OCCC_Android_App/android-version/captures/
+
+# Android Studio
+OCCC_Android_App/android-version/.idea/
+OCCC_Android_App/android-version/*.iml
+OCCC_Android_App/android-version/app/*.iml
+
+# Signing
+OCCC_Android_App/android-version/*.jks
+OCCC_Android_App/android-version/*.keystore
+OCCC_Android_App/android-version/app/*.jks
+OCCC_Android_App/android-version/app/*.keystore
+OCCC_Android_App/android-version/app/release.keystore
+
+# Google Services (contains API keys)
+OCCC_Android_App/android-version/app/google-services.json
+
+# =============================================================================
+# iOS / Xcode
+# =============================================================================
+# Build artifacts
+OCCC_IOS_App/build/
+OCCC_IOS_App/DerivedData/
+OCCC_IOS_App/*.xcarchive
+OCCC_IOS_App/*.ipa
+
+# Xcode
+OCCC_IOS_App/*.xcuserstate
+OCCC_IOS_App/**/*.xcuserstate
+OCCC_IOS_App/*.xcworkspace/xcuserdata/
+OCCC_IOS_App/*.xcodeproj/xcuserdata/
+OCCC_IOS_App/*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# Swift Package Manager
+OCCC_IOS_App/.swiftpm/
+OCCC_IOS_App/.build/
+OCCC_IOS_App/SourcePackages/
+OCCC_IOS_App/Packages/
+
+# CocoaPods (if used)
+OCCC_IOS_App/Pods/
+OCCC_IOS_App/Podfile.lock
+
+# Build output files
+OCCC_IOS_App/build_output*.txt
+
+# =============================================================================
+# IDE
+# =============================================================================
+# JetBrains
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# =============================================================================
+# Secrets & Credentials
+# =============================================================================
+*.p12
+*.mobileprovision
+*.pem
+*.key
+**/secrets/
+**/.env
+**/.env.*
+!**/.env.example
+
+# =============================================================================
+# Logs & Temp Files
+# =============================================================================
+*.log
+*.tmp
+*.temp
+*.swp
+*~
+
+# =============================================================================
+# Test Results
+# =============================================================================
+*.xcresult
+TestResults/
+coverage/

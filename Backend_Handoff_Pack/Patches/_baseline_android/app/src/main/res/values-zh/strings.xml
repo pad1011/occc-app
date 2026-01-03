@@ -1,0 +1,630 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OCCC</string>
+    <string name="app_full_name">橙县会议中心</string>
+    <string name="app_tagline">美国首选会议场所</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">首页</string>
+    <string name="nav_map">地图</string>
+    <string name="nav_events">活动</string>
+    <string name="nav_services">服务</string>
+    <string name="nav_more">更多</string>
+
+    <!-- Home Screen -->
+    <string name="home_welcome">欢迎来到OCCC</string>
+    <string name="home_how_can_we_help">我们今天能为您做什么？</string>
+    <string name="home_role_attendee">参会者</string>
+    <string name="home_role_attendee_desc">查找活动，场馆导航</string>
+    <string name="home_role_planner">活动策划师</string>
+    <string name="home_role_planner_desc">策划和管理您的活动</string>
+    <string name="home_role_exhibitor">参展商</string>
+    <string name="home_role_exhibitor_desc">设置和管理您的展位</string>
+    <string name="home_quick_actions">快捷操作</string>
+    <string name="home_featured_events">精选活动</string>
+
+    <!-- Map Screen -->
+    <string name="map_title">地图</string>
+    <string name="map_loading">正在加载地图…</string>
+    <string name="map_error">无法加载地图</string>
+    <string name="map_search_placeholder">搜索位置…</string>
+    <string name="map_floor_selection">选择楼层</string>
+    <string name="map_filters">筛选</string>
+
+    <!-- Events Screen -->
+    <string name="events_title">活动</string>
+    <string name="events_search_placeholder">搜索活动…</string>
+    <string name="events_filter">筛选</string>
+    <string name="events_calendar">日历</string>
+    <string name="events_today">今天</string>
+    <string name="events_upcoming">即将举行</string>
+    <string name="events_no_events">未找到活动</string>
+    <string name="events_view_grid">网格视图</string>
+    <string name="events_view_list">列表视图</string>
+    <string name="events_view_map">地图视图</string>
+
+    <!-- Event Detail -->
+    <string name="event_detail_about">关于</string>
+    <string name="event_detail_schedule">日程</string>
+    <string name="event_detail_location">位置</string>
+    <string name="event_detail_directions">获取路线</string>
+    <string name="event_detail_add_calendar">添加到日历</string>
+    <string name="event_detail_add_schedule">添加到我的日程</string>
+    <string name="event_detail_share">分享</string>
+    <string name="event_detail_website">访问网站</string>
+
+    <!-- Services Screen -->
+    <string name="services_title">服务</string>
+    <string name="services_parking">停车</string>
+    <string name="services_dining">餐饮</string>
+    <string name="services_transportation">交通</string>
+    <string name="services_accessibility">无障碍设施</string>
+    <string name="services_safety">安全</string>
+    <string name="services_wifi">无线上网</string>
+    <string name="services_first_aid">急救</string>
+    <string name="services_lost_found">失物招领</string>
+    <string name="services_atm">自动取款机</string>
+    <string name="services_business_center">商务中心</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_title">询问Sunny</string>
+    <string name="chat_assistant_name">阳光明媚</string>
+    <string name="chat_input_placeholder">问我任何问题…</string>
+    <string name="chat_welcome_message">您好！我是Sunny，您的OCCC助手。今天我能为您做什么？</string>
+    <string name="chat_suggestions_title">推荐问题</string>
+    <string name="chat_suggestion_events">今天有什么活动？</string>
+    <string name="chat_suggestion_parking">我可以在哪里停车？</string>
+    <string name="chat_suggestion_food">我在哪里可以找到餐饮？</string>
+    <string name="chat_suggestion_directions">如何到达西楼？</string>
+
+    <!-- More Screen -->
+    <string name="more_title">更多</string>
+    <string name="more_my_stuff">我的内容</string>
+    <string name="more_favorites">收藏夹</string>
+    <string name="more_favorites_desc">您保存的位置和活动</string>
+    <string name="more_schedule">我的日程</string>
+    <string name="more_schedule_desc">您的个人活动日程</string>
+    <string name="more_notifications">通知</string>
+    <string name="more_notifications_desc">管理您的提醒</string>
+    <string name="more_settings">设置</string>
+    <string name="more_about">关于OCCC</string>
+
+    <!-- Settings -->
+    <string name="settings_title">设置</string>
+    <string name="settings_language">语言</string>
+    <string name="settings_high_contrast">高对比度模式</string>
+    <string name="settings_high_contrast_desc">增加颜色对比度以提高可见性</string>
+    <string name="settings_reduce_motion">减少动画</string>
+    <string name="settings_reduce_motion_desc">最小化动画效果</string>
+    <string name="settings_voice_guidance">语音导航</string>
+    <string name="settings_voice_guidance_desc">音频导航辅助</string>
+    <string name="settings_interactive_map">互动地图</string>
+    <string name="settings_interactive_map_desc">使用3D互动地图（需要网络）</string>
+    <string name="settings_demo_mode">演示模式</string>
+    <string name="settings_demo_mode_desc">使用示例数据进行测试</string>
+
+    <!-- Account -->
+    <string name="account_title">账户</string>
+    <string name="account_sign_in">登录</string>
+    <string name="account_sign_out">退出</string>
+    <string name="account_sign_in_google">使用Google继续</string>
+    <string name="account_welcome">欢迎来到OCCC</string>
+    <string name="account_sign_in_benefits">登录以保存您的收藏，同步您的日程，并获取个性化推荐。</string>
+    <string name="account_guest_note">您也可以在不登录的情况下使用应用。某些功能可能会受限。</string>
+
+    <!-- About -->
+    <string name="about_title">关于OCCC</string>
+    <string name="about_address_line1">第9800章</string>
+    <string name="about_address_line2">奥兰多, 佛罗里达州 32819</string>
+    <string name="about_phone">(407) 685–9800</string>
+    <string name="about_website">www.occc.net</string>
+    <string name="about_description">橙县会议中心（OCCC）是美国第二大会议中心，总面积超过65万平方米。</string>
+
+    <!-- Search -->
+    <string name="search_title">搜索</string>
+    <string name="search_placeholder">搜索活动、位置…</string>
+    <string name="search_quick_search">快速搜索</string>
+    <string name="search_results_count">%d 个结果</string>
+    <string name="search_no_results">未找到结果</string>
+
+    <!-- Common -->
+    <string name="action_back">返回</string>
+    <string name="action_close">关闭</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_done">完成</string>
+    <string name="action_save">保存</string>
+    <string name="action_retry">重试</string>
+    <string name="action_refresh">刷新</string>
+    <string name="action_search">搜索</string>
+    <string name="action_filter">筛选</string>
+    <string name="action_share">分享</string>
+
+    <!-- Errors -->
+    <string name="error_generic">出现问题，请重试。</string>
+    <string name="error_network">网络错误，请检查您的连接。</string>
+    <string name="error_server">服务器错误，请稍后重试。</string>
+    <string name="error_not_found">未找到</string>
+
+    <!-- Loading -->
+    <string name="loading">正在加载…</string>
+    <string name="loading_events">正在加载活动…</string>
+    <string name="loading_map">正在加载地图…</string>
+
+    <!-- Offline -->
+    <string name="offline_banner">您当前离线，某些功能可能受限。</string>
+    <string name="offline_cached_data">显示缓存数据</string>
+
+    <!-- Demo Mode -->
+    <string name="demo_mode_badge">演示模式</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_back">返回</string>
+    <string name="accessibility_close">关闭</string>
+    <string name="accessibility_menu">打开菜单</string>
+    <string name="accessibility_search">搜索</string>
+    <string name="accessibility_filter">打开筛选</string>
+    <string name="accessibility_favorite">添加到收藏</string>
+    <string name="accessibility_unfavorite">从收藏中移除</string>
+    <string name="accessibility_directions">获取路线</string>
+
+    <!-- Languages -->
+    <string name="lang_english">英语</string>
+    <string name="lang_spanish">西班牙语</string>
+    <string name="lang_french">法国人</string>
+    <string name="lang_portuguese">葡萄牙语</string>
+
+    <!-- POI Types -->
+    <string name="poi_restroom">洗手间</string>
+    <string name="poi_food">餐饮</string>
+    <string name="poi_parking">停车</string>
+    <string name="poi_info">信息</string>
+    <string name="poi_atm">自动取款机</string>
+    <string name="poi_first_aid">急救</string>
+    <string name="poi_elevator">电梯</string>
+    <string name="poi_escalator">自动扶梯</string>
+    <string name="poi_entrance">入口</string>
+    <string name="poi_exit">出口</string>
+
+    <!-- Buildings -->
+    <string name="building_west">西楼</string>
+    <string name="building_north_south">南北楼</string>
+    <string name="building_north_concourse">北大厅</string>
+    <string name="building_south_concourse">南大厅</string>
+
+    <!-- More Screen - Sections -->
+    <string name="more_sign_in">登录</string>
+    <string name="more_sign_in_desc">同步收藏夹和日程</string>
+    <string name="more_my_occc">我的OCCC</string>
+    <string name="more_information">信息</string>
+    <string name="more_contact_us">联系我们</string>
+    <string name="more_faq">常见问题</string>
+    <string name="more_sustainability">可持续发展</string>
+    <string name="more_app_version">OCCC应用 v%s</string>
+    <string name="more_copyright">© %d 橙县会议中心</string>
+
+    <!-- Contact Screen -->
+    <string name="contact_title">联系我们</string>
+    <string name="contact_get_in_touch">取得联系</string>
+    <string name="contact_description">我们的团队随时为您的OCCC体验提供帮助。</string>
+    <string name="contact_main_line">主线</string>
+    <string name="contact_toll_free">免费电话</string>
+    <string name="contact_general_inquiries">一般咨询</string>
+    <string name="contact_facility_addresses">设施地址</string>
+    <string name="contact_follow_occc">关注OCCC</string>
+    <string name="contact_open_maps">在地图中打开</string>
+
+    <!-- FAQ Screen -->
+    <string name="faq_title">常见问题</string>
+    <string name="faq_search_placeholder">搜索常见问题…</string>
+    <string name="faq_category_parking">停车和交通</string>
+    <string name="faq_category_dining">餐饮和设施</string>
+    <string name="faq_category_safety">安全和支持</string>
+    <string name="faq_category_accessibility">无障碍设施</string>
+    <string name="faq_category_facility">设施信息</string>
+
+    <!-- Sustainability Screen -->
+    <string name="sustainability_title">可持续发展</string>
+    <string name="sustainability_header">绿色倡议</string>
+    <string name="sustainability_tagline">引领可持续活动举办</string>
+    <string name="sustainability_certifications">认证</string>
+    <string name="sustainability_leed_gold">LEED金级认证</string>
+    <string name="sustainability_leed_desc">能源与环境设计领导力</string>
+    <string name="sustainability_iso">ISO 14001:2015</string>
+    <string name="sustainability_iso_desc">环境管理体系</string>
+    <string name="sustainability_initiatives">绿色倡议</string>
+    <string name="sustainability_solar">太阳能</string>
+    <string name="sustainability_solar_desc">北大厅屋顶1兆瓦太阳能电站</string>
+    <string name="sustainability_ev">电动车队</string>
+    <string name="sustainability_ev_desc">100%电动公用车队</string>
+    <string name="sustainability_water">节水</string>
+    <string name="sustainability_water_desc">低流量装置每年节水5700万升</string>
+    <string name="sustainability_gardens">气雾培植花园</string>
+    <string name="sustainability_gardens_desc">现场种植新鲜食材供餐饮使用</string>
+    <string name="sustainability_recycling">回收计划</string>
+    <string name="sustainability_recycling_desc">超过60%的废物转化率</string>
+    <string name="sustainability_walkability">步行便利</string>
+    <string name="sustainability_walkability_desc">连接酒店的人行天桥</string>
+    <string name="sustainability_learn_more">了解更多我们的可持续发展努力</string>
+
+    <!-- Weather Screen -->
+    <string name="weather_title">天气</string>
+    <string name="weather_current">当前天气</string>
+    <string name="weather_forecast">7天预报</string>
+    <string name="weather_humidity">湿度</string>
+    <string name="weather_wind">风</string>
+    <string name="weather_uv_index">紫外线指数</string>
+    <string name="weather_visibility">能见度</string>
+    <string name="weather_feels_like">体感温度</string>
+    <string name="weather_high">最高</string>
+    <string name="weather_low">最低</string>
+
+    <!-- QR Scanner Screen -->
+    <string name="qr_scanner_title">扫描二维码</string>
+    <string name="qr_scanner_instruction">将二维码放置在框内</string>
+    <string name="qr_scanner_detected">检测到二维码</string>
+    <string name="qr_scanner_scan_again">重新扫描</string>
+    <string name="qr_scanner_open">打开</string>
+    <string name="qr_scanner_camera_required">需要相机访问权限</string>
+    <string name="qr_scanner_camera_rationale">要扫描二维码，请允许相机访问。我们仅在扫描时使用您的相机，不存储任何图像。</string>
+    <string name="qr_scanner_camera_denied">相机权限被拒绝</string>
+    <string name="qr_scanner_camera_denied_desc">扫描二维码需要相机权限。请在设备设置中启用。</string>
+    <string name="qr_scanner_allow_camera">允许相机访问</string>
+    <string name="qr_scanner_open_settings">打开设置</string>
+
+    <!-- Notification Settings Screen -->
+    <string name="notification_settings_title">通知设置</string>
+    <string name="notification_push">推送通知</string>
+    <string name="notification_enabled">已启用</string>
+    <string name="notification_disabled">已禁用</string>
+    <string name="notification_event_section">活动通知</string>
+    <string name="notification_event_reminders">活动提醒</string>
+    <string name="notification_event_reminders_desc">活动开始前获得通知</string>
+    <string name="notification_event_updates">活动更新</string>
+    <string name="notification_event_updates_desc">活动时间或地点变更</string>
+    <string name="notification_facility_section">设施提醒</string>
+    <string name="notification_parking_alerts">停车提醒</string>
+    <string name="notification_parking_alerts_desc">停车位可用性和路线指引</string>
+    <string name="notification_traffic_updates">交通更新</string>
+    <string name="notification_traffic_updates_desc">道路状况和替代路线</string>
+    <string name="notification_weather_alerts">天气提醒</string>
+    <string name="notification_weather_alerts_desc">恶劣天气警告</string>
+    <string name="notification_facility_updates">设施更新</string>
+    <string name="notification_facility_updates_desc">建筑营业时间和服务变更</string>
+    <string name="notification_safety_section">安全和紧急</string>
+    <string name="notification_emergency_alerts">紧急提醒</string>
+    <string name="notification_emergency_alerts_desc">关键安全通知</string>
+    <string name="notification_marketing_section">营销和优惠</string>
+    <string name="notification_dining_deals">餐饮优惠</string>
+    <string name="notification_dining_deals_desc">OCCC餐厅特别优惠</string>
+    <string name="notification_promotional_offers">促销优惠</string>
+    <string name="notification_promotional_offers_desc">特别折扣和促销</string>
+    <string name="notification_newsletter">新闻通讯更新</string>
+    <string name="notification_newsletter_desc">OCCC新闻和公告</string>
+    <string name="notification_quiet_hours_section">免打扰时段</string>
+    <string name="notification_quiet_hours">启用免打扰时段</string>
+    <string name="notification_quiet_hours_time">22:00 - 7:00</string>
+    <string name="notification_emergency_note">为了您的安全，紧急提醒无法禁用。</string>
+
+    <!-- Language Settings Screen -->
+    <string name="language_settings_title">语言</string>
+    <string name="language_current">当前语言</string>
+    <string name="language_select">选择语言</string>
+    <string name="language_translation_options">翻译选项</string>
+    <string name="language_auto_translate">自动翻译内容</string>
+    <string name="language_auto_translate_desc">自动翻译应用内容</string>
+    <string name="language_translate_events">翻译活动详情</string>
+    <string name="language_translate_events_desc">活动名称、描述和日程</string>
+    <string name="language_translate_maps">翻译地图标签</string>
+    <string name="language_translate_maps_desc">位置名称和方向</string>
+    <string name="language_translate_notifications">翻译通知</string>
+    <string name="language_translate_notifications_desc">推送通知内容</string>
+    <string name="language_translation_note">翻译由AI提供，可能不完美。OCCC的官方标识主要为英文。</string>
+
+    <!-- Accessibility Settings Screen -->
+    <string name="accessibility_settings_title">无障碍</string>
+    <string name="accessibility_features">无障碍功能</string>
+    <string name="accessibility_customize">自定义您的OCCC体验</string>
+    <string name="accessibility_vision_section">视觉</string>
+    <string name="accessibility_large_text">大字体</string>
+    <string name="accessibility_large_text_desc">增加应用中的文字大小</string>
+    <string name="accessibility_text_size">字体大小</string>
+    <string name="accessibility_high_contrast">高对比度</string>
+    <string name="accessibility_high_contrast_desc">增加对比度以提高可见性</string>
+    <string name="accessibility_color_blind">色盲模式</string>
+    <string name="accessibility_color_blind_desc">为色觉障碍调整颜色</string>
+    <string name="accessibility_motion_section">动态</string>
+    <string name="accessibility_reduce_motion">减少动画</string>
+    <string name="accessibility_reduce_motion_desc">最小化动画和过渡效果</string>
+    <string name="accessibility_audio_section">音频和触觉</string>
+    <string name="accessibility_haptic_feedback">触觉反馈</string>
+    <string name="accessibility_haptic_feedback_desc">交互时的振动反馈</string>
+    <string name="accessibility_voice_guidance">语音导航</string>
+    <string name="accessibility_voice_guidance_desc">音频导航辅助</string>
+    <string name="accessibility_audio_descriptions">音频描述</string>
+    <string name="accessibility_audio_descriptions_desc">视觉内容的语音描述</string>
+    <string name="accessibility_screen_reader_section">屏幕阅读器</string>
+    <string name="accessibility_screen_reader">屏幕阅读器优化</string>
+    <string name="accessibility_screen_reader_desc">为TalkBack/VoiceOver优化布局</string>
+    <string name="accessibility_navigation_section">导航</string>
+    <string name="accessibility_accessible_routes">仅显示无障碍路线</string>
+    <string name="accessibility_accessible_routes_desc">仅显示轮椅可通行的路径</string>
+    <string name="accessibility_sign_language">手语偏好</string>
+    <string name="accessibility_sign_language_desc">显示可用的手语选项</string>
+    <string name="accessibility_resources_section">OCCC资源</string>
+    <string name="accessibility_wheelchair">轮椅服务</string>
+    <string name="accessibility_wheelchair_desc">免费轮椅援助</string>
+    <string name="accessibility_listening">辅助听力设备</string>
+    <string name="accessibility_listening_desc">可在宾客服务处获取</string>
+    <string name="accessibility_service_animal">服务动物区域</string>
+    <string name="accessibility_service_animal_desc">指定区域可用</string>
+    <string name="accessibility_parking">无障碍停车</string>
+    <string name="accessibility_parking_desc">符合ADA标准的停车位可用</string>
+    <string name="accessibility_contact_note">如需额外的无障碍援助，请拨打(407) 685-9800联系宾客服务。</string>
+
+    <!-- Map Settings Screen -->
+    <string name="map_settings_title">地图设置</string>
+    <string name="map_style_section">地图样式</string>
+    <string name="map_style_standard">标准</string>
+    <string name="map_style_standard_desc">默认地图视图</string>
+    <string name="map_style_satellite">卫星</string>
+    <string name="map_style_satellite_desc">航拍图像</string>
+    <string name="map_style_hybrid">混合</string>
+    <string name="map_style_hybrid_desc">带标签的卫星图</string>
+    <string name="map_style_terrain">地形</string>
+    <string name="map_style_terrain_desc">地形视图</string>
+    <string name="map_display_section">显示选项</string>
+    <string name="map_show_labels">显示标签</string>
+    <string name="map_show_labels_desc">显示房间和区域名称</string>
+    <string name="map_show_traffic">显示交通</string>
+    <string name="map_show_traffic_desc">实时交通状况</string>
+    <string name="map_3d_buildings">3D建筑</string>
+    <string name="map_3d_buildings_desc">以3D显示建筑轮廓</string>
+    <string name="map_auto_rotate">自动旋转</string>
+    <string name="map_auto_rotate_desc">根据方向旋转地图</string>
+    <string name="map_show_on_map_section">在地图上显示</string>
+    <string name="map_show_parking">停车场</string>
+    <string name="map_show_parking_desc">停车位置和可用性</string>
+    <string name="map_show_restrooms">洗手间</string>
+    <string name="map_show_restrooms_desc">洗手间位置</string>
+    <string name="map_show_dining">餐饮</string>
+    <string name="map_show_dining_desc">餐厅和食品摊位</string>
+    <string name="map_show_atm">自动取款机</string>
+    <string name="map_show_atm_desc">ATM位置</string>
+    <string name="map_show_accessibility">无障碍设施</string>
+    <string name="map_show_accessibility_desc">无障碍路线和设施</string>
+    <string name="map_offline_section">离线地图</string>
+    <string name="map_offline_enable">启用离线地图</string>
+    <string name="map_offline_enable_desc">下载地图供离线使用</string>
+    <string name="map_cache_size">缓存大小</string>
+    <string name="map_download_occc">下载OCCC地图</string>
+    <string name="map_last_updated">上次更新：%s</string>
+    <string name="map_never_updated">上次更新：从未</string>
+    <string name="map_clear_cache">清除地图缓存</string>
+    <string name="map_offline_note">离线地图需要存储空间，可能不包含实时信息。</string>
+
+    <!-- Sunny Chat -->
+    <string name="sunny_online">在线并随时为您服务</string>
+    <string name="sunny_greeting">您好！我是Sunny</string>
+    <string name="sunny_description">您的橙县会议中心虚拟导游</string>
+    <string name="sunny_quick_questions">快速问答</string>
+    <string name="sunny_ask_placeholder">询问Sunny…</string>
+    <string name="sunny_suggestion_parking">我可以在哪里停车？</string>
+    <string name="sunny_suggestion_dining">有哪些餐饮选择？</string>
+    <string name="sunny_suggestion_west">如何到达西楼？</string>
+    <string name="sunny_suggestion_events">今天有什么活动？</string>
+    <string name="sunny_suggestion_restrooms">洗手间在哪里？</string>
+    <string name="sunny_suggestion_sustainability">告诉我OCCC的可持续发展</string>
+
+    <!-- Home Screen Additional -->
+    <string name="home_virtual_guide">您的虚拟导游</string>
+    <string name="home_today_at_occc">今日OCCC</string>
+    <string name="home_quick_access">快捷访问</string>
+    <string name="home_amenities_services">设施和服务</string>
+    <string name="home_see_all">查看全部</string>
+    <string name="home_events">活动</string>
+    <string name="home_parking">停车</string>
+    <string name="home_dining">餐饮</string>
+    <string name="home_map">地图</string>
+    <string name="home_services">服务</string>
+
+    <!-- Services Screen Additional -->
+    <string name="services_parking_rate">$21.30/天</string>
+    <string name="services_ev_charging">电动车充电可用</string>
+    <string name="services_business_services">商务服务</string>
+    <string name="services_guest_services">宾客服务</string>
+    <string name="services_amenities">设施</string>
+
+    <string name="home_getting_here">到达这里</string>
+    <string name="home_getting_here_desc">路线及交通</string>
+    <string name="home_parking_lots">地段及价格</string>
+    <string name="home_campus_map">校园地图</string>
+    <string name="home_campus_map_desc">导航OCCC</string>
+    <string name="home_dining_desc">食品及饮料</string>
+    <string name="home_district_navigator">地区导航员</string>
+    <string name="home_district_navigator_desc">I-Drive 和区域提示</string>
+    <string name="home_event_calendar">活动日历</string>
+    <string name="home_event_calendar_desc">发生了什么事</string>
+    <string name="home_happening_soon">即将发生</string>
+    <string name="amenity_free_wifi">免费Wi-Fi</string>
+    <string name="amenity_cashless">无现金场地</string>
+    <string name="amenity_first_aid">急救</string>
+    <string name="amenity_accessible">无障碍</string>
+    <string name="amenity_ev_charging">电动汽车充电</string>
+    <string name="planner_tools">活动策划工具</string>
+    <string name="planner_venue_tours">场地参观</string>
+    <string name="planner_capacity_info">容量信息</string>
+    <string name="planner_catering_options">餐饮选择</string>
+    <string name="planner_av_equipment">A/V 设备</string>
+    <string name="planner_contact_sales">联系销售人员</string>
+    <string name="exhibitor_resources">展商资源</string>
+    <string name="exhibitor_booth_location">展位位置</string>
+    <string name="exhibitor_move_in_schedule">入住时间表</string>
+    <string name="exhibitor_shipping">运输和接收</string>
+    <string name="exhibitor_utilities">公用事业与服务</string>
+    <string name="exhibitor_support">参展商支持</string>
+    <string name="weather_location">佛罗里达州奥兰多</string>
+    <string name="weather_clear_skies">晴朗的天空</string>
+    <string name="weather_sunny">阳光明媚</string>
+    <string name="sign_in_view_account">查看您的帐户</string>
+    <string name="sign_in_user">用户</string>
+    <string name="more_demo_mode">演示模式</string>
+    <string name="alert_dismiss">解雇</string>
+    <string name="events_this_week">本星期</string>
+    <string name="events_this_month">本月</string>
+    <string name="events_three_months">3个月</string>
+    <string name="action_apply">申请</string>
+    <string name="home_reset_role">重置为与会者视图</string>
+    <string name="event_detail_room">房间%1$s</string>
+    <string name="event_detail_about_title">关于本次活动</string>
+    <string name="event_detail_remove_schedule">从日程中删除</string>
+    <string name="calendar_google">Google</string>
+    <string name="calendar_outlook">Outlook</string>
+    <string name="calendar_other">其他</string>
+    <string name="poi_detail_title">地点详情</string>
+    <string name="poi_detail_room">房间%1$s</string>
+    <string name="poi_detail_location">%1$s \u2022 %2$s</string>
+    <string name="poi_detail_amenities">设施</string>
+    <string name="poi_detail_accessible">无障碍</string>
+    <string name="poi_detail_not_accessible">未标记为可访问</string>
+    <string name="poi_detail_view_on_map">在地图上查看</string>
+    <string name="poi_detail_open_maps">在地图中打开</string>
+    <string name="poi_detail_invalid">位置无效</string>
+    <string name="poi_detail_load_failed">现在无法加载该位置。</string>
+    <string name="services_food_dining">食品与餐饮</string>
+    <string name="services_dining_subtitle">60 多个选项</string>
+    <string name="services_transportation_subtitle">拼车及更多</string>
+    <string name="services_business_services_subtitle">FedEx 和打印</string>
+    <string name="services_accessibility_subtitle">出租和房间</string>
+    <string name="services_safety_subtitle">急救和 24/7</string>
+    <string name="services_parking_information">停车信息</string>
+    <string name="services_parking_information_details">\u2022 标准停车场：21.30 美元/天\n\u2022 A 和 B 地块提供电动汽车充电\n\u2022 C 地块超大车辆停车场\n\u2022 所有入口附近的无障碍停车场</string>
+    <string name="services_parking_view_details">查看停车详情</string>
+    <string name="services_parking_lot_north">北停车场</string>
+    <string name="services_parking_lot_south">南停车场</string>
+    <string name="services_parking_lot_west">西停车场</string>
+    <string name="services_parking_status_available">可用的</string>
+    <string name="services_parking_status_limited">有限的</string>
+    <string name="services_parking_status_full">满的</string>
+    <string name="services_parking_distance_nearby">0.2 英里</string>
+    <string name="services_parking_distance_short">0.3 英里</string>
+    <string name="services_parking_distance_far">0.4 英里</string>
+    <string name="services_dining_main_food_court">主美食广场</string>
+    <string name="services_dining_main_food_court_location">North Concourse，1 级</string>
+    <string name="services_dining_main_food_court_hours">上午 7:00 - 晚上 9:00</string>
+    <string name="services_dining_main_food_court_type">各种美食</string>
+    <string name="services_dining_starbucks">星巴克</string>
+    <string name="services_dining_starbucks_location">West Building 大堂</string>
+    <string name="services_dining_starbucks_hours">早上 6:00 - 晚上 8:00</string>
+    <string name="services_dining_starbucks_type">咖啡和小吃</string>
+    <string name="services_dining_grill">烧烤店</string>
+    <string name="services_dining_grill_location">South Concourse，2 级</string>
+    <string name="services_dining_grill_hours">上午 11:00 - 下午 3:00</string>
+    <string name="services_dining_grill_type">美国菜</string>
+    <string name="services_dining_view_menus">查看完整菜单和营业时间</string>
+    <string name="services_dining_view_portfolio">查看餐饮组合</string>
+    <string name="services_dining_event_catering">活动餐饮</string>
+    <string name="services_dining_call_occc">致电 OCCC</string>
+    <string name="services_dining_view_online">在线查看</string>
+    <string name="transport_rideshare">共乘</string>
+    <string name="transport_rideshare_desc">Uber/Lyft 在主入口接载</string>
+    <string name="transport_shuttle">穿梭</string>
+    <string name="transport_shuttle_desc">从地区酒店出发的免费班车</string>
+    <string name="transport_trolley">I-Drive Trolley</string>
+    <string name="transport_trolley_desc">停在南入口</string>
+    <string name="transport_rental_car">租车</string>
+    <string name="transport_rental_car_desc">提供现场租赁机构</string>
+    <string name="transport_uber">Uber</string>
+    <string name="transport_lyft">Lyft</string>
+    <string name="accessibility_title">ADA 服务</string>
+    <string name="accessibility_intro">OCCC 致力于为所有客人提供无障碍的体验。</string>
+    <string name="accessibility_service_wheelchair">所有咨询台均提供轮椅租赁服务</string>
+    <string name="accessibility_service_restrooms">每层楼均设有无障碍卫生间</string>
+    <string name="accessibility_service_elevators">电梯遍布整个设施</string>
+    <string name="accessibility_service_hearing_loop">会议室中的听力回路系统</string>
+    <string name="accessibility_service_asl">可根据要求提供 ASL 口译员</string>
+    <string name="accessibility_service_animals">欢迎服务性动物</string>
+    <string name="accessibility_rental_title">轮椅和踏板车租赁</string>
+    <string name="accessibility_rental_description">轮椅和踏板车可通过 Scootaround 出租，位于两个大厅的 FedEx Office 地点。</string>
+    <string name="accessibility_rental_phone">1-888-441-7575</string>
+    <string name="services_safety_title">安全信息</string>
+    <string name="services_emergency_call">紧急电话：911</string>
+    <string name="services_security_phone">安全：(407) 685-9800</string>
+    <string name="services_first_aid_locations">急救地点</string>
+    <string name="services_first_aid_north">North Concourse - 注册附近 1 级</string>
+    <string name="services_first_aid_south">South Concourse - 2 楼 F 厅附近</string>
+    <string name="services_first_aid_west">West Building - 3 层大厅</string>
+    <string name="services_security_call">致电 OCCC 安全</string>
+    <string name="services_wifi_title">Wi-Fi 访问</string>
+    <string name="services_wifi_free">免费Wi-Fi</string>
+    <string name="services_wifi_network_name">网络名称</string>
+    <string name="services_wifi_network_value">OCCC-Guest</string>
+    <string name="services_wifi_password_label">密码</string>
+    <string name="services_wifi_password_value">无需密码</string>
+    <string name="services_wifi_instructions">连接到网络并接受浏览器中的服务条款即可上网。</string>
+    <string name="services_business_services_title">商务服务</string>
+    <string name="services_business_services_fedex">FedEx Office</string>
+    <string name="services_business_services_atm_title">自动提款机地点</string>
+    <string name="services_business_services_atm_details">Guest Services 附近的大厅和 West Building 大堂均设有 ATM 机。</string>
+    <string name="home_visit_orlando">Visit Orlando</string>
+    <string name="home_switch_to_attendee">切换到与会者视图</string>
+    <string name="planner_event_planning_guide">活动策划指南</string>
+    <string name="planner_event_planning_guide_desc">全面的规划资源</string>
+    <string name="planner_interactive_floor_plans">互动平面图</string>
+    <string name="planner_interactive_floor_plans_desc">探索场地布局</string>
+    <string name="planner_request_for_proposal">征求建议书</string>
+    <string name="planner_request_for_proposal_desc">在线提交您的 RFP</string>
+    <string name="planner_chapin_theater">Chapin Theater</string>
+    <string name="planner_chapin_theater_desc">2,643个座位的表演场地</string>
+    <string name="planner_rigging_guidelines">索具指南</string>
+    <string name="planner_rigging_guidelines_desc">技术规格</string>
+    <string name="planner_marketing_toolbox">营销工具箱</string>
+    <string name="planner_marketing_toolbox_desc">徽标、照片和资源</string>
+    <string name="planner_service_partners">服务合作伙伴</string>
+    <string name="planner_partner_food_beverage">食品及饮料</string>
+    <string name="planner_partner_food_beverage_desc">Sodexo Live</string>
+    <string name="planner_partner_audio_visual">视听</string>
+    <string name="planner_partner_audio_visual_desc">LMG 服务</string>
+    <string name="planner_partner_shipping_print">运输和打印</string>
+    <string name="planner_partner_shipping_print_desc">FedEx Office</string>
+    <string name="planner_partner_wifi">Wi-Fi 和互联网</string>
+    <string name="planner_partner_wifi_desc">Smart City Networks</string>
+    <string name="planner_partner_digital_signage">数字标牌</string>
+    <string name="planner_partner_digital_signage_desc">现场展示</string>
+    <string name="planner_partner_sustainability">可持续发展</string>
+    <string name="planner_partner_sustainability_desc">绿色会议</string>
+    <string name="planner_contact_sales_desc">1-800-345-9845 | sales@occc.net</string>
+    <string name="exhibitor_exclusive_services">专属服务</string>
+    <string name="exhibitor_service_electricity">电</string>
+    <string name="exhibitor_service_rigging">索具</string>
+    <string name="exhibitor_service_water">水</string>
+    <string name="exhibitor_service_gas">气体</string>
+    <string name="exhibitor_service_compressed_air">压缩空气</string>
+    <string name="exhibitor_service_cable_tv">有线电视</string>
+    <string name="exhibitor_order_services">订单服务</string>
+    <string name="exhibitor_online_ordering_portal">在线订购门户</string>
+    <string name="exhibitor_online_ordering_portal_desc">订购所有参展商服务</string>
+    <string name="exhibitor_utility_orders">公用事业订单</string>
+    <string name="exhibitor_utility_orders_desc">电、水、煤气等</string>
+    <string name="exhibitor_aerial_rigging">空中索具</string>
+    <string name="exhibitor_aerial_rigging_desc">网上即时确认</string>
+    <string name="exhibitor_shipping_print">运输和打印</string>
+    <string name="exhibitor_shipping_print_desc">FedEx Office 服务</string>
+    <string name="exhibitor_wifi">Wi-Fi 和互联网</string>
+    <string name="exhibitor_wifi_desc">Smart City 连接性</string>
+    <string name="exhibitor_guidelines">参展商指南</string>
+    <string name="exhibitor_guidelines_desc">规则、规定和信息</string>
+    <string name="exhibitor_food_beverage">食品及饮料</string>
+    <string name="exhibitor_food_beverage_desc">Sodexo Live 餐饮</string>
+    <string name="exhibitor_digital_signage">数字标牌</string>
+    <string name="exhibitor_digital_signage_desc">现场宣传您的品牌</string>
+    <string name="exhibitor_av_services">A/V 服务</string>
+    <string name="exhibitor_av_services_desc">LMG 音频和视频</string>
+    <string name="exhibitor_contact_title">展商服务</string>
+    <string name="exhibitor_contact_desc">(407) 685-9824 | Exhibit.Services@occc.net</string>
+    <string name="exhibitor_chat">实时聊天</string>
+    <string name="action_call">称呼</string>
+    <string name="action_email">电子邮件</string>
+    <string name="sunny_card_kicker">您的 OCCC 虚拟</string>
+    <string name="sunny_card_title">指导，阳光！</string>
+    <string name="sunny_card_placeholder">桑尼能为您提供什么帮助？</string>
+</resources>

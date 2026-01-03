@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- OCCC Brand Colors -->
+    <color name="occc_orange">#F47920</color>
+    <color name="occc_orange_dark">#DD5828</color>
+    <color name="occc_coral">#F1592B</color>
+    <color name="occc_gold">#FCAF17</color>
+    <color name="occc_gray">#58595B</color>
+    <color name="occc_orange_accessible">#E56B0C</color>
+
+    <!-- Primary Colors -->
+    <color name="primary">#F47920</color>
+    <color name="primary_variant">#DD5828</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <!-- Secondary Colors -->
+    <color name="secondary">#FCAF17</color>
+    <color name="secondary_variant">#E89D00</color>
+    <color name="on_secondary">#000000</color>
+
+    <!-- Background Colors -->
+    <color name="background_light">#FFFBFE</color>
+    <color name="background_dark">#1C1B1F</color>
+    <color name="surface_light">#FFFBFE</color>
+    <color name="surface_dark">#1C1B1F</color>
+
+    <!-- Text Colors -->
+    <color name="on_background_light">#1C1B1F</color>
+    <color name="on_background_dark">#E6E1E5</color>
+    <color name="on_surface_light">#1C1B1F</color>
+    <color name="on_surface_dark">#E6E1E5</color>
+    <color name="on_surface_variant_light">#49454F</color>
+    <color name="on_surface_variant_dark">#CAC4D0</color>
+
+    <!-- Error Colors -->
+    <color name="error">#BA1A1A</color>
+    <color name="error_container">#FFDAD6</color>
+    <color name="on_error">#FFFFFF</color>
+    <color name="on_error_container">#410002</color>
+
+    <!-- Container Colors -->
+    <color name="primary_container">#FFE0C8</color>
+    <color name="on_primary_container">#2E0A00</color>
+    <color name="secondary_container">#FFDFB0</color>
+    <color name="on_secondary_container">#261A00</color>
+    <color name="tertiary_container">#D4E3FF</color>
+    <color name="on_tertiary_container">#001C3A</color>
+
+    <!-- Surface Variants -->
+    <color name="surface_variant_light">#F5DED3</color>
+    <color name="surface_variant_dark">#534340</color>
+    <color name="outline_light">#857370</color>
+    <color name="outline_dark">#A08C89</color>
+    <color name="outline_variant_light">#D8C2BC</color>
+    <color name="outline_variant_dark">#534340</color>
+
+    <!-- Inverse Colors -->
+    <color name="inverse_surface">#362F2D</color>
+    <color name="inverse_on_surface">#FBEEEA</color>
+    <color name="inverse_primary">#FFB68E</color>
+
+    <!-- Scrim -->
+    <color name="scrim">#000000</color>
+
+    <!-- Status Colors -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FF9800</color>
+    <color name="info">#2196F3</color>
+
+    <!-- Notification Icon Color -->
+    <color name="notification_icon">#F47920</color>
+</resources>

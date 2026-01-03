@@ -1,0 +1,25 @@
+# Copy to gradle.properties and update values per environment.
+OCCC_API_BASE_URL_DEV=https://api.occc.net/v1/
+OCCC_API_BASE_URL_STAGING=https://api.occc.net/v1/
+OCCC_API_BASE_URL_PROD=https://api.occc.net/v1/
+
+OCCC_EVENTS_API_BASE_URL_DEV=https://events.occc.net/includes/rest_v2/
+OCCC_EVENTS_API_BASE_URL_STAGING=https://events.occc.net/includes/rest_v2/
+OCCC_EVENTS_API_BASE_URL_PROD=https://events.occc.net/includes/rest_v2/
+
+OCCC_CONCEPT3D_MAP_URL_DEV=https://map.concept3d.com/?id=771
+OCCC_CONCEPT3D_MAP_URL_STAGING=https://map.concept3d.com/?id=771
+OCCC_CONCEPT3D_MAP_URL_PROD=https://map.concept3d.com/?id=771
+
+OCCC_WEB_HOST_DEV=occc.net
+OCCC_WEB_HOST_STAGING=occc.net
+OCCC_WEB_HOST_PROD=occc.net
+
+OCCC_WWW_HOST_DEV=www.occc.net
+OCCC_WWW_HOST_STAGING=www.occc.net
+OCCC_WWW_HOST_PROD=www.occc.net
+
+# Feature toggles
+OCCC_AUTH_ENABLED=false
+OCCC_LIVE_DATA_ENABLED=false
+OCCC_REPORTS_ENABLED=false

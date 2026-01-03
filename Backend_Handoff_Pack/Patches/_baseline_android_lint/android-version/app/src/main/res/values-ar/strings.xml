@@ -1,0 +1,630 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OCCC</string>
+    <string name="app_full_name">مركز مؤتمرات مقاطعة أورانج</string>
+    <string name="app_tagline">المكان الأول للاجتماعات في أمريكا</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_map">الخريطة</string>
+    <string name="nav_events">الفعاليات</string>
+    <string name="nav_services">الخدمات</string>
+    <string name="nav_more">المزيد</string>
+
+    <!-- Home Screen -->
+    <string name="home_welcome">مرحباً بكم في OCCC</string>
+    <string name="home_how_can_we_help">كيف يمكننا مساعدتك اليوم؟</string>
+    <string name="home_role_attendee">حاضر</string>
+    <string name="home_role_attendee_desc">البحث عن الفعاليات والتنقل في المكان</string>
+    <string name="home_role_planner">منظم فعاليات</string>
+    <string name="home_role_planner_desc">تخطيط وإدارة فعاليتك</string>
+    <string name="home_role_exhibitor">عارض</string>
+    <string name="home_role_exhibitor_desc">إعداد وإدارة جناحك</string>
+    <string name="home_quick_actions">إجراءات سريعة</string>
+    <string name="home_featured_events">الفعاليات المميزة</string>
+
+    <!-- Map Screen -->
+    <string name="map_title">الخريطة</string>
+    <string name="map_loading">جارٍ تحميل الخريطة…</string>
+    <string name="map_error">تعذر تحميل الخريطة</string>
+    <string name="map_search_placeholder">البحث عن موقع…</string>
+    <string name="map_floor_selection">اختيار الطابق</string>
+    <string name="map_filters">التصفية</string>
+
+    <!-- Events Screen -->
+    <string name="events_title">الفعاليات</string>
+    <string name="events_search_placeholder">البحث عن فعاليات…</string>
+    <string name="events_filter">تصفية</string>
+    <string name="events_calendar">التقويم</string>
+    <string name="events_today">اليوم</string>
+    <string name="events_upcoming">القادمة</string>
+    <string name="events_no_events">لم يتم العثور على فعاليات</string>
+    <string name="events_view_grid">عرض شبكي</string>
+    <string name="events_view_list">عرض قائمة</string>
+    <string name="events_view_map">عرض الخريطة</string>
+
+    <!-- Event Detail -->
+    <string name="event_detail_about">حول</string>
+    <string name="event_detail_schedule">الجدول</string>
+    <string name="event_detail_location">الموقع</string>
+    <string name="event_detail_directions">الاتجاهات</string>
+    <string name="event_detail_add_calendar">إضافة إلى التقويم</string>
+    <string name="event_detail_add_schedule">إضافة إلى جدولي</string>
+    <string name="event_detail_share">مشاركة</string>
+    <string name="event_detail_website">زيارة الموقع</string>
+
+    <!-- Services Screen -->
+    <string name="services_title">الخدمات</string>
+    <string name="services_parking">مواقف السيارات</string>
+    <string name="services_dining">المطاعم</string>
+    <string name="services_transportation">المواصلات</string>
+    <string name="services_accessibility">إمكانية الوصول</string>
+    <string name="services_safety">السلامة</string>
+    <string name="services_wifi">واي فاي</string>
+    <string name="services_first_aid">الإسعافات الأولية</string>
+    <string name="services_lost_found">المفقودات</string>
+    <string name="services_atm">صراف آلي</string>
+    <string name="services_business_center">مركز الأعمال</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_title">اسأل Sunny</string>
+    <string name="chat_assistant_name">مشمس</string>
+    <string name="chat_input_placeholder">اسألني أي شيء…</string>
+    <string name="chat_welcome_message">مرحباً! أنا Sunny، مساعدك في OCCC. كيف يمكنني مساعدتك اليوم؟</string>
+    <string name="chat_suggestions_title">الأسئلة المقترحة</string>
+    <string name="chat_suggestion_events">ما الفعاليات التي تقام اليوم؟</string>
+    <string name="chat_suggestion_parking">أين يمكنني ركن سيارتي؟</string>
+    <string name="chat_suggestion_food">أين يمكنني إيجاد الطعام؟</string>
+    <string name="chat_suggestion_directions">كيف أصل إلى المبنى الغربي؟</string>
+
+    <!-- More Screen -->
+    <string name="more_title">المزيد</string>
+    <string name="more_my_stuff">أغراضي</string>
+    <string name="more_favorites">المفضلة</string>
+    <string name="more_favorites_desc">المواقع والفعاليات المحفوظة</string>
+    <string name="more_schedule">جدولي</string>
+    <string name="more_schedule_desc">جدول فعالياتك الشخصي</string>
+    <string name="more_notifications">الإشعارات</string>
+    <string name="more_notifications_desc">إدارة التنبيهات</string>
+    <string name="more_settings">الإعدادات</string>
+    <string name="more_about">عن OCCC</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_high_contrast">وضع التباين العالي</string>
+    <string name="settings_high_contrast_desc">زيادة تباين الألوان لرؤية أفضل</string>
+    <string name="settings_reduce_motion">تقليل الحركة</string>
+    <string name="settings_reduce_motion_desc">تقليل الرسوم المتحركة</string>
+    <string name="settings_voice_guidance">التوجيه الصوتي</string>
+    <string name="settings_voice_guidance_desc">المساعدة الصوتية في التنقل</string>
+    <string name="settings_interactive_map">الخريطة التفاعلية</string>
+    <string name="settings_interactive_map_desc">استخدام الخريطة ثلاثية الأبعاد (يتطلب إنترنت)</string>
+    <string name="settings_demo_mode">وضع العرض التوضيحي</string>
+    <string name="settings_demo_mode_desc">استخدام بيانات نموذجية للاختبار</string>
+
+    <!-- Account -->
+    <string name="account_title">الحساب</string>
+    <string name="account_sign_in">تسجيل الدخول</string>
+    <string name="account_sign_out">تسجيل الخروج</string>
+    <string name="account_sign_in_google">المتابعة مع Google</string>
+    <string name="account_welcome">مرحباً بك في OCCC</string>
+    <string name="account_sign_in_benefits">سجّل الدخول لحفظ المفضلات ومزامنة الجدول والحصول على توصيات مخصصة.</string>
+    <string name="account_guest_note">يمكنك أيضاً استخدام التطبيق بدون تسجيل الدخول. قد تكون بعض الميزات محدودة.</string>
+
+    <!-- About -->
+    <string name="about_title">عن OCCC</string>
+    <string name="about_address_line1">9800 International Drive</string>
+    <string name="about_address_line2">أورلاندو، فلوريدا 32819</string>
+    <string name="about_phone">(407) 685-9800</string>
+    <string name="about_website">www.occc.net</string>
+    <string name="about_description">مركز مؤتمرات مقاطعة أورانج (OCCC) هو ثاني أكبر مركز مؤتمرات في الولايات المتحدة، بمساحة إجمالية تتجاوز 650,000 متر مربع.</string>
+
+    <!-- Search -->
+    <string name="search_title">البحث</string>
+    <string name="search_placeholder">البحث عن فعاليات، مواقع…</string>
+    <string name="search_quick_search">بحث سريع</string>
+    <string name="search_results_count">%d نتيجة</string>
+    <string name="search_no_results">لم يتم العثور على نتائج</string>
+
+    <!-- Common -->
+    <string name="action_back">رجوع</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_done">تم</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_refresh">تحديث</string>
+    <string name="action_search">بحث</string>
+    <string name="action_filter">تصفية</string>
+    <string name="action_share">مشاركة</string>
+
+    <!-- Errors -->
+    <string name="error_generic">حدث خطأ. يرجى المحاولة مرة أخرى.</string>
+    <string name="error_network">خطأ في الشبكة. يرجى التحقق من الاتصال.</string>
+    <string name="error_server">خطأ في الخادم. يرجى المحاولة لاحقاً.</string>
+    <string name="error_not_found">غير موجود</string>
+
+    <!-- Loading -->
+    <string name="loading">جارٍ التحميل…</string>
+    <string name="loading_events">جارٍ تحميل الفعاليات…</string>
+    <string name="loading_map">جارٍ تحميل الخريطة…</string>
+
+    <!-- Offline -->
+    <string name="offline_banner">أنت غير متصل. بعض الميزات قد تكون محدودة.</string>
+    <string name="offline_cached_data">عرض البيانات المخزنة مؤقتاً</string>
+
+    <!-- Demo Mode -->
+    <string name="demo_mode_badge">وضع العرض التوضيحي</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_back">رجوع</string>
+    <string name="accessibility_close">إغلاق</string>
+    <string name="accessibility_menu">فتح القائمة</string>
+    <string name="accessibility_search">بحث</string>
+    <string name="accessibility_filter">فتح التصفية</string>
+    <string name="accessibility_favorite">إضافة إلى المفضلة</string>
+    <string name="accessibility_unfavorite">إزالة من المفضلة</string>
+    <string name="accessibility_directions">الحصول على الاتجاهات</string>
+
+    <!-- Languages -->
+    <string name="lang_english">إنجليزي</string>
+    <string name="lang_spanish">الاسبانية</string>
+    <string name="lang_french">الفرنسية</string>
+    <string name="lang_portuguese">البرتغالية</string>
+
+    <!-- POI Types -->
+    <string name="poi_restroom">دورة المياه</string>
+    <string name="poi_food">طعام</string>
+    <string name="poi_parking">مواقف السيارات</string>
+    <string name="poi_info">معلومات</string>
+    <string name="poi_atm">صراف آلي</string>
+    <string name="poi_first_aid">إسعافات أولية</string>
+    <string name="poi_elevator">مصعد</string>
+    <string name="poi_escalator">سلم كهربائي</string>
+    <string name="poi_entrance">مدخل</string>
+    <string name="poi_exit">مخرج</string>
+
+    <!-- Buildings -->
+    <string name="building_west">المبنى الغربي</string>
+    <string name="building_north_south">المبنى الشمالي/الجنوبي</string>
+    <string name="building_north_concourse">الممر الشمالي</string>
+    <string name="building_south_concourse">الممر الجنوبي</string>
+
+    <!-- More Screen - Sections -->
+    <string name="more_sign_in">تسجيل الدخول</string>
+    <string name="more_sign_in_desc">مزامنة المفضلات والجدول</string>
+    <string name="more_my_occc">OCCC الخاص بي</string>
+    <string name="more_information">المعلومات</string>
+    <string name="more_contact_us">اتصل بنا</string>
+    <string name="more_faq">الأسئلة الشائعة</string>
+    <string name="more_sustainability">الاستدامة</string>
+    <string name="more_app_version">تطبيق OCCC الإصدار %s</string>
+    <string name="more_copyright">© %d مركز مؤتمرات مقاطعة أورانج</string>
+
+    <!-- Contact Screen -->
+    <string name="contact_title">اتصل بنا</string>
+    <string name="contact_get_in_touch">تواصل معنا</string>
+    <string name="contact_description">فريقنا هنا لمساعدتك في تجربة OCCC الخاصة بك.</string>
+    <string name="contact_main_line">الخط الرئيسي</string>
+    <string name="contact_toll_free">مجاني</string>
+    <string name="contact_general_inquiries">استفسارات عامة</string>
+    <string name="contact_facility_addresses">عناوين المرافق</string>
+    <string name="contact_follow_occc">تابع OCCC</string>
+    <string name="contact_open_maps">فتح في الخرائط</string>
+
+    <!-- FAQ Screen -->
+    <string name="faq_title">الأسئلة الشائعة</string>
+    <string name="faq_search_placeholder">البحث في الأسئلة الشائعة…</string>
+    <string name="faq_category_parking">مواقف السيارات والمواصلات</string>
+    <string name="faq_category_dining">المطاعم والمرافق</string>
+    <string name="faq_category_safety">السلامة والدعم</string>
+    <string name="faq_category_accessibility">إمكانية الوصول</string>
+    <string name="faq_category_facility">معلومات المرافق</string>
+
+    <!-- Sustainability Screen -->
+    <string name="sustainability_title">الاستدامة</string>
+    <string name="sustainability_header">المبادرة الخضراء</string>
+    <string name="sustainability_tagline">الريادة في استضافة الفعاليات المستدامة</string>
+    <string name="sustainability_certifications">الشهادات</string>
+    <string name="sustainability_leed_gold">شهادة LEED الذهبية</string>
+    <string name="sustainability_leed_desc">الريادة في الطاقة والتصميم البيئي</string>
+    <string name="sustainability_iso">الأيزو 14001:2015</string>
+    <string name="sustainability_iso_desc">نظام الإدارة البيئية</string>
+    <string name="sustainability_initiatives">المبادرات الخضراء</string>
+    <string name="sustainability_solar">الطاقة الشمسية</string>
+    <string name="sustainability_solar_desc">منظومة شمسية بقدرة 1 ميجاواط على سطح الممر الشمالي</string>
+    <string name="sustainability_ev">أسطول السيارات الكهربائية</string>
+    <string name="sustainability_ev_desc">أسطول مركبات خدمية كهربائي 100%</string>
+    <string name="sustainability_water">توفير المياه</string>
+    <string name="sustainability_water_desc">تركيبات منخفضة التدفق توفر 57 مليون لتر سنوياً</string>
+    <string name="sustainability_gardens">الحدائق الهوائية</string>
+    <string name="sustainability_gardens_desc">منتجات طازجة مزروعة في الموقع للتموين</string>
+    <string name="sustainability_recycling">برنامج إعادة التدوير</string>
+    <string name="sustainability_recycling_desc">معدل تحويل النفايات أكثر من 60%</string>
+    <string name="sustainability_walkability">سهولة المشي</string>
+    <string name="sustainability_walkability_desc">جسور مشاة متصلة بالفنادق</string>
+    <string name="sustainability_learn_more">تعرف على المزيد عن جهودنا في الاستدامة</string>
+
+    <!-- Weather Screen -->
+    <string name="weather_title">الطقس</string>
+    <string name="weather_current">الطقس الحالي</string>
+    <string name="weather_forecast">توقعات 7 أيام</string>
+    <string name="weather_humidity">الرطوبة</string>
+    <string name="weather_wind">الرياح</string>
+    <string name="weather_uv_index">مؤشر الأشعة فوق البنفسجية</string>
+    <string name="weather_visibility">الرؤية</string>
+    <string name="weather_feels_like">الإحساس</string>
+    <string name="weather_high">الأعلى</string>
+    <string name="weather_low">الأدنى</string>
+
+    <!-- QR Scanner Screen -->
+    <string name="qr_scanner_title">مسح رمز QR</string>
+    <string name="qr_scanner_instruction">ضع رمز QR داخل الإطار</string>
+    <string name="qr_scanner_detected">تم اكتشاف رمز QR</string>
+    <string name="qr_scanner_scan_again">مسح مرة أخرى</string>
+    <string name="qr_scanner_open">فتح</string>
+    <string name="qr_scanner_camera_required">يتطلب الوصول إلى الكاميرا</string>
+    <string name="qr_scanner_camera_rationale">لمسح رموز QR، يرجى السماح بالوصول إلى الكاميرا. نستخدم الكاميرا فقط أثناء المسح ولا نحفظ أي صور.</string>
+    <string name="qr_scanner_camera_denied">تم رفض إذن الكاميرا</string>
+    <string name="qr_scanner_camera_denied_desc">إذن الكاميرا مطلوب لمسح رموز QR. يرجى تفعيله في إعدادات الجهاز.</string>
+    <string name="qr_scanner_allow_camera">السماح بالوصول للكاميرا</string>
+    <string name="qr_scanner_open_settings">فتح الإعدادات</string>
+
+    <!-- Notification Settings Screen -->
+    <string name="notification_settings_title">إعدادات الإشعارات</string>
+    <string name="notification_push">الإشعارات الفورية</string>
+    <string name="notification_enabled">مفعّل</string>
+    <string name="notification_disabled">معطّل</string>
+    <string name="notification_event_section">إشعارات الفعاليات</string>
+    <string name="notification_event_reminders">تذكيرات الفعاليات</string>
+    <string name="notification_event_reminders_desc">الحصول على إشعار قبل بدء الفعاليات</string>
+    <string name="notification_event_updates">تحديثات الفعاليات</string>
+    <string name="notification_event_updates_desc">تغييرات في الجداول أو المواقع</string>
+    <string name="notification_facility_section">تنبيهات المرافق</string>
+    <string name="notification_parking_alerts">تنبيهات مواقف السيارات</string>
+    <string name="notification_parking_alerts_desc">توفر المواقف والاتجاهات</string>
+    <string name="notification_traffic_updates">تحديثات حركة المرور</string>
+    <string name="notification_traffic_updates_desc">أحوال الطرق والمسارات البديلة</string>
+    <string name="notification_weather_alerts">تنبيهات الطقس</string>
+    <string name="notification_weather_alerts_desc">تحذيرات الطقس القاسي</string>
+    <string name="notification_facility_updates">تحديثات المرافق</string>
+    <string name="notification_facility_updates_desc">ساعات عمل المباني وتغييرات الخدمات</string>
+    <string name="notification_safety_section">السلامة والطوارئ</string>
+    <string name="notification_emergency_alerts">تنبيهات الطوارئ</string>
+    <string name="notification_emergency_alerts_desc">إشعارات السلامة الحرجة</string>
+    <string name="notification_marketing_section">التسويق والعروض</string>
+    <string name="notification_dining_deals">عروض المطاعم</string>
+    <string name="notification_dining_deals_desc">عروض خاصة من مطاعم OCCC</string>
+    <string name="notification_promotional_offers">العروض الترويجية</string>
+    <string name="notification_promotional_offers_desc">خصومات وعروض خاصة</string>
+    <string name="notification_newsletter">تحديثات النشرة الإخبارية</string>
+    <string name="notification_newsletter_desc">أخبار وإعلانات OCCC</string>
+    <string name="notification_quiet_hours_section">ساعات الهدوء</string>
+    <string name="notification_quiet_hours">تفعيل ساعات الهدوء</string>
+    <string name="notification_quiet_hours_time">10:00 مساءً - 7:00 صباحاً</string>
+    <string name="notification_emergency_note">لا يمكن تعطيل تنبيهات الطوارئ لسلامتك.</string>
+
+    <!-- Language Settings Screen -->
+    <string name="language_settings_title">اللغة</string>
+    <string name="language_current">اللغة الحالية</string>
+    <string name="language_select">اختيار اللغة</string>
+    <string name="language_translation_options">خيارات الترجمة</string>
+    <string name="language_auto_translate">الترجمة التلقائية للمحتوى</string>
+    <string name="language_auto_translate_desc">ترجمة محتوى التطبيق تلقائياً</string>
+    <string name="language_translate_events">ترجمة تفاصيل الفعاليات</string>
+    <string name="language_translate_events_desc">أسماء الفعاليات والأوصاف والجداول</string>
+    <string name="language_translate_maps">ترجمة تسميات الخريطة</string>
+    <string name="language_translate_maps_desc">أسماء المواقع والاتجاهات</string>
+    <string name="language_translate_notifications">ترجمة الإشعارات</string>
+    <string name="language_translate_notifications_desc">محتوى الإشعارات الفورية</string>
+    <string name="language_translation_note">الترجمات مدعومة بالذكاء الاصطناعي وقد لا تكون مثالية. اللافتات الرسمية في OCCC باللغة الإنجليزية بشكل أساسي.</string>
+
+    <!-- Accessibility Settings Screen -->
+    <string name="accessibility_settings_title">إمكانية الوصول</string>
+    <string name="accessibility_features">ميزات إمكانية الوصول</string>
+    <string name="accessibility_customize">خصص تجربة OCCC الخاصة بك</string>
+    <string name="accessibility_vision_section">الرؤية</string>
+    <string name="accessibility_large_text">نص كبير</string>
+    <string name="accessibility_large_text_desc">زيادة حجم النص في التطبيق</string>
+    <string name="accessibility_text_size">حجم النص</string>
+    <string name="accessibility_high_contrast">تباين عالي</string>
+    <string name="accessibility_high_contrast_desc">زيادة التباين لرؤية أفضل</string>
+    <string name="accessibility_color_blind">وضع عمى الألوان</string>
+    <string name="accessibility_color_blind_desc">تعديل الألوان لقصور رؤية الألوان</string>
+    <string name="accessibility_motion_section">الحركة</string>
+    <string name="accessibility_reduce_motion">تقليل الحركة</string>
+    <string name="accessibility_reduce_motion_desc">تقليل الرسوم المتحركة والانتقالات</string>
+    <string name="accessibility_audio_section">الصوت واللمس</string>
+    <string name="accessibility_haptic_feedback">ردود الفعل اللمسية</string>
+    <string name="accessibility_haptic_feedback_desc">ردود فعل اهتزازية للتفاعلات</string>
+    <string name="accessibility_voice_guidance">التوجيه الصوتي</string>
+    <string name="accessibility_voice_guidance_desc">المساعدة الصوتية في التنقل</string>
+    <string name="accessibility_audio_descriptions">الأوصاف الصوتية</string>
+    <string name="accessibility_audio_descriptions_desc">أوصاف منطوقة للمحتوى المرئي</string>
+    <string name="accessibility_screen_reader_section">قارئ الشاشة</string>
+    <string name="accessibility_screen_reader">تحسين قارئ الشاشة</string>
+    <string name="accessibility_screen_reader_desc">تحسين التخطيط لـ TalkBack/VoiceOver</string>
+    <string name="accessibility_navigation_section">التنقل</string>
+    <string name="accessibility_accessible_routes">المسارات المتاحة فقط</string>
+    <string name="accessibility_accessible_routes_desc">عرض المسارات المتاحة للكراسي المتحركة فقط</string>
+    <string name="accessibility_sign_language">تفضيل لغة الإشارة</string>
+    <string name="accessibility_sign_language_desc">عرض خيارات لغة الإشارة عند توفرها</string>
+    <string name="accessibility_resources_section">موارد OCCC</string>
+    <string name="accessibility_wheelchair">خدمات الكراسي المتحركة</string>
+    <string name="accessibility_wheelchair_desc">مساعدة مجانية بالكراسي المتحركة</string>
+    <string name="accessibility_listening">أجهزة مساعدة السمع</string>
+    <string name="accessibility_listening_desc">متوفرة في خدمة الضيوف</string>
+    <string name="accessibility_service_animal">منطقة حيوانات الخدمة</string>
+    <string name="accessibility_service_animal_desc">مناطق مخصصة متوفرة</string>
+    <string name="accessibility_parking">مواقف سيارات متاحة</string>
+    <string name="accessibility_parking_desc">مواقف متوافقة مع ADA متوفرة</string>
+    <string name="accessibility_contact_note">للحصول على مساعدة إضافية في إمكانية الوصول، يرجى الاتصال بخدمة الضيوف على (407) 685-9800.</string>
+
+    <!-- Map Settings Screen -->
+    <string name="map_settings_title">إعدادات الخريطة</string>
+    <string name="map_style_section">نمط الخريطة</string>
+    <string name="map_style_standard">قياسي</string>
+    <string name="map_style_standard_desc">عرض الخريطة الافتراضي</string>
+    <string name="map_style_satellite">القمر الصناعي</string>
+    <string name="map_style_satellite_desc">صور جوية</string>
+    <string name="map_style_hybrid">هجين</string>
+    <string name="map_style_hybrid_desc">قمر صناعي مع تسميات</string>
+    <string name="map_style_terrain">تضاريس</string>
+    <string name="map_style_terrain_desc">عرض طبوغرافي</string>
+    <string name="map_display_section">خيارات العرض</string>
+    <string name="map_show_labels">عرض التسميات</string>
+    <string name="map_show_labels_desc">عرض أسماء الغرف والمناطق</string>
+    <string name="map_show_traffic">عرض حركة المرور</string>
+    <string name="map_show_traffic_desc">أحوال حركة المرور المباشرة</string>
+    <string name="map_3d_buildings">المباني ثلاثية الأبعاد</string>
+    <string name="map_3d_buildings_desc">عرض مخططات المباني بشكل ثلاثي الأبعاد</string>
+    <string name="map_auto_rotate">الدوران التلقائي</string>
+    <string name="map_auto_rotate_desc">تدوير الخريطة حسب الاتجاه</string>
+    <string name="map_show_on_map_section">العرض على الخريطة</string>
+    <string name="map_show_parking">مواقف السيارات</string>
+    <string name="map_show_parking_desc">مواقع ومدى توفر المواقف</string>
+    <string name="map_show_restrooms">دورات المياه</string>
+    <string name="map_show_restrooms_desc">مواقع دورات المياه</string>
+    <string name="map_show_dining">المطاعم</string>
+    <string name="map_show_dining_desc">المطاعم وباعة الطعام</string>
+    <string name="map_show_atm">الصرافات الآلية</string>
+    <string name="map_show_atm_desc">مواقع الصرافات الآلية</string>
+    <string name="map_show_accessibility">ميزات إمكانية الوصول</string>
+    <string name="map_show_accessibility_desc">المسارات والمرافق المتاحة</string>
+    <string name="map_offline_section">الخرائط دون اتصال</string>
+    <string name="map_offline_enable">تفعيل الخرائط دون اتصال</string>
+    <string name="map_offline_enable_desc">تنزيل الخرائط للاستخدام دون اتصال</string>
+    <string name="map_cache_size">حجم الذاكرة المؤقتة</string>
+    <string name="map_download_occc">تنزيل خرائط OCCC</string>
+    <string name="map_last_updated">آخر تحديث: %s</string>
+    <string name="map_never_updated">آخر تحديث: أبداً</string>
+    <string name="map_clear_cache">مسح ذاكرة الخريطة المؤقتة</string>
+    <string name="map_offline_note">تتطلب الخرائط دون اتصال مساحة تخزين وقد لا تتضمن معلومات فورية.</string>
+
+    <!-- Sunny Chat -->
+    <string name="sunny_online">متصل ومستعد للمساعدة</string>
+    <string name="sunny_greeting">مرحباً! أنا Sunny</string>
+    <string name="sunny_description">دليلك الافتراضي لمركز مؤتمرات مقاطعة أورانج</string>
+    <string name="sunny_quick_questions">أسئلة سريعة</string>
+    <string name="sunny_ask_placeholder">اسأل Sunny…</string>
+    <string name="sunny_suggestion_parking">أين يمكنني ركن سيارتي؟</string>
+    <string name="sunny_suggestion_dining">ما خيارات الطعام المتوفرة؟</string>
+    <string name="sunny_suggestion_west">كيف أصل إلى المبنى الغربي؟</string>
+    <string name="sunny_suggestion_events">ما الفعاليات التي تقام اليوم؟</string>
+    <string name="sunny_suggestion_restrooms">أين دورات المياه؟</string>
+    <string name="sunny_suggestion_sustainability">أخبرني عن استدامة OCCC</string>
+
+    <!-- Home Screen Additional -->
+    <string name="home_virtual_guide">دليلك الافتراضي</string>
+    <string name="home_today_at_occc">اليوم في OCCC</string>
+    <string name="home_quick_access">وصول سريع</string>
+    <string name="home_amenities_services">المرافق والخدمات</string>
+    <string name="home_see_all">عرض الكل</string>
+    <string name="home_events">الفعاليات</string>
+    <string name="home_parking">مواقف السيارات</string>
+    <string name="home_dining">المطاعم</string>
+    <string name="home_map">الخريطة</string>
+    <string name="home_services">الخدمات</string>
+
+    <!-- Services Screen Additional -->
+    <string name="services_parking_rate">21.30$/يوم</string>
+    <string name="services_ev_charging">شحن السيارات الكهربائية متوفر</string>
+    <string name="services_business_services">خدمات الأعمال</string>
+    <string name="services_guest_services">خدمات الضيوف</string>
+    <string name="services_amenities">المرافق</string>
+
+    <string name="home_getting_here">الوصول إلى هنا</string>
+    <string name="home_getting_here_desc">الاتجاهات والعبور</string>
+    <string name="home_parking_lots">الكثير والأسعار</string>
+    <string name="home_campus_map">خريطة الحرم الجامعي</string>
+    <string name="home_campus_map_desc">انتقل OCCC</string>
+    <string name="home_dining_desc">الأطعمة والمشروبات</string>
+    <string name="home_district_navigator">ملاح المنطقة</string>
+    <string name="home_district_navigator_desc">I-Drive ونصائح المنطقة</string>
+    <string name="home_event_calendar">تقويم الأحداث</string>
+    <string name="home_event_calendar_desc">ماذا يحدث</string>
+    <string name="home_happening_soon">يحدث قريبا</string>
+    <string name="amenity_free_wifi">مجاني Wi-Fi</string>
+    <string name="amenity_cashless">مكان غير نقدي</string>
+    <string name="amenity_first_aid">إسعافات أولية</string>
+    <string name="amenity_accessible">يمكن الوصول إليها</string>
+    <string name="amenity_ev_charging">شحن السيارة الكهربائية</string>
+    <string name="planner_tools">أدوات مخطط الأحداث</string>
+    <string name="planner_venue_tours">جولات المكان</string>
+    <string name="planner_capacity_info">معلومات السعة</string>
+    <string name="planner_catering_options">خيارات تقديم الطعام</string>
+    <string name="planner_av_equipment">A/V المعدات</string>
+    <string name="planner_contact_sales">اتصل بالمبيعات</string>
+    <string name="exhibitor_resources">موارد العارضين</string>
+    <string name="exhibitor_booth_location">موقع الجناح</string>
+    <string name="exhibitor_move_in_schedule">الجدول الزمني للانتقال</string>
+    <string name="exhibitor_shipping">الشحن والاستلام</string>
+    <string name="exhibitor_utilities">المرافق والخدمات</string>
+    <string name="exhibitor_support">دعم العارضين</string>
+    <string name="weather_location">أورلاندو، فلوريدا</string>
+    <string name="weather_clear_skies">سماء صافية</string>
+    <string name="weather_sunny">مشمس</string>
+    <string name="sign_in_view_account">عرض حسابك</string>
+    <string name="sign_in_user">مستخدم</string>
+    <string name="more_demo_mode">وضع العرض التوضيحي</string>
+    <string name="alert_dismiss">رفض</string>
+    <string name="events_this_week">هذا الاسبوع</string>
+    <string name="events_this_month">هذا الشهر</string>
+    <string name="events_three_months">3 أشهر</string>
+    <string name="action_apply">يتقدم</string>
+    <string name="home_reset_role">إعادة التعيين إلى طريقة عرض الحضور</string>
+    <string name="event_detail_room">غرفة %1$s</string>
+    <string name="event_detail_about_title">حول هذا الحدث</string>
+    <string name="event_detail_remove_schedule">إزالة من الجدول الزمني</string>
+    <string name="calendar_google">Google</string>
+    <string name="calendar_outlook">Outlook</string>
+    <string name="calendar_other">آخر</string>
+    <string name="poi_detail_title">تفاصيل الموقع</string>
+    <string name="poi_detail_room">غرفة %1$s</string>
+    <string name="poi_detail_location">%1$s \u2022 %2$s</string>
+    <string name="poi_detail_amenities">المرافق</string>
+    <string name="poi_detail_accessible">يمكن الوصول إليها</string>
+    <string name="poi_detail_not_accessible">لم يتم وضع علامة يمكن الوصول إليها</string>
+    <string name="poi_detail_view_on_map">عرض على الخريطة</string>
+    <string name="poi_detail_open_maps">فتح في الخرائط</string>
+    <string name="poi_detail_invalid">الموقع غير صالح</string>
+    <string name="poi_detail_load_failed">غير قادر على تحميل هذا الموقع الآن.</string>
+    <string name="services_food_dining">الطعام والطعام</string>
+    <string name="services_dining_subtitle">أكثر من 60 خيارًا</string>
+    <string name="services_transportation_subtitle">مشاركة الرحلات والمزيد</string>
+    <string name="services_business_services_subtitle">FedEx والطباعة</string>
+    <string name="services_accessibility_subtitle">الإيجارات والغرف</string>
+    <string name="services_safety_subtitle">الإسعافات الأولية و 24/7</string>
+    <string name="services_parking_information">معلومات مواقف السيارات</string>
+    <string name="services_parking_information_details">\u2022 موقف السيارات القياسي: 21.30 دولارًا أمريكيًا في اليوم\n\u2022 يتوفر شحن السيارة الكهربائية في موقف السيارات A &amp; B\n\u2022 موقف سيارات كبير الحجم في موقف السيارات C\n\u2022 موقف سيارات يسهل الوصول إليه بالقرب من جميع المداخل</string>
+    <string name="services_parking_view_details">عرض تفاصيل مواقف السيارات</string>
+    <string name="services_parking_lot_north">مواقف الشمال</string>
+    <string name="services_parking_lot_south">مواقف الجنوب</string>
+    <string name="services_parking_lot_west">مواقف الغرب</string>
+    <string name="services_parking_status_available">متاح</string>
+    <string name="services_parking_status_limited">محدود</string>
+    <string name="services_parking_status_full">ممتلىء</string>
+    <string name="services_parking_distance_nearby">0.2 ميل</string>
+    <string name="services_parking_distance_short">0.3 ميل</string>
+    <string name="services_parking_distance_far">0.4 ميل</string>
+    <string name="services_dining_main_food_court">ردهة الطعام الرئيسية</string>
+    <string name="services_dining_main_food_court_location">North Concourse، المستوى 1</string>
+    <string name="services_dining_main_food_court_hours">7:00 صباحًا - 9:00 مساءً</string>
+    <string name="services_dining_main_food_court_type">مطابخ متنوعة</string>
+    <string name="services_dining_starbucks">ستاربكس</string>
+    <string name="services_dining_starbucks_location">West Building الردهة</string>
+    <string name="services_dining_starbucks_hours">6:00 صباحًا - 8:00 مساءً</string>
+    <string name="services_dining_starbucks_type">القهوة والوجبات الخفيفة</string>
+    <string name="services_dining_grill">الشواية</string>
+    <string name="services_dining_grill_location">South Concourse، المستوى 2</string>
+    <string name="services_dining_grill_hours">11:00 صباحًا - 3:00 مساءً</string>
+    <string name="services_dining_grill_type">المطبخ الأمريكي</string>
+    <string name="services_dining_view_menus">عرض القوائم الكاملة وساعات العمل</string>
+    <string name="services_dining_view_portfolio">عرض محفظة الطعام</string>
+    <string name="services_dining_event_catering">تقديم الطعام للمناسبات</string>
+    <string name="services_dining_call_occc">اتصل OCCC</string>
+    <string name="services_dining_view_online">عرض على الانترنت</string>
+    <string name="transport_rideshare">مشاركة الرحلة</string>
+    <string name="transport_rideshare_desc">Uber/Lyft الالتقاط عند المدخل الرئيسي</string>
+    <string name="transport_shuttle">مكوك</string>
+    <string name="transport_shuttle_desc">خدمة نقل مكوكية مجانية من فنادق المنطقة</string>
+    <string name="transport_trolley">I-Drive Trolley</string>
+    <string name="transport_trolley_desc">توقف عند المدخل الجنوبي</string>
+    <string name="transport_rental_car">سيارة مستأجرة</string>
+    <string name="transport_rental_car_desc">وكالات تأجير في الموقع المتاحة</string>
+    <string name="transport_uber">Uber</string>
+    <string name="transport_lyft">Lyft</string>
+    <string name="accessibility_title">ADA الخدمات</string>
+    <string name="accessibility_intro">OCCC ملتزم بتوفير تجربة يسهل الوصول إليها لجميع الضيوف.</string>
+    <string name="accessibility_service_wheelchair">تتوفر خدمة تأجير الكراسي المتحركة في جميع مكاتب المعلومات</string>
+    <string name="accessibility_service_restrooms">دورات مياه يمكن الوصول إليها في كل طابق</string>
+    <string name="accessibility_service_elevators">المصاعد منتشرة في جميع أنحاء المنشأة</string>
+    <string name="accessibility_service_hearing_loop">أنظمة حلقات السمع في قاعات الاجتماعات</string>
+    <string name="accessibility_service_asl">ASL المترجمون الفوريون متاحون عند الطلب</string>
+    <string name="accessibility_service_animals">حيوانات الخدمة مرحب بها</string>
+    <string name="accessibility_rental_title">تأجير الكراسي المتحركة والسكوتر</string>
+    <string name="accessibility_rental_description">تتوفر الكراسي المتحركة والدراجات البخارية للإيجار من خلال Scootaround، الموجودة في مواقع FedEx Office في كلا الساحتين.</string>
+    <string name="accessibility_rental_phone">1-888-441-7575</string>
+    <string name="services_safety_title">معلومات السلامة</string>
+    <string name="services_emergency_call">الطوارئ: 911</string>
+    <string name="services_security_phone">الأمان: (407) 685-9800</string>
+    <string name="services_first_aid_locations">مواقع الإسعافات الأولية</string>
+    <string name="services_first_aid_north">North Concourse - المستوى 1 بالقرب من التسجيل</string>
+    <string name="services_first_aid_south">South Concourse - الطابق الثاني بالقرب من القاعة F</string>
+    <string name="services_first_aid_west">West Building - ردهة المستوى 3</string>
+    <string name="services_security_call">اتصل بـ OCCC الأمن</string>
+    <string name="services_wifi_title">Wi-Fi الوصول</string>
+    <string name="services_wifi_free">مجاني Wi-Fi</string>
+    <string name="services_wifi_network_name">اسم الشبكة</string>
+    <string name="services_wifi_network_value">OCCC-Guest</string>
+    <string name="services_wifi_password_label">كلمة المرور</string>
+    <string name="services_wifi_password_value">لا كلمة المرور المطلوبة</string>
+    <string name="services_wifi_instructions">اتصل بالشبكة واقبل شروط الخدمة في متصفحك للاتصال بالإنترنت.</string>
+    <string name="services_business_services_title">خدمات الأعمال</string>
+    <string name="services_business_services_fedex">FedEx Office</string>
+    <string name="services_business_services_atm_title">مواقع أجهزة الصراف الآلي</string>
+    <string name="services_business_services_atm_details">تتوفر أجهزة الصراف الآلي في كلا الردهتين بالقرب من Guest Services وفي ردهة West Building.</string>
+    <string name="home_visit_orlando">Visit Orlando</string>
+    <string name="home_switch_to_attendee">قم بالتبديل إلى طريقة عرض الحضور</string>
+    <string name="planner_event_planning_guide">دليل تخطيط الأحداث</string>
+    <string name="planner_event_planning_guide_desc">موارد التخطيط الشامل</string>
+    <string name="planner_interactive_floor_plans">خطط الكلمة التفاعلية</string>
+    <string name="planner_interactive_floor_plans_desc">استكشاف تخطيطات المكان</string>
+    <string name="planner_request_for_proposal">طلب الاقتراح</string>
+    <string name="planner_request_for_proposal_desc">أرسل طلب تقديم العروض الخاص بك عبر الإنترنت</string>
+    <string name="planner_chapin_theater">Chapin Theater</string>
+    <string name="planner_chapin_theater_desc">مكان للأداء يتسع لـ 2643 مقعدًا</string>
+    <string name="planner_rigging_guidelines">تزوير المبادئ التوجيهية</string>
+    <string name="planner_rigging_guidelines_desc">المواصفات الفنية</string>
+    <string name="planner_marketing_toolbox">صندوق أدوات التسويق</string>
+    <string name="planner_marketing_toolbox_desc">الشعارات والصور والموارد</string>
+    <string name="planner_service_partners">شركاء الخدمة</string>
+    <string name="planner_partner_food_beverage">الأطعمة والمشروبات</string>
+    <string name="planner_partner_food_beverage_desc">Sodexo Live</string>
+    <string name="planner_partner_audio_visual">سمعية وبصرية</string>
+    <string name="planner_partner_audio_visual_desc">LMG الخدمات</string>
+    <string name="planner_partner_shipping_print">الشحن والطباعة</string>
+    <string name="planner_partner_shipping_print_desc">FedEx Office</string>
+    <string name="planner_partner_wifi">Wi-Fi والإنترنت</string>
+    <string name="planner_partner_wifi_desc">Smart City Networks</string>
+    <string name="planner_partner_digital_signage">اللافتات الرقمية</string>
+    <string name="planner_partner_digital_signage_desc">يعرض في الموقع</string>
+    <string name="planner_partner_sustainability">الاستدامة</string>
+    <string name="planner_partner_sustainability_desc">الاجتماعات الخضراء</string>
+    <string name="planner_contact_sales_desc">1-800-345-9845 | sales@occc.net</string>
+    <string name="exhibitor_exclusive_services">خدمات حصرية</string>
+    <string name="exhibitor_service_electricity">كهرباء</string>
+    <string name="exhibitor_service_rigging">تزوير</string>
+    <string name="exhibitor_service_water">ماء</string>
+    <string name="exhibitor_service_gas">الغاز</string>
+    <string name="exhibitor_service_compressed_air">الهواء المضغوط</string>
+    <string name="exhibitor_service_cable_tv">تلفزيون الكابل</string>
+    <string name="exhibitor_order_services">خدمات الطلب</string>
+    <string name="exhibitor_online_ordering_portal">بوابة الطلب عبر الإنترنت</string>
+    <string name="exhibitor_online_ordering_portal_desc">تقديم الطلبات لجميع خدمات العارضين</string>
+    <string name="exhibitor_utility_orders">أوامر المرافق</string>
+    <string name="exhibitor_utility_orders_desc">الكهرباء والماء والغاز وغيرها</string>
+    <string name="exhibitor_aerial_rigging">تزوير الجوي</string>
+    <string name="exhibitor_aerial_rigging_desc">التأكيد الفوري عبر الإنترنت</string>
+    <string name="exhibitor_shipping_print">الشحن والطباعة</string>
+    <string name="exhibitor_shipping_print_desc">FedEx Office الخدمات</string>
+    <string name="exhibitor_wifi">Wi-Fi والإنترنت</string>
+    <string name="exhibitor_wifi_desc">Smart City الاتصال</string>
+    <string name="exhibitor_guidelines">المبادئ التوجيهية للعارضين</string>
+    <string name="exhibitor_guidelines_desc">القواعد واللوائح والمعلومات</string>
+    <string name="exhibitor_food_beverage">الأطعمة والمشروبات</string>
+    <string name="exhibitor_food_beverage_desc">Sodexo Live تقديم الطعام</string>
+    <string name="exhibitor_digital_signage">اللافتات الرقمية</string>
+    <string name="exhibitor_digital_signage_desc">الترويج لعلامتك التجارية في الموقع</string>
+    <string name="exhibitor_av_services">A/V الخدمات</string>
+    <string name="exhibitor_av_services_desc">LMG صوتي ومرئي</string>
+    <string name="exhibitor_contact_title">خدمات العارضين</string>
+    <string name="exhibitor_contact_desc">(407) 685-9824 | Exhibit.Services@occc.net</string>
+    <string name="exhibitor_chat">الدردشة الحية</string>
+    <string name="action_call">يتصل</string>
+    <string name="action_email">بريد إلكتروني</string>
+    <string name="sunny_card_kicker">OCCC الافتراضي الخاص بك</string>
+    <string name="sunny_card_title">دليل، مشمس!</string>
+    <string name="sunny_card_placeholder">كيف يمكن أن تساعدك صني؟</string>
+</resources>

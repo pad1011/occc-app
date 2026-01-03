@@ -1,0 +1,716 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OCCC</string>
+    <string name="app_full_name">Orange County Convention Center</string>
+    <string name="app_tagline">America\'s Premier Meeting Place</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_events">Events</string>
+    <string name="nav_services">Services</string>
+    <string name="nav_more">More</string>
+
+    <!-- Home Screen -->
+    <string name="home_welcome">Welcome to OCCC</string>
+    <string name="home_how_can_we_help">How can we help you today?</string>
+    <string name="home_role_attendee">Attendee</string>
+    <string name="home_role_attendee_desc">Find events, navigate the venue</string>
+    <string name="home_role_planner">Planner</string>
+    <string name="home_role_planner_desc">Plan and manage your event</string>
+    <string name="home_role_exhibitor">Exhibitor</string>
+    <string name="home_role_exhibitor_desc">Set up and manage your booth</string>
+    <string name="home_quick_actions">Quick Actions</string>
+    <string name="home_featured_events">Featured Events</string>
+
+    <!-- Map Screen -->
+    <string name="map_title">Map</string>
+    <string name="map_loading">Loading map…</string>
+    <string name="map_error">Unable to load map</string>
+    <string name="map_search_placeholder">Search for a location…</string>
+    <string name="map_floor_selection">Select Floor</string>
+    <string name="map_filters">Filters</string>
+
+    <!-- Events Screen -->
+    <string name="events_title">Events</string>
+    <string name="events_search_placeholder">Search events…</string>
+    <string name="events_filter">Filter</string>
+    <string name="events_calendar">Calendar</string>
+    <string name="events_today">Today</string>
+    <string name="events_upcoming">Upcoming</string>
+    <string name="events_no_events">No events found</string>
+    <string name="events_view_grid">Grid View</string>
+    <string name="events_view_list">List View</string>
+    <string name="events_view_map">Map View</string>
+
+    <!-- Event Detail -->
+    <string name="event_detail_about">About</string>
+    <string name="event_detail_schedule">Schedule</string>
+    <string name="event_detail_location">Location</string>
+    <string name="event_detail_directions">Navigate</string>
+    <string name="event_detail_add_calendar">Add to Calendar</string>
+    <string name="event_detail_add_schedule">Add to My Schedule</string>
+    <string name="event_detail_share">Share</string>
+    <string name="event_detail_website">Visit Website</string>
+
+    <!-- Services Screen -->
+    <string name="services_title">Services</string>
+    <string name="services_parking">Parking</string>
+    <string name="services_dining">Dining</string>
+    <string name="services_transportation">Transportation</string>
+    <string name="services_accessibility">Accessibility</string>
+    <string name="services_safety">Safety</string>
+    <string name="services_wifi">WiFi</string>
+    <string name="services_first_aid">First Aid</string>
+    <string name="services_lost_found">Lost &amp; Found</string>
+    <string name="services_atm">ATM</string>
+    <string name="services_business_center">Business Center</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_title">Ask Sunny</string>
+    <string name="chat_assistant_name">Sunny</string>
+    <string name="chat_input_placeholder">Ask me anything…</string>
+    <string name="chat_welcome_message">Hi! I\'m Sunny, your OCCC assistant. How can I help you today?</string>
+    <string name="chat_suggestions_title">Suggested Questions</string>
+    <string name="chat_suggestion_events">What events are happening today?</string>
+    <string name="chat_suggestion_parking">Where can I park?</string>
+    <string name="chat_suggestion_food">Where can I find food?</string>
+    <string name="chat_suggestion_directions">How do I get to the West Building?</string>
+
+    <!-- More Screen -->
+    <string name="more_title">More</string>
+    <string name="more_my_stuff">My Stuff</string>
+    <string name="more_favorites">Favorites</string>
+    <string name="more_favorites_desc">Your saved locations and events</string>
+    <string name="more_schedule">My Schedule</string>
+    <string name="more_schedule_desc">Your personal event schedule</string>
+    <string name="more_notifications">Notifications</string>
+    <string name="more_notifications_desc">Manage your alerts</string>
+    <string name="more_settings">Settings</string>
+    <string name="more_about">About OCCC</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_high_contrast">High Contrast Mode</string>
+    <string name="settings_high_contrast_desc">Increase color contrast for better visibility</string>
+    <string name="settings_reduce_motion">Reduce Motion</string>
+    <string name="settings_reduce_motion_desc">Minimize animations</string>
+    <string name="settings_voice_guidance">Voice Guidance</string>
+    <string name="settings_voice_guidance_desc">Audio navigation assistance</string>
+    <string name="settings_interactive_map">Interactive Map</string>
+    <string name="settings_interactive_map_desc">Use 3D interactive map (requires internet)</string>
+    <string name="settings_demo_mode">Demo Mode</string>
+    <string name="settings_demo_mode_desc">Use sample data for testing</string>
+
+    <!-- Account -->
+    <string name="account_title">Account</string>
+    <string name="account_sign_in">Sign In</string>
+    <string name="account_sign_out">Sign Out</string>
+    <string name="account_sign_in_google">Continue with Google</string>
+    <string name="account_welcome">Welcome to OCCC</string>
+    <string name="account_sign_in_benefits">Sign in to save your favorites, sync your schedule, and get personalized recommendations.</string>
+    <string name="account_guest_note">You can also use the app without signing in. Some features may be limited.</string>
+
+    <!-- About -->
+    <string name="about_title">About OCCC</string>
+    <string name="about_address_line1">9800 International Drive</string>
+    <string name="about_address_line2">Orlando, FL 32819</string>
+    <string name="about_phone">(407) 685–9800</string>
+    <string name="about_website">www.occc.net</string>
+    <string name="about_description">The Orange County Convention Center (OCCC) is the second largest convention center in the United States, with over 7 million gross square feet of space.</string>
+
+    <!-- Search -->
+    <string name="search_title">Search</string>
+    <string name="search_placeholder">Search events, locations…</string>
+    <string name="search_quick_search">Quick Search</string>
+    <string name="search_results_count">%d results</string>
+    <string name="search_no_results">No results found</string>
+
+    <!-- Common -->
+    <string name="action_back">Back</string>
+    <string name="action_close">Close</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_done">Done</string>
+    <string name="action_save">Save</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_search">Search</string>
+    <string name="action_filter">Filter</string>
+    <string name="action_share">Share</string>
+
+    <!-- Errors -->
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_network">Network error. Please check your connection.</string>
+    <string name="error_server">Server error. Please try again later.</string>
+    <string name="error_not_found">Not found</string>
+
+    <!-- Loading -->
+    <string name="loading">Loading…</string>
+    <string name="loading_events">Loading events…</string>
+    <string name="loading_map">Loading map…</string>
+
+    <!-- Offline -->
+    <string name="offline_banner">You\'re offline. Some features may be limited.</string>
+    <string name="offline_cached_data">Showing cached data</string>
+
+    <!-- Demo Mode -->
+    <string name="demo_mode_badge">Demo Mode</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_back">Go back</string>
+    <string name="accessibility_close">Close</string>
+    <string name="accessibility_menu">Open menu</string>
+    <string name="accessibility_search">Search</string>
+    <string name="accessibility_filter">Open filters</string>
+    <string name="accessibility_favorite">Add to favorites</string>
+    <string name="accessibility_unfavorite">Remove from favorites</string>
+    <string name="accessibility_directions">Get directions</string>
+
+    <!-- Languages -->
+    <string name="lang_english">English</string>
+    <string name="lang_spanish">Español</string>
+    <string name="lang_french">Français</string>
+    <string name="lang_portuguese">Português</string>
+
+    <!-- POI Types -->
+    <string name="poi_restroom">Restroom</string>
+    <string name="poi_food">Food</string>
+    <string name="poi_parking">Parking</string>
+    <string name="poi_info">Information</string>
+    <string name="poi_atm">ATM</string>
+    <string name="poi_first_aid">First Aid</string>
+    <string name="poi_elevator">Elevator</string>
+    <string name="poi_escalator">Escalator</string>
+    <string name="poi_entrance">Entrance</string>
+    <string name="poi_exit">Exit</string>
+
+    <!-- Buildings -->
+    <string name="building_west">West Building</string>
+    <string name="building_north_south">North/South Building</string>
+    <string name="building_north_concourse">North Concourse</string>
+    <string name="building_south_concourse">South Concourse</string>
+
+    <!-- More Screen - Sections -->
+    <string name="more_sign_in">Sign In</string>
+    <string name="more_sign_in_desc">Sync favorites &amp; schedule</string>
+    <string name="more_my_occc">MY OCCC</string>
+    <string name="more_information">INFORMATION</string>
+    <string name="more_contact_us">Contact Us</string>
+    <string name="more_faq">FAQ</string>
+    <string name="more_sustainability">Sustainability</string>
+    <string name="more_app_version">OCCC App v%s</string>
+    <string name="more_copyright">© %d Orange County Convention Center</string>
+
+    <!-- Contact Screen -->
+    <string name="contact_title">Contact Us</string>
+    <string name="contact_get_in_touch">Get in Touch</string>
+    <string name="contact_description">Our team is here to help you navigate your OCCC experience.</string>
+    <string name="contact_main_line">Main Line</string>
+    <string name="contact_toll_free">Toll-Free</string>
+    <string name="contact_general_inquiries">General Inquiries</string>
+    <string name="contact_facility_addresses">Facility Addresses</string>
+    <string name="contact_follow_occc">Follow the OCCC</string>
+    <string name="contact_open_maps">Open in Maps</string>
+    <string name="contact_address_west">9800 International Drive, Orlando, FL</string>
+    <string name="contact_address_north_concourse">9400 Universal Boulevard, Orlando, FL</string>
+    <string name="contact_address_south_concourse">9899 International Drive, Orlando, FL</string>
+
+    <!-- FAQ Screen -->
+    <string name="faq_title">FAQ</string>
+    <string name="faq_search_placeholder">Search FAQs…</string>
+    <string name="faq_category_parking">Parking &amp; Transportation</string>
+    <string name="faq_category_dining">Dining &amp; Amenities</string>
+    <string name="faq_category_safety">Safety &amp; Support</string>
+    <string name="faq_category_accessibility">Accessibility</string>
+    <string name="faq_category_facility">Facility Info</string>
+    <string name="faq_header_title">Frequently Asked Questions</string>
+    <string name="faq_header_subtitle">Quick answers to the most common visitor questions.</string>
+    <string name="faq_contact_title">Still have questions?</string>
+    <string name="faq_contact_subtitle">Tap to call our guest services team.</string>
+    <string name="faq_call_number">Call %1$s</string>
+    <string name="faq_q_parking_cost">How much does parking cost?</string>
+    <string name="faq_a_parking_cost">Standard vehicle parking is $20.00 plus tax ($21.30). Oversized vehicles are $40.00 plus tax ($42.60). The facility is cashless - we accept credit cards and mobile payments.</string>
+    <string name="faq_q_ev_charging">Is there EV charging available?</string>
+    <string name="faq_a_ev_charging">Yes! We have 12 EV charging stations throughout the campus at no charge (parking fees still apply). Electric vehicles are limited to 3 hours at metered charging locations.</string>
+    <string name="faq_q_rideshare_pickup">Where is Rideshare pickup?</string>
+    <string name="faq_a_rideshare_pickup">Designated points: West Building (Door 20-30, Arrivals) and N/S Building (South B Concourse, Level 2). Look for banners directing you to meeting points.</string>
+    <string name="faq_q_public_transit">Does public transit service OCCC?</string>
+    <string name="faq_a_public_transit">Yes, the I-RIDE Trolley and LYNX Bus routes stop directly in front of all major concourses on International Drive. I-RIDE passes are sold at Guest Services.</string>
+    <string name="faq_q_airport_distance">How far is the airport?</string>
+    <string name="faq_a_airport_distance">Orlando International Airport (MCO) is approximately 12 miles from the OCCC. Rideshare, taxi, and shuttle services are available.</string>
+    <string name="faq_q_food_options">What food options are available?</string>
+    <string name="faq_a_food_options">Over 60 retail dining options including vegan, vegetarian, and gluten-free choices. Options range from classic American BBQ, deli sandwiches, burgers, and pizzas to international cuisines.</string>
+    <string name="faq_q_cashless">Is the facility cashless?</string>
+    <string name="faq_a_cashless">Yes, the OCCC is a 100% cashless facility for all food, beverage, and parking payments. We accept Visa, Mastercard, American Express, Discover, Apple Pay, and Google Pay.</string>
+    <string name="faq_q_atm">Where can I find ATMs?</string>
+    <string name="faq_a_atm">ATMs are located in the North, South, and West concourse lobbies for your convenience.</string>
+    <string name="faq_q_wifi">Is there Wi-Fi available?</string>
+    <string name="faq_a_wifi">Yes, complimentary OCCC Free Wi-Fi is available throughout all public concourses and meeting rooms.</string>
+    <string name="faq_q_first_aid">Where is First Aid?</string>
+    <string name="faq_a_first_aid">First Aid stations are located throughout both buildings. West Building: Med 1-4 (near W240, Hall WD2, Central Lobby, Level 1). North/South: Med 5-8 at various dock and concourse locations.</string>
+    <string name="faq_q_lost_found">What if I lose something?</string>
+    <string name="faq_a_lost_found">Contact Show Management during events. After events, call OCCC Security: West Concourse (407) 685-1119 or North/South Concourse (407) 685-7119.</string>
+    <string name="faq_q_medical_care">Is there medical care available?</string>
+    <string name="faq_a_medical_care">Yes! Orlando Health Virtual Care Center is located in the Central Lobby (Hall WC), offering virtual medical consultations during large conventions. Nearest hospital: Orlando Health Dr. P. Phillips Hospital, (407) 351-8500.</string>
+    <string name="faq_q_security_contact">How do I contact Security?</string>
+    <string name="faq_a_security_contact">Non-emergency: Ext. 5-1119 (house phone) or (407) 685-1119 (external). Security Command Center is at Dock 7, West Building, staffed 24/7. For emergencies, dial 911.</string>
+    <string name="faq_q_scooters">Are scooters available for rent?</string>
+    <string name="faq_a_scooters">Yes, wheelchairs and scooters are available via Scootaround at FedEx Office locations. Call 1-888-441-7575 for reservations.</string>
+    <string name="faq_q_wellness_rooms">Are there wellness rooms?</string>
+    <string name="faq_a_wellness_rooms">Yes, nursing mothers\' wellness rooms are available in West (W241/W312), North (N231), and South (S231) concourses for breastfeeding mothers.</string>
+    <string name="faq_q_facility_size">How large is the OCCC?</string>
+    <string name="faq_a_facility_size">The OCCC is 7 million square feet with three buildings on International Drive and Universal Boulevard, hosting approximately 200 events yearly with $3 billion annual economic impact.</string>
+    <string name="faq_q_building_addresses">What are the building addresses?</string>
+    <string name="faq_a_building_addresses">West Building: 9800 International Drive. North Concourse: 9400 Universal Blvd. South Concourse: 9899 International Drive, Orlando, FL.</string>
+
+    <!-- Sustainability Screen -->
+    <string name="sustainability_title">Sustainability</string>
+    <string name="sustainability_header">Green Initiative</string>
+    <string name="sustainability_tagline">Leading the way in sustainable event hosting</string>
+    <string name="sustainability_certifications">CERTIFICATIONS</string>
+    <string name="sustainability_leed_gold">LEED Gold Certified</string>
+    <string name="sustainability_leed_desc">Leadership in Energy and Environmental Design</string>
+    <string name="sustainability_iso">ISO 14001:2015</string>
+    <string name="sustainability_iso_desc">Environmental Management System</string>
+    <string name="sustainability_initiatives">GREEN INITIATIVES</string>
+    <string name="sustainability_solar">Solar Power</string>
+    <string name="sustainability_solar_desc">1MW solar array on North Concourse roof</string>
+    <string name="sustainability_ev">EV Fleet</string>
+    <string name="sustainability_ev_desc">100% electric utility vehicle fleet</string>
+    <string name="sustainability_water">Water Conservation</string>
+    <string name="sustainability_water_desc">Low-flow fixtures save 15M gallons/year</string>
+    <string name="sustainability_gardens">Aeroponic Gardens</string>
+    <string name="sustainability_gardens_desc">On-site fresh produce for catering</string>
+    <string name="sustainability_recycling">Recycling Program</string>
+    <string name="sustainability_recycling_desc">60%+ waste diversion rate</string>
+    <string name="sustainability_walkability">Walkability</string>
+    <string name="sustainability_walkability_desc">Connected pedestrian bridges to hotels</string>
+    <string name="sustainability_learn_more">Learn more about our sustainability efforts</string>
+    <string name="sustainability_team_label">Sustainability Team</string>
+
+    <!-- Weather Screen -->
+    <string name="weather_title">Weather</string>
+    <string name="weather_current">Current Weather</string>
+    <string name="weather_forecast">7-Day Forecast</string>
+    <string name="weather_humidity">Humidity</string>
+    <string name="weather_wind">Wind</string>
+    <string name="weather_uv_index">UV Index</string>
+    <string name="weather_visibility">Visibility</string>
+    <string name="weather_feels_like">Feels like</string>
+    <string name="weather_high">High</string>
+    <string name="weather_low">Low</string>
+
+    <!-- QR Scanner Screen -->
+    <string name="qr_scanner_title">Scan QR Code</string>
+    <string name="qr_scanner_instruction">Position QR code within the frame</string>
+    <string name="qr_scanner_detected">QR Code Detected</string>
+    <string name="qr_scanner_scan_again">Scan Again</string>
+    <string name="qr_scanner_open">Open</string>
+    <string name="qr_scanner_camera_required">Camera Access Required</string>
+    <string name="qr_scanner_camera_rationale">To scan QR codes, please allow camera access. We only use your camera when scanning and don\'t store any images.</string>
+    <string name="qr_scanner_camera_denied">Camera Permission Denied</string>
+    <string name="qr_scanner_camera_denied_desc">Camera permission is required to scan QR codes. Please enable it in your device settings.</string>
+    <string name="qr_scanner_allow_camera">Allow Camera Access</string>
+    <string name="qr_scanner_open_settings">Open Settings</string>
+
+    <!-- Notification Settings Screen -->
+    <string name="notification_settings_title">Notification Settings</string>
+    <string name="notification_push">Push Notifications</string>
+    <string name="notification_enabled">Enabled</string>
+    <string name="notification_disabled">Disabled</string>
+    <string name="notification_event_section">EVENT NOTIFICATIONS</string>
+    <string name="notification_event_reminders">Event Reminders</string>
+    <string name="notification_event_reminders_desc">Get notified before events start</string>
+    <string name="notification_event_updates">Event Updates</string>
+    <string name="notification_event_updates_desc">Changes to event schedules or locations</string>
+    <string name="notification_facility_section">FACILITY ALERTS</string>
+    <string name="notification_parking_alerts">Parking Alerts</string>
+    <string name="notification_parking_alerts_desc">Lot availability and directions</string>
+    <string name="notification_traffic_updates">Traffic Updates</string>
+    <string name="notification_traffic_updates_desc">Road conditions and alternate routes</string>
+    <string name="notification_weather_alerts">Weather Alerts</string>
+    <string name="notification_weather_alerts_desc">Severe weather warnings</string>
+    <string name="notification_facility_updates">Facility Updates</string>
+    <string name="notification_facility_updates_desc">Building hours and service changes</string>
+    <string name="notification_safety_section">SAFETY &amp; EMERGENCY</string>
+    <string name="notification_emergency_alerts">Emergency Alerts</string>
+    <string name="notification_emergency_alerts_desc">Critical safety notifications</string>
+    <string name="notification_marketing_section">MARKETING &amp; OFFERS</string>
+    <string name="notification_dining_deals">Dining Deals</string>
+    <string name="notification_dining_deals_desc">Special offers from OCCC restaurants</string>
+    <string name="notification_promotional_offers">Promotional Offers</string>
+    <string name="notification_promotional_offers_desc">Special discounts and promotions</string>
+    <string name="notification_newsletter">Newsletter Updates</string>
+    <string name="notification_newsletter_desc">OCCC news and announcements</string>
+    <string name="notification_quiet_hours_section">QUIET HOURS</string>
+    <string name="notification_quiet_hours">Enable Quiet Hours</string>
+    <string name="notification_quiet_hours_time">10:00 PM - 7:00 AM</string>
+    <string name="notification_emergency_note">Emergency alerts cannot be disabled for your safety.</string>
+
+    <!-- Language Settings Screen -->
+    <string name="language_settings_title">Language</string>
+    <string name="language_current">Current Language</string>
+    <string name="language_select">SELECT LANGUAGE</string>
+    <string name="language_translation_options">TRANSLATION OPTIONS</string>
+    <string name="language_auto_translate">Auto-Translate Content</string>
+    <string name="language_auto_translate_desc">Automatically translate app content</string>
+    <string name="language_translate_events">Translate Event Details</string>
+    <string name="language_translate_events_desc">Event names, descriptions, and schedules</string>
+    <string name="language_translate_maps">Translate Map Labels</string>
+    <string name="language_translate_maps_desc">Location names and directions</string>
+    <string name="language_translate_notifications">Translate Notifications</string>
+    <string name="language_translate_notifications_desc">Push notification content</string>
+    <string name="language_translation_note">Translations are powered by AI and may not be perfect. Official signage at OCCC is primarily in English.</string>
+
+    <!-- Accessibility Settings Screen -->
+    <string name="accessibility_settings_title">Accessibility</string>
+    <string name="accessibility_features">Accessibility Features</string>
+    <string name="accessibility_customize">Customize your OCCC experience</string>
+    <string name="accessibility_vision_section">VISION</string>
+    <string name="accessibility_large_text">Large Text</string>
+    <string name="accessibility_large_text_desc">Increase text size throughout the app</string>
+    <string name="accessibility_text_size">Text Size</string>
+    <string name="accessibility_high_contrast">High Contrast</string>
+    <string name="accessibility_high_contrast_desc">Increase contrast for better visibility</string>
+    <string name="accessibility_color_blind">Color Blind Mode</string>
+    <string name="accessibility_color_blind_desc">Adjust colors for color vision deficiency</string>
+    <string name="accessibility_motion_section">MOTION</string>
+    <string name="accessibility_reduce_motion">Reduce Motion</string>
+    <string name="accessibility_reduce_motion_desc">Minimize animations and transitions</string>
+    <string name="accessibility_audio_section">AUDIO &amp; HAPTICS</string>
+    <string name="accessibility_haptic_feedback">Haptic Feedback</string>
+    <string name="accessibility_haptic_feedback_desc">Vibration feedback for interactions</string>
+    <string name="accessibility_voice_guidance">Voice Guidance</string>
+    <string name="accessibility_voice_guidance_desc">Audio navigation assistance</string>
+    <string name="accessibility_audio_descriptions">Audio Descriptions</string>
+    <string name="accessibility_audio_descriptions_desc">Spoken descriptions of visual content</string>
+    <string name="accessibility_screen_reader_section">SCREEN READER</string>
+    <string name="accessibility_screen_reader">Screen Reader Optimization</string>
+    <string name="accessibility_screen_reader_desc">Optimize layout for TalkBack/VoiceOver</string>
+    <string name="accessibility_navigation_section">NAVIGATION</string>
+    <string name="accessibility_accessible_routes">Accessible Routes Only</string>
+    <string name="accessibility_accessible_routes_desc">Show only wheelchair accessible paths</string>
+    <string name="accessibility_sign_language">Sign Language Preference</string>
+    <string name="accessibility_sign_language_desc">Show sign language options when available</string>
+    <string name="accessibility_resources_section">OCCC RESOURCES</string>
+    <string name="accessibility_wheelchair">Wheelchair Services</string>
+    <string name="accessibility_wheelchair_desc">Complimentary wheelchair assistance</string>
+    <string name="accessibility_listening">Assistive Listening Devices</string>
+    <string name="accessibility_listening_desc">Available at Guest Services</string>
+    <string name="accessibility_service_animal">Service Animal Relief</string>
+    <string name="accessibility_service_animal_desc">Designated areas available</string>
+    <string name="accessibility_parking">Accessible Parking</string>
+    <string name="accessibility_parking_desc">ADA-compliant parking available</string>
+    <string name="accessibility_contact_note">For additional accessibility assistance, please contact Guest Services at (407) 685-9800.</string>
+
+    <!-- Map Settings Screen -->
+    <string name="map_settings_title">Map Settings</string>
+    <string name="map_style_section">MAP STYLE</string>
+    <string name="map_style_standard">Standard</string>
+    <string name="map_style_standard_desc">Default map view</string>
+    <string name="map_style_satellite">Satellite</string>
+    <string name="map_style_satellite_desc">Aerial imagery</string>
+    <string name="map_style_hybrid">Hybrid</string>
+    <string name="map_style_hybrid_desc">Satellite with labels</string>
+    <string name="map_style_terrain">Terrain</string>
+    <string name="map_style_terrain_desc">Topographic view</string>
+    <string name="map_display_section">DISPLAY OPTIONS</string>
+    <string name="map_show_labels">Show Labels</string>
+    <string name="map_show_labels_desc">Display room and area names</string>
+    <string name="map_show_traffic">Show Traffic</string>
+    <string name="map_show_traffic_desc">Live traffic conditions</string>
+    <string name="map_3d_buildings">3D Buildings</string>
+    <string name="map_3d_buildings_desc">Show building footprints in 3D</string>
+    <string name="map_auto_rotate">Auto-Rotate</string>
+    <string name="map_auto_rotate_desc">Rotate map based on heading</string>
+    <string name="map_show_on_map_section">SHOW ON MAP</string>
+    <string name="map_show_parking">Parking Lots</string>
+    <string name="map_show_parking_desc">Parking locations and availability</string>
+    <string name="map_show_restrooms">Restrooms</string>
+    <string name="map_show_restrooms_desc">Restroom locations</string>
+    <string name="map_show_dining">Dining</string>
+    <string name="map_show_dining_desc">Restaurants and food vendors</string>
+    <string name="map_show_atm">ATMs</string>
+    <string name="map_show_atm_desc">ATM locations</string>
+    <string name="map_show_accessibility">Accessibility Features</string>
+    <string name="map_show_accessibility_desc">Accessible routes and facilities</string>
+    <string name="map_offline_section">OFFLINE MAPS</string>
+    <string name="map_offline_enable">Enable Offline Maps</string>
+    <string name="map_offline_enable_desc">Download maps for offline use</string>
+    <string name="map_cache_size">Cache Size</string>
+    <string name="map_download_occc">Download OCCC Maps</string>
+    <string name="map_last_updated">Last updated: %s</string>
+    <string name="map_never_updated">Last updated: Never</string>
+    <string name="map_clear_cache">Clear Map Cache</string>
+    <string name="map_offline_note">Offline maps require storage space and may not include real-time information.</string>
+
+    <!-- Sunny Chat -->
+    <string name="sunny_online">Online &amp; Ready to Help</string>
+    <string name="sunny_greeting">Hi! I\'m Sunny</string>
+    <string name="sunny_description">Your virtual guide to the Orange County Convention Center</string>
+    <string name="sunny_quick_questions">Quick Questions</string>
+    <string name="sunny_ask_placeholder">Ask Sunny anything…</string>
+    <string name="sunny_card_kicker">Meet Sunny</string>
+    <string name="sunny_card_title">Your OCCC Virtual Concierge</string>
+    <string name="sunny_card_placeholder">How can Sunny help you?</string>
+    <string name="sunny_suggestion_parking">Where can I park?</string>
+    <string name="sunny_suggestion_dining">What dining options are available?</string>
+    <string name="sunny_suggestion_west">How do I get to the West Building?</string>
+    <string name="sunny_suggestion_events">What events are happening today?</string>
+    <string name="sunny_suggestion_restrooms">Where are the restrooms?</string>
+    <string name="sunny_suggestion_sustainability">Tell me about OCCC sustainability</string>
+
+    <!-- Home Screen Additional -->
+    <string name="home_virtual_guide">Your Virtual Guide</string>
+    <string name="home_today_at_occc">TODAY AT OCCC</string>
+    <string name="home_quick_access">QUICK ACCESS</string>
+    <string name="home_amenities_services">AMENITIES &amp; SERVICES</string>
+    <string name="home_see_all">See All</string>
+    <string name="home_events">Events</string>
+    <string name="home_parking">Parking</string>
+    <string name="home_dining">Dining</string>
+    <string name="home_map">Map</string>
+    <string name="home_services">Services</string>
+
+    <!-- Services Screen Additional -->
+    <string name="services_parking_rate">$21.30/day</string>
+    <string name="services_ev_charging">EV Charging Available</string>
+    <string name="services_business_services">Business Services</string>
+    <string name="services_guest_services">Guest Services</string>
+    <string name="services_amenities">Amenities</string>
+
+    <!-- Home Screen Quick Access Cards -->
+    <string name="home_getting_here">Getting Here</string>
+    <string name="home_getting_here_desc">Directions &amp; Transit</string>
+    <string name="home_parking_lots">Lots &amp; Rates</string>
+    <string name="home_campus_map">Campus Map</string>
+    <string name="home_campus_map_desc">Navigate OCCC</string>
+    <string name="home_dining_desc">Food &amp; Beverage</string>
+    <string name="home_district_navigator">District Navigator</string>
+    <string name="home_district_navigator_desc">I-Drive &amp; Area Tips</string>
+    <string name="home_event_calendar">Event Calendar</string>
+    <string name="home_event_calendar_desc">What\'s Happening</string>
+    <string name="home_happening_soon">HAPPENING SOON</string>
+
+    <!-- Amenities -->
+    <string name="amenity_free_wifi">Free Wi-Fi</string>
+    <string name="amenity_cashless">Cashless Venue</string>
+    <string name="amenity_first_aid">First Aid</string>
+    <string name="amenity_accessible">Accessible</string>
+    <string name="amenity_ev_charging">EV Charging</string>
+
+    <!-- Planner Content -->
+    <string name="planner_tools">Event Planner Tools</string>
+    <string name="planner_venue_tours">Venue Tours</string>
+    <string name="planner_capacity_info">Capacity Info</string>
+    <string name="planner_catering_options">Catering Options</string>
+    <string name="planner_av_equipment">A/V Equipment</string>
+    <string name="planner_contact_sales">Contact Sales</string>
+
+    <!-- Exhibitor Content -->
+    <string name="exhibitor_resources">Exhibitor Resources</string>
+    <string name="exhibitor_booth_location">Booth Location</string>
+    <string name="exhibitor_move_in_schedule">Move-In Schedule</string>
+    <string name="exhibitor_shipping">Shipping &amp; Receiving</string>
+    <string name="exhibitor_utilities">Utilities &amp; Services</string>
+    <string name="exhibitor_support">Exhibitor Support</string>
+
+    <!-- Weather -->
+    <string name="weather_location">Orlando, FL</string>
+    <string name="weather_clear_skies">Clear Skies</string>
+    <string name="weather_sunny">Sunny</string>
+
+    <!-- Sign In -->
+    <string name="sign_in_view_account">View your account</string>
+    <string name="sign_in_user">User</string>
+
+    <!-- More Screen Additional -->
+    <string name="more_demo_mode">Demo Mode</string>
+
+    <!-- Alert -->
+    <string name="alert_dismiss">Dismiss</string>
+
+    <!-- Events Filter -->
+    <string name="events_this_week">This Week</string>
+    <string name="events_this_month">This Month</string>
+    <string name="events_three_months">3 Months</string>
+    <string name="action_apply">Apply</string>
+    <string name="home_reset_role">Reset to Attendee view</string>
+
+    <!-- Event Detail Additional -->
+    <string name="event_detail_room">Room %1$s</string>
+    <string name="event_detail_about_title">About This Event</string>
+    <string name="event_detail_remove_schedule">Remove from schedule</string>
+    <string name="calendar_google">Google</string>
+    <string name="calendar_outlook">Outlook</string>
+    <string name="calendar_other">Other</string>
+
+    <!-- POI Detail -->
+    <string name="poi_detail_title">Location Details</string>
+    <string name="poi_detail_room">Room %1$s</string>
+    <string name="poi_detail_location">%1$s \u2022 %2$s</string>
+    <string name="poi_detail_amenities">Amenities</string>
+    <string name="poi_detail_accessible">Accessible</string>
+    <string name="poi_detail_not_accessible">Not marked accessible</string>
+    <string name="poi_detail_view_on_map">View on Map</string>
+    <string name="poi_detail_open_maps">Open in Maps</string>
+    <string name="poi_detail_invalid">Invalid location</string>
+    <string name="poi_detail_load_failed">Unable to load this location right now.</string>
+
+    <!-- Services Screen Additional -->
+    <string name="services_food_dining">Food &amp; Dining</string>
+    <string name="services_dining_subtitle">60+ Options</string>
+    <string name="services_transportation_subtitle">Rideshare &amp; More</string>
+    <string name="services_business_services_subtitle">FedEx &amp; Printing</string>
+    <string name="services_accessibility_subtitle">Rentals &amp; Rooms</string>
+    <string name="services_safety_subtitle">First Aid &amp; 24/7</string>
+    <string name="services_parking_information">Parking Information</string>
+    <string name="services_parking_information_details">\u2022 Standard parking: $21.30/day\n\u2022 EV charging available in Lots A &amp; B\n\u2022 Oversized vehicle parking in Lot C\n\u2022 Accessible parking near all entrances</string>
+    <string name="services_parking_view_details">View Parking Details</string>
+    <string name="services_parking_lot_north">North Parking</string>
+    <string name="services_parking_lot_south">South Parking</string>
+    <string name="services_parking_lot_west">West Parking</string>
+    <string name="services_parking_status_available">Available</string>
+    <string name="services_parking_status_limited">Limited</string>
+    <string name="services_parking_status_full">Full</string>
+    <string name="services_parking_distance_nearby">0.2 mi</string>
+    <string name="services_parking_distance_short">0.3 mi</string>
+    <string name="services_parking_distance_far">0.4 mi</string>
+
+    <!-- Dining Details -->
+    <string name="services_dining_main_food_court">Main Food Court</string>
+    <string name="services_dining_main_food_court_location">North Concourse, Level 1</string>
+    <string name="services_dining_main_food_court_hours">7:00 AM - 9:00 PM</string>
+    <string name="services_dining_main_food_court_type">Various cuisines</string>
+    <string name="services_dining_starbucks">Starbucks</string>
+    <string name="services_dining_starbucks_location">West Building Lobby</string>
+    <string name="services_dining_starbucks_hours">6:00 AM - 8:00 PM</string>
+    <string name="services_dining_starbucks_type">Coffee &amp; snacks</string>
+    <string name="services_dining_grill">The Grill</string>
+    <string name="services_dining_grill_location">South Concourse, Level 2</string>
+    <string name="services_dining_grill_hours">11:00 AM - 3:00 PM</string>
+    <string name="services_dining_grill_type">American cuisine</string>
+    <string name="services_dining_view_menus">View Full Menus &amp; Hours</string>
+    <string name="services_dining_view_portfolio">View Dining Portfolio</string>
+    <string name="services_dining_event_catering">Event Catering</string>
+    <string name="services_dining_call_occc">Call OCCC</string>
+    <string name="services_dining_view_online">View Online</string>
+
+    <!-- Transportation -->
+    <string name="transport_rideshare">Rideshare</string>
+    <string name="transport_rideshare_desc">Uber/Lyft pickup at Main Entrance</string>
+    <string name="transport_shuttle">Shuttle</string>
+    <string name="transport_shuttle_desc">Free shuttle from area hotels</string>
+    <string name="transport_trolley">I-Drive Trolley</string>
+    <string name="transport_trolley_desc">Stops at South Entrance</string>
+    <string name="transport_rental_car">Rental Car</string>
+    <string name="transport_rental_car_desc">On-site rental agencies available</string>
+    <string name="transport_uber">Uber</string>
+    <string name="transport_lyft">Lyft</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_title">ADA Services</string>
+    <string name="accessibility_intro">OCCC is committed to providing an accessible experience for all guests.</string>
+    <string name="accessibility_service_wheelchair">Wheelchair rentals available at all information desks</string>
+    <string name="accessibility_service_restrooms">Accessible restrooms on every floor</string>
+    <string name="accessibility_service_elevators">Elevators located throughout the facility</string>
+    <string name="accessibility_service_hearing_loop">Hearing loop systems in meeting rooms</string>
+    <string name="accessibility_service_asl">ASL interpreters available upon request</string>
+    <string name="accessibility_service_animals">Service animals welcome</string>
+    <string name="accessibility_rental_title">Wheelchair &amp; Scooter Rental</string>
+    <string name="accessibility_rental_description">Wheelchairs and scooters are available for rent through Scootaround, located at FedEx Office locations in both concourses.</string>
+    <string name="accessibility_rental_phone">1-888-441-7575</string>
+
+    <!-- Safety -->
+    <string name="services_safety_title">Safety Information</string>
+    <string name="services_emergency_call">Emergency: 911</string>
+    <string name="services_security_phone">Security: (407) 685-9800</string>
+    <string name="services_first_aid_locations">First Aid Locations</string>
+    <string name="services_first_aid_north">North Concourse - Level 1 near Registration</string>
+    <string name="services_first_aid_south">South Concourse - Level 2 near Hall F</string>
+    <string name="services_first_aid_west">West Building - Level 3 Lobby</string>
+    <string name="services_security_call">Call OCCC Security</string>
+
+    <!-- Wi-Fi -->
+    <string name="services_wifi_title">Wi-Fi Access</string>
+    <string name="services_wifi_free">Free Wi-Fi</string>
+    <string name="services_wifi_network_name">Network Name</string>
+    <string name="services_wifi_network_value">OCCC-Guest</string>
+    <string name="services_wifi_password_label">Password</string>
+    <string name="services_wifi_password_value">No password required</string>
+    <string name="services_wifi_instructions">Connect to the network and accept the terms of service in your browser to get online.</string>
+
+    <!-- Business Services -->
+    <string name="services_business_services_title">Business Services</string>
+    <string name="services_business_services_fedex">FedEx Office</string>
+    <string name="services_business_services_atm_title">ATM Locations</string>
+    <string name="services_business_services_atm_details">ATMs are available in both concourses near Guest Services and at the West Building Lobby.</string>
+
+    <!-- Home -->
+    <string name="home_visit_orlando">Visit Orlando</string>
+    <string name="home_switch_to_attendee">Switch to Attendee View</string>
+
+    <!-- Planner -->
+    <string name="planner_event_planning_guide">Event Planning Guide</string>
+    <string name="planner_event_planning_guide_desc">Comprehensive planning resources</string>
+    <string name="planner_interactive_floor_plans">Interactive Floor Plans</string>
+    <string name="planner_interactive_floor_plans_desc">Explore venue layouts</string>
+    <string name="planner_request_for_proposal">Request for Proposal</string>
+    <string name="planner_request_for_proposal_desc">Submit your RFP online</string>
+    <string name="planner_chapin_theater">Chapin Theater</string>
+    <string name="planner_chapin_theater_desc">2,643-seat performance venue</string>
+    <string name="planner_rigging_guidelines">Rigging Guidelines</string>
+    <string name="planner_rigging_guidelines_desc">Technical specifications</string>
+    <string name="planner_marketing_toolbox">Marketing Toolbox</string>
+    <string name="planner_marketing_toolbox_desc">Logos, photos &amp; resources</string>
+    <string name="planner_service_partners">Service Partners</string>
+    <string name="planner_partner_food_beverage">Food &amp; Beverage</string>
+    <string name="planner_partner_food_beverage_desc">Sodexo Live</string>
+    <string name="planner_partner_audio_visual">Audio-Visual</string>
+    <string name="planner_partner_audio_visual_desc">LMG services</string>
+    <string name="planner_partner_shipping_print">Shipping &amp; Print</string>
+    <string name="planner_partner_shipping_print_desc">FedEx Office</string>
+    <string name="planner_partner_wifi">Wi-Fi &amp; Internet</string>
+    <string name="planner_partner_wifi_desc">Smart City Networks</string>
+    <string name="planner_partner_digital_signage">Digital Signage</string>
+    <string name="planner_partner_digital_signage_desc">On-site displays</string>
+    <string name="planner_partner_sustainability">Sustainability</string>
+    <string name="planner_partner_sustainability_desc">Green meetings</string>
+    <string name="planner_contact_sales_desc">1-800-345-9845 | sales@occc.net</string>
+
+    <!-- Exhibitor -->
+    <string name="exhibitor_exclusive_services">Exclusive Services</string>
+    <string name="exhibitor_service_electricity">Electricity</string>
+    <string name="exhibitor_service_rigging">Rigging</string>
+    <string name="exhibitor_service_water">Water</string>
+    <string name="exhibitor_service_gas">Gas</string>
+    <string name="exhibitor_service_compressed_air">Compressed Air</string>
+    <string name="exhibitor_service_cable_tv">Cable TV</string>
+    <string name="exhibitor_order_services">Order Services</string>
+    <string name="exhibitor_online_ordering_portal">Online Ordering Portal</string>
+    <string name="exhibitor_online_ordering_portal_desc">Place orders for all exhibitor services</string>
+    <string name="exhibitor_utility_orders">Utility Orders</string>
+    <string name="exhibitor_utility_orders_desc">Electricity, water, gas &amp; more</string>
+    <string name="exhibitor_aerial_rigging">Aerial Rigging</string>
+    <string name="exhibitor_aerial_rigging_desc">Instant confirmation online</string>
+    <string name="exhibitor_shipping_print">Shipping &amp; Print</string>
+    <string name="exhibitor_shipping_print_desc">FedEx Office services</string>
+    <string name="exhibitor_wifi">Wi-Fi &amp; Internet</string>
+    <string name="exhibitor_wifi_desc">Smart City connectivity</string>
+    <string name="exhibitor_guidelines">Exhibitor Guidelines</string>
+    <string name="exhibitor_guidelines_desc">Rules, regulations &amp; info</string>
+    <string name="exhibitor_food_beverage">Food &amp; Beverage</string>
+    <string name="exhibitor_food_beverage_desc">Sodexo Live catering</string>
+    <string name="exhibitor_digital_signage">Digital Signage</string>
+    <string name="exhibitor_digital_signage_desc">Promote your brand on-site</string>
+    <string name="exhibitor_av_services">A/V Services</string>
+    <string name="exhibitor_av_services_desc">LMG audio &amp; visual</string>
+    <string name="exhibitor_contact_title">Exhibitor Services</string>
+    <string name="exhibitor_contact_desc">(407) 685-9824 | Exhibit.Services@occc.net</string>
+    <string name="exhibitor_chat">Live Chat</string>
+
+    <!-- Common Actions -->
+    <string name="action_call">Call</string>
+    <string name="action_email">Email</string>
+</resources>

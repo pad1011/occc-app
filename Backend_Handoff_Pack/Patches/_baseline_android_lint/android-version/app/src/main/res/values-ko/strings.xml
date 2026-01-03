@@ -1,0 +1,630 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OCCC</string>
+    <string name="app_full_name">오렌지 카운티 컨벤션 센터</string>
+    <string name="app_tagline">미국 최고의 회의 장소</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">홈</string>
+    <string name="nav_map">지도</string>
+    <string name="nav_events">이벤트</string>
+    <string name="nav_services">서비스</string>
+    <string name="nav_more">더 보기</string>
+
+    <!-- Home Screen -->
+    <string name="home_welcome">OCCC에 오신 것을 환영합니다</string>
+    <string name="home_how_can_we_help">오늘 어떻게 도와드릴까요?</string>
+    <string name="home_role_attendee">참석자</string>
+    <string name="home_role_attendee_desc">이벤트 찾기, 장소 탐색</string>
+    <string name="home_role_planner">이벤트 기획자</string>
+    <string name="home_role_planner_desc">이벤트 계획 및 관리</string>
+    <string name="home_role_exhibitor">전시자</string>
+    <string name="home_role_exhibitor_desc">부스 설치 및 관리</string>
+    <string name="home_quick_actions">빠른 작업</string>
+    <string name="home_featured_events">추천 이벤트</string>
+
+    <!-- Map Screen -->
+    <string name="map_title">지도</string>
+    <string name="map_loading">지도 로딩 중…</string>
+    <string name="map_error">지도를 로드할 수 없습니다</string>
+    <string name="map_search_placeholder">위치 검색…</string>
+    <string name="map_floor_selection">층 선택</string>
+    <string name="map_filters">필터</string>
+
+    <!-- Events Screen -->
+    <string name="events_title">이벤트</string>
+    <string name="events_search_placeholder">이벤트 검색…</string>
+    <string name="events_filter">필터</string>
+    <string name="events_calendar">캘린더</string>
+    <string name="events_today">오늘</string>
+    <string name="events_upcoming">예정</string>
+    <string name="events_no_events">이벤트를 찾을 수 없습니다</string>
+    <string name="events_view_grid">그리드 보기</string>
+    <string name="events_view_list">목록 보기</string>
+    <string name="events_view_map">지도 보기</string>
+
+    <!-- Event Detail -->
+    <string name="event_detail_about">소개</string>
+    <string name="event_detail_schedule">일정</string>
+    <string name="event_detail_location">위치</string>
+    <string name="event_detail_directions">길 찾기</string>
+    <string name="event_detail_add_calendar">캘린더에 추가</string>
+    <string name="event_detail_add_schedule">내 일정에 추가</string>
+    <string name="event_detail_share">공유</string>
+    <string name="event_detail_website">웹사이트 방문</string>
+
+    <!-- Services Screen -->
+    <string name="services_title">서비스</string>
+    <string name="services_parking">주차</string>
+    <string name="services_dining">식사</string>
+    <string name="services_transportation">교통</string>
+    <string name="services_accessibility">접근성</string>
+    <string name="services_safety">안전</string>
+    <string name="services_wifi">WiFi</string>
+    <string name="services_first_aid">응급 처치</string>
+    <string name="services_lost_found">분실물 센터</string>
+    <string name="services_atm">ATM</string>
+    <string name="services_business_center">비즈니스 센터</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_title">Sunny에게 물어보기</string>
+    <string name="chat_assistant_name">화창한</string>
+    <string name="chat_input_placeholder">무엇이든 물어보세요…</string>
+    <string name="chat_welcome_message">안녕하세요! OCCC 어시스턴트 Sunny입니다. 오늘 어떻게 도와드릴까요?</string>
+    <string name="chat_suggestions_title">추천 질문</string>
+    <string name="chat_suggestion_events">오늘 어떤 이벤트가 있나요?</string>
+    <string name="chat_suggestion_parking">어디에 주차할 수 있나요?</string>
+    <string name="chat_suggestion_food">어디서 식사할 수 있나요?</string>
+    <string name="chat_suggestion_directions">서쪽 건물로 어떻게 가나요?</string>
+
+    <!-- More Screen -->
+    <string name="more_title">더 보기</string>
+    <string name="more_my_stuff">내 항목</string>
+    <string name="more_favorites">즐겨찾기</string>
+    <string name="more_favorites_desc">저장한 장소 및 이벤트</string>
+    <string name="more_schedule">내 일정</string>
+    <string name="more_schedule_desc">개인 이벤트 일정</string>
+    <string name="more_notifications">알림</string>
+    <string name="more_notifications_desc">알림 관리</string>
+    <string name="more_settings">설정</string>
+    <string name="more_about">OCCC 소개</string>
+
+    <!-- Settings -->
+    <string name="settings_title">설정</string>
+    <string name="settings_language">언어</string>
+    <string name="settings_high_contrast">고대비 모드</string>
+    <string name="settings_high_contrast_desc">가시성 향상을 위해 색상 대비 증가</string>
+    <string name="settings_reduce_motion">모션 줄이기</string>
+    <string name="settings_reduce_motion_desc">애니메이션 최소화</string>
+    <string name="settings_voice_guidance">음성 안내</string>
+    <string name="settings_voice_guidance_desc">오디오 내비게이션 지원</string>
+    <string name="settings_interactive_map">인터랙티브 지도</string>
+    <string name="settings_interactive_map_desc">3D 인터랙티브 지도 사용 (인터넷 필요)</string>
+    <string name="settings_demo_mode">데모 모드</string>
+    <string name="settings_demo_mode_desc">테스트용 샘플 데이터 사용</string>
+
+    <!-- Account -->
+    <string name="account_title">계정</string>
+    <string name="account_sign_in">로그인</string>
+    <string name="account_sign_out">로그아웃</string>
+    <string name="account_sign_in_google">Google로 계속</string>
+    <string name="account_welcome">OCCC에 오신 것을 환영합니다</string>
+    <string name="account_sign_in_benefits">로그인하여 즐겨찾기를 저장하고, 일정을 동기화하고, 맞춤 추천을 받으세요.</string>
+    <string name="account_guest_note">로그인하지 않고도 앱을 사용할 수 있습니다. 일부 기능이 제한될 수 있습니다.</string>
+
+    <!-- About -->
+    <string name="about_title">OCCC 소개</string>
+    <string name="about_address_line1">9800 International Drive</string>
+    <string name="about_address_line2">올랜도, 플로리다 32819</string>
+    <string name="about_phone">(407) 685-9800</string>
+    <string name="about_website">www.occc.net</string>
+    <string name="about_description">오렌지 카운티 컨벤션 센터(OCCC)는 65만 평방미터 이상의 총 면적을 자랑하는 미국에서 두 번째로 큰 컨벤션 센터입니다.</string>
+
+    <!-- Search -->
+    <string name="search_title">검색</string>
+    <string name="search_placeholder">이벤트, 위치 검색…</string>
+    <string name="search_quick_search">빠른 검색</string>
+    <string name="search_results_count">%d개 결과</string>
+    <string name="search_no_results">결과를 찾을 수 없습니다</string>
+
+    <!-- Common -->
+    <string name="action_back">뒤로</string>
+    <string name="action_close">닫기</string>
+    <string name="action_cancel">취소</string>
+    <string name="action_done">완료</string>
+    <string name="action_save">저장</string>
+    <string name="action_retry">다시 시도</string>
+    <string name="action_refresh">새로고침</string>
+    <string name="action_search">검색</string>
+    <string name="action_filter">필터</string>
+    <string name="action_share">공유</string>
+
+    <!-- Errors -->
+    <string name="error_generic">문제가 발생했습니다. 다시 시도해 주세요.</string>
+    <string name="error_network">네트워크 오류. 연결을 확인해 주세요.</string>
+    <string name="error_server">서버 오류. 나중에 다시 시도해 주세요.</string>
+    <string name="error_not_found">찾을 수 없음</string>
+
+    <!-- Loading -->
+    <string name="loading">로딩 중…</string>
+    <string name="loading_events">이벤트 로딩 중…</string>
+    <string name="loading_map">지도 로딩 중…</string>
+
+    <!-- Offline -->
+    <string name="offline_banner">오프라인 상태입니다. 일부 기능이 제한될 수 있습니다.</string>
+    <string name="offline_cached_data">캐시된 데이터 표시 중</string>
+
+    <!-- Demo Mode -->
+    <string name="demo_mode_badge">데모 모드</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_back">뒤로</string>
+    <string name="accessibility_close">닫기</string>
+    <string name="accessibility_menu">메뉴 열기</string>
+    <string name="accessibility_search">검색</string>
+    <string name="accessibility_filter">필터 열기</string>
+    <string name="accessibility_favorite">즐겨찾기에 추가</string>
+    <string name="accessibility_unfavorite">즐겨찾기에서 제거</string>
+    <string name="accessibility_directions">길 찾기</string>
+
+    <!-- Languages -->
+    <string name="lang_english">영어</string>
+    <string name="lang_spanish">스페인어</string>
+    <string name="lang_french">프랑세즈</string>
+    <string name="lang_portuguese">포르투갈어</string>
+
+    <!-- POI Types -->
+    <string name="poi_restroom">화장실</string>
+    <string name="poi_food">식사</string>
+    <string name="poi_parking">주차</string>
+    <string name="poi_info">정보</string>
+    <string name="poi_atm">ATM</string>
+    <string name="poi_first_aid">응급 처치</string>
+    <string name="poi_elevator">엘리베이터</string>
+    <string name="poi_escalator">에스컬레이터</string>
+    <string name="poi_entrance">입구</string>
+    <string name="poi_exit">출구</string>
+
+    <!-- Buildings -->
+    <string name="building_west">서쪽 건물</string>
+    <string name="building_north_south">남북 건물</string>
+    <string name="building_north_concourse">북쪽 콘코스</string>
+    <string name="building_south_concourse">남쪽 콘코스</string>
+
+    <!-- More Screen - Sections -->
+    <string name="more_sign_in">로그인</string>
+    <string name="more_sign_in_desc">즐겨찾기 및 일정 동기화</string>
+    <string name="more_my_occc">내 OCCC</string>
+    <string name="more_information">정보</string>
+    <string name="more_contact_us">문의하기</string>
+    <string name="more_faq">자주 묻는 질문</string>
+    <string name="more_sustainability">지속 가능성</string>
+    <string name="more_app_version">OCCC 앱 v%s</string>
+    <string name="more_copyright">© %d 오렌지 카운티 컨벤션 센터</string>
+
+    <!-- Contact Screen -->
+    <string name="contact_title">문의하기</string>
+    <string name="contact_get_in_touch">연락처</string>
+    <string name="contact_description">저희 팀이 OCCC 경험을 도와드립니다.</string>
+    <string name="contact_main_line">대표 전화</string>
+    <string name="contact_toll_free">무료 전화</string>
+    <string name="contact_general_inquiries">일반 문의</string>
+    <string name="contact_facility_addresses">시설 주소</string>
+    <string name="contact_follow_occc">OCCC 팔로우</string>
+    <string name="contact_open_maps">지도에서 열기</string>
+
+    <!-- FAQ Screen -->
+    <string name="faq_title">자주 묻는 질문</string>
+    <string name="faq_search_placeholder">FAQ 검색…</string>
+    <string name="faq_category_parking">주차 및 교통</string>
+    <string name="faq_category_dining">식사 및 편의시설</string>
+    <string name="faq_category_safety">안전 및 지원</string>
+    <string name="faq_category_accessibility">접근성</string>
+    <string name="faq_category_facility">시설 정보</string>
+
+    <!-- Sustainability Screen -->
+    <string name="sustainability_title">지속 가능성</string>
+    <string name="sustainability_header">그린 이니셔티브</string>
+    <string name="sustainability_tagline">지속 가능한 이벤트 개최 선도</string>
+    <string name="sustainability_certifications">인증</string>
+    <string name="sustainability_leed_gold">LEED 골드 인증</string>
+    <string name="sustainability_leed_desc">에너지 및 환경 디자인 리더십</string>
+    <string name="sustainability_iso">ISO 14001:2015</string>
+    <string name="sustainability_iso_desc">환경 경영 시스템</string>
+    <string name="sustainability_initiatives">그린 이니셔티브</string>
+    <string name="sustainability_solar">태양광 발전</string>
+    <string name="sustainability_solar_desc">북쪽 콘코스 지붕에 1MW 태양광 어레이</string>
+    <string name="sustainability_ev">전기차 차량</string>
+    <string name="sustainability_ev_desc">100% 전기 유틸리티 차량</string>
+    <string name="sustainability_water">물 절약</string>
+    <string name="sustainability_water_desc">저유량 설비로 연간 5,700만 리터 절약</string>
+    <string name="sustainability_gardens">에어로포닉 정원</string>
+    <string name="sustainability_gardens_desc">케이터링용 신선한 농산물 현장 재배</string>
+    <string name="sustainability_recycling">재활용 프로그램</string>
+    <string name="sustainability_recycling_desc">60% 이상 폐기물 전환율</string>
+    <string name="sustainability_walkability">보행 접근성</string>
+    <string name="sustainability_walkability_desc">호텔과 연결된 보행자 다리</string>
+    <string name="sustainability_learn_more">지속 가능성 노력에 대해 자세히 알아보기</string>
+
+    <!-- Weather Screen -->
+    <string name="weather_title">날씨</string>
+    <string name="weather_current">현재 날씨</string>
+    <string name="weather_forecast">7일 예보</string>
+    <string name="weather_humidity">습도</string>
+    <string name="weather_wind">바람</string>
+    <string name="weather_uv_index">UV 지수</string>
+    <string name="weather_visibility">가시거리</string>
+    <string name="weather_feels_like">체감 온도</string>
+    <string name="weather_high">최고</string>
+    <string name="weather_low">최저</string>
+
+    <!-- QR Scanner Screen -->
+    <string name="qr_scanner_title">QR 코드 스캔</string>
+    <string name="qr_scanner_instruction">QR 코드를 프레임 안에 위치시키세요</string>
+    <string name="qr_scanner_detected">QR 코드 감지됨</string>
+    <string name="qr_scanner_scan_again">다시 스캔</string>
+    <string name="qr_scanner_open">열기</string>
+    <string name="qr_scanner_camera_required">카메라 접근 필요</string>
+    <string name="qr_scanner_camera_rationale">QR 코드를 스캔하려면 카메라 접근을 허용해 주세요. 스캔 시에만 카메라를 사용하며 이미지를 저장하지 않습니다.</string>
+    <string name="qr_scanner_camera_denied">카메라 권한 거부됨</string>
+    <string name="qr_scanner_camera_denied_desc">QR 코드를 스캔하려면 카메라 권한이 필요합니다. 기기 설정에서 활성화해 주세요.</string>
+    <string name="qr_scanner_allow_camera">카메라 접근 허용</string>
+    <string name="qr_scanner_open_settings">설정 열기</string>
+
+    <!-- Notification Settings Screen -->
+    <string name="notification_settings_title">알림 설정</string>
+    <string name="notification_push">푸시 알림</string>
+    <string name="notification_enabled">활성화됨</string>
+    <string name="notification_disabled">비활성화됨</string>
+    <string name="notification_event_section">이벤트 알림</string>
+    <string name="notification_event_reminders">이벤트 리마인더</string>
+    <string name="notification_event_reminders_desc">이벤트 시작 전 알림 받기</string>
+    <string name="notification_event_updates">이벤트 업데이트</string>
+    <string name="notification_event_updates_desc">일정 또는 장소 변경</string>
+    <string name="notification_facility_section">시설 알림</string>
+    <string name="notification_parking_alerts">주차 알림</string>
+    <string name="notification_parking_alerts_desc">주차 가능 여부 및 안내</string>
+    <string name="notification_traffic_updates">교통 업데이트</string>
+    <string name="notification_traffic_updates_desc">도로 상황 및 대체 경로</string>
+    <string name="notification_weather_alerts">날씨 알림</string>
+    <string name="notification_weather_alerts_desc">악천후 경보</string>
+    <string name="notification_facility_updates">시설 업데이트</string>
+    <string name="notification_facility_updates_desc">건물 운영 시간 및 서비스 변경</string>
+    <string name="notification_safety_section">안전 및 긴급</string>
+    <string name="notification_emergency_alerts">긴급 알림</string>
+    <string name="notification_emergency_alerts_desc">중요 안전 알림</string>
+    <string name="notification_marketing_section">마케팅 및 혜택</string>
+    <string name="notification_dining_deals">식사 할인</string>
+    <string name="notification_dining_deals_desc">OCCC 레스토랑 특별 혜택</string>
+    <string name="notification_promotional_offers">프로모션 혜택</string>
+    <string name="notification_promotional_offers_desc">특별 할인 및 프로모션</string>
+    <string name="notification_newsletter">뉴스레터 업데이트</string>
+    <string name="notification_newsletter_desc">OCCC 뉴스 및 공지</string>
+    <string name="notification_quiet_hours_section">방해 금지 시간</string>
+    <string name="notification_quiet_hours">방해 금지 시간 활성화</string>
+    <string name="notification_quiet_hours_time">오후 10시 - 오전 7시</string>
+    <string name="notification_emergency_note">안전을 위해 긴급 알림은 비활성화할 수 없습니다.</string>
+
+    <!-- Language Settings Screen -->
+    <string name="language_settings_title">언어</string>
+    <string name="language_current">현재 언어</string>
+    <string name="language_select">언어 선택</string>
+    <string name="language_translation_options">번역 옵션</string>
+    <string name="language_auto_translate">콘텐츠 자동 번역</string>
+    <string name="language_auto_translate_desc">앱 콘텐츠 자동 번역</string>
+    <string name="language_translate_events">이벤트 세부 정보 번역</string>
+    <string name="language_translate_events_desc">이벤트 이름, 설명 및 일정</string>
+    <string name="language_translate_maps">지도 라벨 번역</string>
+    <string name="language_translate_maps_desc">위치 이름 및 안내</string>
+    <string name="language_translate_notifications">알림 번역</string>
+    <string name="language_translate_notifications_desc">푸시 알림 내용</string>
+    <string name="language_translation_note">번역은 AI로 제공되며 완벽하지 않을 수 있습니다. OCCC의 공식 표지판은 주로 영어로 되어 있습니다.</string>
+
+    <!-- Accessibility Settings Screen -->
+    <string name="accessibility_settings_title">접근성</string>
+    <string name="accessibility_features">접근성 기능</string>
+    <string name="accessibility_customize">OCCC 경험 맞춤 설정</string>
+    <string name="accessibility_vision_section">시각</string>
+    <string name="accessibility_large_text">큰 텍스트</string>
+    <string name="accessibility_large_text_desc">앱 전체 텍스트 크기 확대</string>
+    <string name="accessibility_text_size">텍스트 크기</string>
+    <string name="accessibility_high_contrast">고대비</string>
+    <string name="accessibility_high_contrast_desc">가시성 향상을 위해 대비 증가</string>
+    <string name="accessibility_color_blind">색맹 모드</string>
+    <string name="accessibility_color_blind_desc">색각 이상에 맞게 색상 조정</string>
+    <string name="accessibility_motion_section">모션</string>
+    <string name="accessibility_reduce_motion">모션 줄이기</string>
+    <string name="accessibility_reduce_motion_desc">애니메이션 및 전환 최소화</string>
+    <string name="accessibility_audio_section">오디오 및 햅틱</string>
+    <string name="accessibility_haptic_feedback">햅틱 피드백</string>
+    <string name="accessibility_haptic_feedback_desc">상호작용 시 진동 피드백</string>
+    <string name="accessibility_voice_guidance">음성 안내</string>
+    <string name="accessibility_voice_guidance_desc">오디오 내비게이션 지원</string>
+    <string name="accessibility_audio_descriptions">오디오 설명</string>
+    <string name="accessibility_audio_descriptions_desc">시각 콘텐츠의 음성 설명</string>
+    <string name="accessibility_screen_reader_section">화면 리더</string>
+    <string name="accessibility_screen_reader">화면 리더 최적화</string>
+    <string name="accessibility_screen_reader_desc">TalkBack/VoiceOver 레이아웃 최적화</string>
+    <string name="accessibility_navigation_section">내비게이션</string>
+    <string name="accessibility_accessible_routes">접근 가능한 경로만</string>
+    <string name="accessibility_accessible_routes_desc">휠체어 접근 가능한 경로만 표시</string>
+    <string name="accessibility_sign_language">수어 선호</string>
+    <string name="accessibility_sign_language_desc">사용 가능한 경우 수어 옵션 표시</string>
+    <string name="accessibility_resources_section">OCCC 리소스</string>
+    <string name="accessibility_wheelchair">휠체어 서비스</string>
+    <string name="accessibility_wheelchair_desc">무료 휠체어 지원</string>
+    <string name="accessibility_listening">보청 기기</string>
+    <string name="accessibility_listening_desc">고객 서비스에서 이용 가능</string>
+    <string name="accessibility_service_animal">도우미 동물 구역</string>
+    <string name="accessibility_service_animal_desc">지정된 구역 이용 가능</string>
+    <string name="accessibility_parking">장애인 주차</string>
+    <string name="accessibility_parking_desc">ADA 준수 주차 가능</string>
+    <string name="accessibility_contact_note">추가 접근성 지원이 필요하면 (407) 685-9800으로 고객 서비스에 문의해 주세요.</string>
+
+    <!-- Map Settings Screen -->
+    <string name="map_settings_title">지도 설정</string>
+    <string name="map_style_section">지도 스타일</string>
+    <string name="map_style_standard">표준</string>
+    <string name="map_style_standard_desc">기본 지도 보기</string>
+    <string name="map_style_satellite">위성</string>
+    <string name="map_style_satellite_desc">항공 이미지</string>
+    <string name="map_style_hybrid">하이브리드</string>
+    <string name="map_style_hybrid_desc">라벨이 있는 위성</string>
+    <string name="map_style_terrain">지형</string>
+    <string name="map_style_terrain_desc">지형 보기</string>
+    <string name="map_display_section">표시 옵션</string>
+    <string name="map_show_labels">라벨 표시</string>
+    <string name="map_show_labels_desc">방 및 구역 이름 표시</string>
+    <string name="map_show_traffic">교통 정보 표시</string>
+    <string name="map_show_traffic_desc">실시간 교통 상황</string>
+    <string name="map_3d_buildings">3D 건물</string>
+    <string name="map_3d_buildings_desc">건물 풋프린트 3D 표시</string>
+    <string name="map_auto_rotate">자동 회전</string>
+    <string name="map_auto_rotate_desc">방향에 따라 지도 회전</string>
+    <string name="map_show_on_map_section">지도에 표시</string>
+    <string name="map_show_parking">주차장</string>
+    <string name="map_show_parking_desc">주차 위치 및 가용성</string>
+    <string name="map_show_restrooms">화장실</string>
+    <string name="map_show_restrooms_desc">화장실 위치</string>
+    <string name="map_show_dining">식사</string>
+    <string name="map_show_dining_desc">레스토랑 및 음식 판매점</string>
+    <string name="map_show_atm">ATM</string>
+    <string name="map_show_atm_desc">ATM 위치</string>
+    <string name="map_show_accessibility">접근성 기능</string>
+    <string name="map_show_accessibility_desc">접근 가능한 경로 및 시설</string>
+    <string name="map_offline_section">오프라인 지도</string>
+    <string name="map_offline_enable">오프라인 지도 활성화</string>
+    <string name="map_offline_enable_desc">오프라인 사용을 위해 지도 다운로드</string>
+    <string name="map_cache_size">캐시 크기</string>
+    <string name="map_download_occc">OCCC 지도 다운로드</string>
+    <string name="map_last_updated">마지막 업데이트: %s</string>
+    <string name="map_never_updated">마지막 업데이트: 없음</string>
+    <string name="map_clear_cache">지도 캐시 지우기</string>
+    <string name="map_offline_note">오프라인 지도는 저장 공간이 필요하며 실시간 정보가 포함되지 않을 수 있습니다.</string>
+
+    <!-- Sunny Chat -->
+    <string name="sunny_online">온라인에서 도움드릴 준비가 되었습니다</string>
+    <string name="sunny_greeting">안녕하세요! Sunny입니다</string>
+    <string name="sunny_description">오렌지 카운티 컨벤션 센터 가상 가이드</string>
+    <string name="sunny_quick_questions">빠른 질문</string>
+    <string name="sunny_ask_placeholder">Sunny에게 물어보세요…</string>
+    <string name="sunny_suggestion_parking">어디에 주차할 수 있나요?</string>
+    <string name="sunny_suggestion_dining">어떤 식사 옵션이 있나요?</string>
+    <string name="sunny_suggestion_west">서쪽 건물로 어떻게 가나요?</string>
+    <string name="sunny_suggestion_events">오늘 어떤 이벤트가 있나요?</string>
+    <string name="sunny_suggestion_restrooms">화장실은 어디에 있나요?</string>
+    <string name="sunny_suggestion_sustainability">OCCC 지속 가능성에 대해 알려주세요</string>
+
+    <!-- Home Screen Additional -->
+    <string name="home_virtual_guide">가상 가이드</string>
+    <string name="home_today_at_occc">오늘의 OCCC</string>
+    <string name="home_quick_access">빠른 액세스</string>
+    <string name="home_amenities_services">편의시설 및 서비스</string>
+    <string name="home_see_all">모두 보기</string>
+    <string name="home_events">이벤트</string>
+    <string name="home_parking">주차</string>
+    <string name="home_dining">식사</string>
+    <string name="home_map">지도</string>
+    <string name="home_services">서비스</string>
+
+    <!-- Services Screen Additional -->
+    <string name="services_parking_rate">$21.30/일</string>
+    <string name="services_ev_charging">EV 충전 가능</string>
+    <string name="services_business_services">비즈니스 서비스</string>
+    <string name="services_guest_services">고객 서비스</string>
+    <string name="services_amenities">편의시설</string>
+
+    <string name="home_getting_here">오시는 길</string>
+    <string name="home_getting_here_desc">길찾기 및 대중교통</string>
+    <string name="home_parking_lots">로트 및 요금</string>
+    <string name="home_campus_map">캠퍼스 지도</string>
+    <string name="home_campus_map_desc">OCCC 탐색</string>
+    <string name="home_dining_desc">음식 및 음료</string>
+    <string name="home_district_navigator">지구 내비게이터</string>
+    <string name="home_district_navigator_desc">I-Drive 및 지역 팁</string>
+    <string name="home_event_calendar">이벤트 캘린더</string>
+    <string name="home_event_calendar_desc">무슨 일이야?</string>
+    <string name="home_happening_soon">곧 일어날 일</string>
+    <string name="amenity_free_wifi">무료 Wi-Fi</string>
+    <string name="amenity_cashless">현금 없는 장소</string>
+    <string name="amenity_first_aid">응급 처치</string>
+    <string name="amenity_accessible">얻기 쉬운</string>
+    <string name="amenity_ev_charging">EV 충전</string>
+    <string name="planner_tools">이벤트 플래너 도구</string>
+    <string name="planner_venue_tours">장소 투어</string>
+    <string name="planner_capacity_info">용량 정보</string>
+    <string name="planner_catering_options">케이터링 옵션</string>
+    <string name="planner_av_equipment">A/V 장비</string>
+    <string name="planner_contact_sales">영업팀에 문의</string>
+    <string name="exhibitor_resources">전시자 자료</string>
+    <string name="exhibitor_booth_location">부스위치</string>
+    <string name="exhibitor_move_in_schedule">입주일정</string>
+    <string name="exhibitor_shipping">배송 및 수령</string>
+    <string name="exhibitor_utilities">유틸리티 및 서비스</string>
+    <string name="exhibitor_support">참가업체 지원</string>
+    <string name="weather_location">올랜도, 플로리다</string>
+    <string name="weather_clear_skies">맑은 하늘</string>
+    <string name="weather_sunny">화창한</string>
+    <string name="sign_in_view_account">계정 보기</string>
+    <string name="sign_in_user">사용자</string>
+    <string name="more_demo_mode">데모 모드</string>
+    <string name="alert_dismiss">해고하다</string>
+    <string name="events_this_week">이번 주</string>
+    <string name="events_this_month">이번 달</string>
+    <string name="events_three_months">3개월</string>
+    <string name="action_apply">적용하다</string>
+    <string name="home_reset_role">참석자 보기로 재설정</string>
+    <string name="event_detail_room">방 %1$s</string>
+    <string name="event_detail_about_title">이 이벤트 정보</string>
+    <string name="event_detail_remove_schedule">일정에서 삭제</string>
+    <string name="calendar_google">Google</string>
+    <string name="calendar_outlook">Outlook</string>
+    <string name="calendar_other">다른</string>
+    <string name="poi_detail_title">위치 세부정보</string>
+    <string name="poi_detail_room">방 %1$s</string>
+    <string name="poi_detail_location">%1$s \u2022 %2$s</string>
+    <string name="poi_detail_amenities">편의시설</string>
+    <string name="poi_detail_accessible">얻기 쉬운</string>
+    <string name="poi_detail_not_accessible">접근 가능으로 표시되지 않음</string>
+    <string name="poi_detail_view_on_map">지도에서 보기</string>
+    <string name="poi_detail_open_maps">지도에서 열기</string>
+    <string name="poi_detail_invalid">잘못된 위치</string>
+    <string name="poi_detail_load_failed">지금은 이 위치를 로드할 수 없습니다.</string>
+    <string name="services_food_dining">음식 및 식사</string>
+    <string name="services_dining_subtitle">60개 이상의 옵션</string>
+    <string name="services_transportation_subtitle">차량 공유 등</string>
+    <string name="services_business_services_subtitle">FedEx 및 인쇄</string>
+    <string name="services_accessibility_subtitle">임대 및 객실</string>
+    <string name="services_safety_subtitle">응급처치 및 연중무휴</string>
+    <string name="services_parking_information">주차안내</string>
+    <string name="services_parking_information_details">\u2022 표준 주차: $21.30/일\n\u2022 로트 A 및 B에서 EV 충전 가능\n\u2022 로트 C\n\u2022 대형 차량 주차 모든 입구 근처 장애인 주차 가능</string>
+    <string name="services_parking_view_details">주차 세부정보 보기</string>
+    <string name="services_parking_lot_north">북쪽 주차장</string>
+    <string name="services_parking_lot_south">남쪽 주차장</string>
+    <string name="services_parking_lot_west">서쪽 주차장</string>
+    <string name="services_parking_status_available">사용 가능</string>
+    <string name="services_parking_status_limited">제한된</string>
+    <string name="services_parking_status_full">가득한</string>
+    <string name="services_parking_distance_nearby">0.3마일</string>
+    <string name="services_parking_distance_short">0.5마일</string>
+    <string name="services_parking_distance_far">0.4마일</string>
+    <string name="services_dining_main_food_court">메인 푸드코트</string>
+    <string name="services_dining_main_food_court_location">North Concourse, 레벨 1</string>
+    <string name="services_dining_main_food_court_hours">오전 7시 - 오후 9시</string>
+    <string name="services_dining_main_food_court_type">다양한 요리</string>
+    <string name="services_dining_starbucks">스타벅스</string>
+    <string name="services_dining_starbucks_location">West Building 로비</string>
+    <string name="services_dining_starbucks_hours">오전 6시 - 오후 8시</string>
+    <string name="services_dining_starbucks_type">커피 &amp; 스낵</string>
+    <string name="services_dining_grill">더 그릴</string>
+    <string name="services_dining_grill_location">South Concourse, 레벨 2</string>
+    <string name="services_dining_grill_hours">오전 11시 - 오후 3시</string>
+    <string name="services_dining_grill_type">미국 요리</string>
+    <string name="services_dining_view_menus">전체 메뉴 및 영업시간 보기</string>
+    <string name="services_dining_view_portfolio">다이닝 포트폴리오 보기</string>
+    <string name="services_dining_event_catering">이벤트 케이터링</string>
+    <string name="services_dining_call_occc">OCCC에 전화하세요</string>
+    <string name="services_dining_view_online">온라인으로 보기</string>
+    <string name="transport_rideshare">승차 공유</string>
+    <string name="transport_rideshare_desc">Uber/Lyft 정문에서 픽업</string>
+    <string name="transport_shuttle">우주선</string>
+    <string name="transport_shuttle_desc">지역 호텔에서 무료 셔틀</string>
+    <string name="transport_trolley">I-Drive Trolley</string>
+    <string name="transport_trolley_desc">남쪽 입구에서 정차</string>
+    <string name="transport_rental_car">렌트카</string>
+    <string name="transport_rental_car_desc">현장 렌탈 업체 이용 가능</string>
+    <string name="transport_uber">Uber</string>
+    <string name="transport_lyft">Lyft</string>
+    <string name="accessibility_title">ADA 서비스</string>
+    <string name="accessibility_intro">OCCC은 모든 손님에게 접근 가능한 경험을 제공하기 위해 최선을 다하고 있습니다.</string>
+    <string name="accessibility_service_wheelchair">모든 안내데스크에서 휠체어 대여 가능</string>
+    <string name="accessibility_service_restrooms">모든 층에 장애인용 화장실 있음</string>
+    <string name="accessibility_service_elevators">시설 곳곳에 위치한 엘리베이터</string>
+    <string name="accessibility_service_hearing_loop">회의실의 히어링 루프 시스템</string>
+    <string name="accessibility_service_asl">ASL 요청 시 통역사 이용 가능</string>
+    <string name="accessibility_service_animals">장애인 보조 동물 환영</string>
+    <string name="accessibility_rental_title">휠체어 및 스쿠터 대여</string>
+    <string name="accessibility_rental_description">휠체어와 스쿠터는 두 중앙 홀의 FedEx Office 위치에 있는 Scootaround을 통해 대여할 수 있습니다.</string>
+    <string name="accessibility_rental_phone">1-888-441-7575</string>
+    <string name="services_safety_title">안전정보</string>
+    <string name="services_emergency_call">긴급상황: 911</string>
+    <string name="services_security_phone">보안 : (407) 685-9800</string>
+    <string name="services_first_aid_locations">응급처치 장소</string>
+    <string name="services_first_aid_north">North Concourse - 등록 근처 레벨 1</string>
+    <string name="services_first_aid_south">South Concourse - 홀 F 근처 2층</string>
+    <string name="services_first_aid_west">West Building - 3층 로비</string>
+    <string name="services_security_call">OCCC 보안에 전화하세요</string>
+    <string name="services_wifi_title">Wi-Fi 액세스</string>
+    <string name="services_wifi_free">무료 Wi-Fi</string>
+    <string name="services_wifi_network_name">네트워크 이름</string>
+    <string name="services_wifi_network_value">OCCC-Guest</string>
+    <string name="services_wifi_password_label">비밀번호</string>
+    <string name="services_wifi_password_value">비밀번호가 필요하지 않습니다</string>
+    <string name="services_wifi_instructions">온라인에 접속하려면 네트워크에 연결하고 브라우저에서 서비스 약관에 동의하세요.</string>
+    <string name="services_business_services_title">비즈니스 서비스</string>
+    <string name="services_business_services_fedex">FedEx Office</string>
+    <string name="services_business_services_atm_title">ATM 위치</string>
+    <string name="services_business_services_atm_details">ATM은 Guest Services 근처 중앙홀과 West Building 로비에서 모두 이용 가능합니다.</string>
+    <string name="home_visit_orlando">Visit Orlando</string>
+    <string name="home_switch_to_attendee">참석자 보기로 전환</string>
+    <string name="planner_event_planning_guide">이벤트 기획 가이드</string>
+    <string name="planner_event_planning_guide_desc">종합 계획 리소스</string>
+    <string name="planner_interactive_floor_plans">대화형 평면도</string>
+    <string name="planner_interactive_floor_plans_desc">장소 레이아웃 살펴보기</string>
+    <string name="planner_request_for_proposal">제안요청</string>
+    <string name="planner_request_for_proposal_desc">RFP를 온라인으로 제출하세요.</string>
+    <string name="planner_chapin_theater">Chapin Theater</string>
+    <string name="planner_chapin_theater_desc">2,643석 규모의 공연장</string>
+    <string name="planner_rigging_guidelines">리깅 지침</string>
+    <string name="planner_rigging_guidelines_desc">기술 사양</string>
+    <string name="planner_marketing_toolbox">마케팅 도구 상자</string>
+    <string name="planner_marketing_toolbox_desc">로고, 사진 및 리소스</string>
+    <string name="planner_service_partners">서비스 파트너</string>
+    <string name="planner_partner_food_beverage">음식 및 음료</string>
+    <string name="planner_partner_food_beverage_desc">Sodexo Live</string>
+    <string name="planner_partner_audio_visual">시청각</string>
+    <string name="planner_partner_audio_visual_desc">LMG 서비스</string>
+    <string name="planner_partner_shipping_print">배송 및 인쇄</string>
+    <string name="planner_partner_shipping_print_desc">FedEx Office</string>
+    <string name="planner_partner_wifi">Wi-Fi 및 인터넷</string>
+    <string name="planner_partner_wifi_desc">Smart City Networks</string>
+    <string name="planner_partner_digital_signage">디지털 사이니지</string>
+    <string name="planner_partner_digital_signage_desc">현장 디스플레이</string>
+    <string name="planner_partner_sustainability">지속 가능성</string>
+    <string name="planner_partner_sustainability_desc">친환경 회의</string>
+    <string name="planner_contact_sales_desc">1-800-345-9845 | sales@occc.net</string>
+    <string name="exhibitor_exclusive_services">독점 서비스</string>
+    <string name="exhibitor_service_electricity">전기</string>
+    <string name="exhibitor_service_rigging">장비</string>
+    <string name="exhibitor_service_water">물</string>
+    <string name="exhibitor_service_gas">가스</string>
+    <string name="exhibitor_service_compressed_air">압축공기</string>
+    <string name="exhibitor_service_cable_tv">케이블 TV</string>
+    <string name="exhibitor_order_services">서비스 주문</string>
+    <string name="exhibitor_online_ordering_portal">온라인 주문 포털</string>
+    <string name="exhibitor_online_ordering_portal_desc">모든 전시업체 서비스 주문</string>
+    <string name="exhibitor_utility_orders">유틸리티 주문</string>
+    <string name="exhibitor_utility_orders_desc">전기, 수도, 가스 등</string>
+    <string name="exhibitor_aerial_rigging">공중 장비</string>
+    <string name="exhibitor_aerial_rigging_desc">온라인 즉시 확인</string>
+    <string name="exhibitor_shipping_print">배송 및 인쇄</string>
+    <string name="exhibitor_shipping_print_desc">FedEx Office 서비스</string>
+    <string name="exhibitor_wifi">Wi-Fi 및 인터넷</string>
+    <string name="exhibitor_wifi_desc">Smart City 연결성</string>
+    <string name="exhibitor_guidelines">전시자 지침</string>
+    <string name="exhibitor_guidelines_desc">규칙, 규정 및 정보</string>
+    <string name="exhibitor_food_beverage">음식 및 음료</string>
+    <string name="exhibitor_food_beverage_desc">Sodexo Live 케이터링</string>
+    <string name="exhibitor_digital_signage">디지털 사이니지</string>
+    <string name="exhibitor_digital_signage_desc">현장에서 브랜드를 홍보하세요</string>
+    <string name="exhibitor_av_services">A/V 서비스</string>
+    <string name="exhibitor_av_services_desc">LMG 오디오 및 영상</string>
+    <string name="exhibitor_contact_title">전시업체 서비스</string>
+    <string name="exhibitor_contact_desc">(407) 685-9824 | Exhibit.Services@occc.net</string>
+    <string name="exhibitor_chat">라이브 채팅</string>
+    <string name="action_call">부르다</string>
+    <string name="action_email">이메일</string>
+    <string name="sunny_card_kicker">귀하의 OCCC 가상</string>
+    <string name="sunny_card_title">가이드 써니!</string>
+    <string name="sunny_card_placeholder">써니가 어떻게 도와드릴까요?</string>
+</resources>
